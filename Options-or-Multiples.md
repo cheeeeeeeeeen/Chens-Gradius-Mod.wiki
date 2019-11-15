@@ -32,7 +32,7 @@ All other Option Types are upgraded from the standard option as an ingredient al
 * [[Charge Multiple]] - Able to charge itself into a powerful piercing homing missile.
 * [[Freeze Option]] - Can freeze their movement path in place, but directly copy their host's relative position.
 * [[Rotate Option]] - Can move in a pattern where the options circle around the host.
-* [[Search Option]] - Specializes in accuracy by seeking and pursuing hostiles.
+* [[Search Option]] - Specializes in accuracy by seeking and pursuing hostiles, but with reduced firepower.
 
 # Option Seed
 
