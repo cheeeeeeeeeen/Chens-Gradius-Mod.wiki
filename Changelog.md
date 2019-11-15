@@ -1,3 +1,13 @@
+0.9.4.2
+  - Reduce damage reduction of large enemies, currently Moai and Big Core and future enemies
+  - Reduce defense to 0 of large enemies
+  - Increase Health of large enemies
+  - Fix a bug where a silent exception is being made which causes the Options to disappear and respawn
+  - Fix a bug where the Search Option cannot retarget due to a bad condition
+  - Add more Option rules to support weapons from other mods (still incomplete)
+  - These mods are still specific to Calamity, Thorium, Spirit, Bluemagic and Crystilium
+  - Decrease the buffer size of Options to settle FPS drops
+
 0.9.4.1
   - Adjust Search option variables for a faster and crisper movement
   - Allow Search Options to find a new target after their old target is dead
