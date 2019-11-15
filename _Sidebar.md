@@ -25,4 +25,6 @@
   * [[Sagna]]
   * [[Zalk]]
 * [[Music]]
-* [[Changelog]]
+* [[Cross Mod Content and API]]
+  * [[Option Compatibility|Cross Mod Content and API#Option Compatibility]]
+  * [["AddOptionRule"|Cross Mod Content and API#"AddOptionRule"]]
