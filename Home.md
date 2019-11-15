@@ -20,11 +20,13 @@ The mod is constantly being updated, so stay tuned about the progress.
     * Discord: `Chen#1218`
 * Pable
   * Main Spriter: Made Option and Force sprites, add more animation frames for enemies, etc.
-  * Contact:
+  * Contact
     * Discord: `Pableeceeo#7477`
 * Loli
   * Wiki Editor: Actively writing the Wiki of this mod.
   * Active Tester: Always tests new features, assists in finding bugs and expanding Option rules.
+  * Contact
+    * Discord: `Loli7071`
 * Harry, manaboi, GoodPro712
   * Some sprite help such as recoloring, etc.
 * Konami
