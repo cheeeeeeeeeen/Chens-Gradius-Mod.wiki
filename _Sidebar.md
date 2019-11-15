@@ -6,7 +6,7 @@
   * [[Options or Multiples]]
     * [[Movement Behavior|Options or Multiples#Movement Behavior]]
     * [[Attack Behavior|Options or Multiples#Attack Behavior]]
-    * [[Option Types]]
+    * [[Option Types|Options or Multiples#Option Types]]
       * [[Aim]]
       * [[Charge]]
       * [[Freeze]]
