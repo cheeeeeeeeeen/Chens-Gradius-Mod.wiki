@@ -4,6 +4,8 @@
   * [[Credits|home#credits]]
 * [[Content]]
   * [[Options or Multiples]]
+    * [[Movement Behavior]]
+    * [[Attack Behavior]]
     * [[Option Types]]
       * [[Aim]]
       * [[Charge]]
