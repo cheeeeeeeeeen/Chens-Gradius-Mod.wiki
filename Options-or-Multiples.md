@@ -36,3 +36,6 @@ All other Option Types are upgraded from the standard option as an ingredient al
 
 # Others
 
+There are special Options that may be not classified as an Option Type or a standard one. They are part of the family, but they act differently than what has described. Below is a list of special Options.
+
+* [[Option Seed]] - An incomplete, but working drone.
