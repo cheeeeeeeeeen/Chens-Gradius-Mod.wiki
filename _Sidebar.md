@@ -11,7 +11,7 @@
     * [[Freeze]]
     * [[Rotate]]
     * [[Search]]
-  * [[Option Seed]]
+  * [[Option Seed|Options or Multiples#Option Seed]]
 * [[Forces]]
   * [[Standard]]
   * [[Needle]]
