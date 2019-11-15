@@ -26,7 +26,7 @@ The mod is constantly being updated, so stay tuned about the progress.
   * Wiki Editor: Actively writing the Wiki of this mod.
   * Active Tester: Always tests new features, assists in finding bugs and expanding Option rules.
   * Contact
-    * Discord: `Loli7071`
+    * Discord: `Loli#7071`
 * Harry, manaboi, GoodPro712
   * Some sprite help such as recoloring, etc.
 * Konami
