@@ -2,3 +2,4 @@
 * [[Home]]
   * [[About|home#about]]
   * [[Credits|home#credits]]
+* [[Content]]
