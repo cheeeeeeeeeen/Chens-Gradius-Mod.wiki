@@ -13,7 +13,6 @@ The player may possess up to 4 Rotate Options at once.
 <br />
 <br />
 <br />
-<br />
 
 ***
 
