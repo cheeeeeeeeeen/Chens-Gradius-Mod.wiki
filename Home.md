@@ -8,8 +8,6 @@ This mod is mostly about adding content found in some shoot-em-up games such as 
 
 The mod is constantly being updated, so stay tuned about the progress.
 
-![Mod Widget](https://i.imgur.com/j1zVtXI.png)
-
 # Credits
 
 * Chen
