@@ -69,7 +69,7 @@ The Rotate Options are separated into different accessories. One may combine the
       <a href='https://terraria.gamepedia.com/Yelets'>1 Yelets</a> <br>
       1 Option (Third) <br>
       <img align="center" src="https://gamepedia.cursecdn.com/terraria_gamepedia/4/44/Soul_of_Might.gif" width="21"/>
-      <a href='https://terraria.gamepedia.com/Souls'>8 Soul of Might/Sight/Fright</a> <br>
+      <a href='https://terraria.gamepedia.com/Souls'>8 Souls of Might/Sight/Fright</a> <br>
       <img align="center" src="https://gamepedia.cursecdn.com/terraria_gamepedia/d/d9/Hallowed_Bar.png" width="22"/>
       <a href='https://terraria.gamepedia.com/Hallowed_Bar'>12 Hallowed Bars</a> <br>
       <img align="center" src="https://gamepedia.cursecdn.com/terraria_gamepedia/9/94/Silver_Bar.png" width="22"/>
