@@ -23,9 +23,9 @@ The host can control the rotational direction of the Option Seed by toggling the
   <tr>
     <td align='center'> <img align="center" src="https://i.imgur.com/F0eU8Ew.png" width="21"/> Option Seed </td>
     <td>
-      <img align="center" src="https://gamepedia.cursecdn.com/terraria_gamepedia/d/df/Wood.png" width="21"/>
+      <img align="center" src="https://gamepedia.cursecdn.com/terraria_gamepedia/d/df/Wood.png" width="22"/>
       <a href='https://terraria.gamepedia.com/Woods'>400 of any wood</a> <br>
-      <img align="center" src="https://gamepedia.cursecdn.com/terraria_gamepedia/6/6c/Iron_Bar.png" width="21"/>
+      <img align="center" src="https://gamepedia.cursecdn.com/terraria_gamepedia/6/6c/Iron_Bar.png" width="22"/>
       <a href='https://terraria.gamepedia.com/Iron_Bar'>10 Iron/Lead Bars</a> <br>
       <img align="center" src="https://gamepedia.cursecdn.com/terraria_gamepedia/0/02/Daybloom.png" width="14"/>
       <a href='https://terraria.gamepedia.com/Daybloom'>1 Daybloom</a> <br>
@@ -39,7 +39,7 @@ The host can control the rotational direction of the Option Seed by toggling the
       <a href='https://terraria.gamepedia.com/Pressure_Plates'>1 Pressure Plate</a>
     </td>
     <td align='center'>
-      <img align="center" src="https://gamepedia.cursecdn.com/terraria_gamepedia/9/91/Heavy_Work_Bench.png" width="22"/>
+      <img align="center" src="https://gamepedia.cursecdn.com/terraria_gamepedia/9/91/Heavy_Work_Bench.png" width="23"/>
       <a href='https://terraria.gamepedia.com/Heavy_Work_Bench'>Heavy Workbench</a>
     </td>
   </tr>
