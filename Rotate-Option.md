@@ -99,7 +99,7 @@ The Rotate Options are separated into different accessories. One may combine the
 
 ## Combined Accessories
 
-<table>
+<table width='100%'>
 <thead>
   <tr align='center'>
     <td><b>Result</b></td>
