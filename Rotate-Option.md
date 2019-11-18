@@ -1,6 +1,8 @@
 <img src='https://cdn.discordapp.com/attachments/520696282549977088/645226919259930655/pKE4dxt9uw.gif' align='right' title='Rotate Option' height=200/>
 
-In addition to having all the other behavior types of a standard Option, the Rotate Option can circle around the player by holding down the Option Action Key. They will rotate around the host in a fixed pattern and follow them while still able to duplicate the projectiles. By pressing the hotkey again, one can change the direction of the rotation.
+The Rotate Option inherits all characteristics of the standard Option. It is considered a direct upgrade from the standard Option. The only notable differences are: their color in which the Rotate Options are green, and having a special ability.
+
+The Rotate Option can circle around the player by holding down the Option Action Key. They will rotate around the host in a fixed pattern and follow them while still able to duplicate the projectiles. By pressing the hotkey again, one can change the direction of the rotation.
 
 The player may possess up to 4 Rotate Options at once using different accessories.
 
