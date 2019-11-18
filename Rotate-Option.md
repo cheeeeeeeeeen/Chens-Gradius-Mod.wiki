@@ -50,7 +50,7 @@ The Rotate Options are separated into a total of 4 accessories. One may combine 
     </td>
   </tr>
   <tr>
-    <td align='center'> <img align="center" src="https://i.imgur.com/Hr4Rs49.png" width="24"/> Option type Rotate (Second)</td>
+    <td align='center'> <img align="center" src="https://i.imgur.com/Hr4Rs49.png" width="22"/> Option type Rotate (Second)</td>
     <td>
       <img align="center" src="https://gamepedia.cursecdn.com/terraria_gamepedia/c/c3/Hel-Fire.png" width="25"/>
       <a href='https://terraria.gamepedia.com/Hel-Fire'>1 Hel-Fire</a> <br>
