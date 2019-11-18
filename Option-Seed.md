@@ -7,3 +7,34 @@ The Option Seed will only attack if the host dealt damage. It will fire projecti
 The projectile fired is also based on the ammo slots of the host. The first slot takes priority. The Option Seed can only produce projectiles that are classified as Arrows or Bullets. If all ammo in the slots do not create Arrows or Bullets, then no projectile will be spawned.
 
 The host can control the rotational direction of the Option Seed by toggling the accessory visibility icon. They can also be upgraded to a standard Option.
+
+# Crafting
+
+<table>
+<thead>
+  <tr align='center'>
+    <td><b>Result</b></td>
+    <td><b>Ingredients</b></td>
+    <td><b>Crafting Station</b></td>
+  </tr>
+</thead>
+<tbody>
+  <tr>
+    <td align='center'>Option Seed</td>
+    <td>
+      400 Wood <br>
+      10 Iron/Lead Bars <br>
+      1 Daybloom <br>
+      1 Moonglow <br>
+      1 Deathweed <br>
+      1 Mushroom <br>
+      1 Vile/Vicious Mushroom <br>
+      1 Pressure Plate
+    </td>
+    <td align='center'>
+      <img align="center" src="https://gamepedia.cursecdn.com/terraria_gamepedia/9/91/Heavy_Work_Bench.png" width="21"/>
+      <a href='https://terraria.gamepedia.com/Heavy_Work_Bench'>Heavy Workbench</a>
+    </td>
+  </tr>
+</tbody>
+</table>
