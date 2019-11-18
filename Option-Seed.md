@@ -10,6 +10,7 @@ The host can control the rotational direction of the Option Seed by toggling the
 
 # Crafting
 
+## Recipe
 <table>
 <thead>
   <tr align='center'>
@@ -38,3 +39,6 @@ The host can control the rotational direction of the Option Seed by toggling the
   </tr>
 </tbody>
 </table>
+
+## Used In
+Table here...
