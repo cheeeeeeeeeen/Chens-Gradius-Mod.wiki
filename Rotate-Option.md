@@ -6,7 +6,7 @@ The Rotate Option can circle around the player by holding down the Option Action
 
 The player may possess up to 4 Rotate Options at once using different accessories.
 
-# Crafting Recipes
+# Crafting
 
 The Rotate Options are separated into different accessories. One may combine them as they progress through the game so they take up a fewer accessory slots.
 
