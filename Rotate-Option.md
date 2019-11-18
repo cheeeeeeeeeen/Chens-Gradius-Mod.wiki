@@ -10,7 +10,7 @@ The player may possess up to 4 Rotate Options at once using different accessorie
 
 # Crafting
 
-The Rotate Options are separated into a total of 4 accessories. One may combine them to a total of just 2 as they progress through the game so they take up a fewer accessory slots.
+The Rotate Options are separated into a total of 4 accessories. One may combine them to a total of just 2 as they progress through the game so they take up fewer accessory slots.
 
 <br />
 
