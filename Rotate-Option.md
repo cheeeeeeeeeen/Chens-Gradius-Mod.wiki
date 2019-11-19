@@ -22,7 +22,7 @@ The Rotate Options are separated into a total of 4 accessories. One may combine 
 </thead>
 <tbody>
   <tr>
-    <td align='center'><img align="center" src="https://i.imgur.com/B1AFI62.png" width="25"/> Option type Rotate<br>(First)</td>
+    <td align='center'><img align="center" src="https://i.imgur.com/B1AFI62.png" width="26"/> Option type Rotate<br>(First)</td>
     <td>
       <img align="center" src="https://gamepedia.cursecdn.com/terraria_gamepedia/2/25/Code_1.png" width="24"/>
       <a href='https://terraria.gamepedia.com/Code_1'>1 Code 1</a><br>
@@ -46,7 +46,7 @@ The Rotate Options are separated into a total of 4 accessories. One may combine 
     </td>
   </tr>
   <tr>
-    <td align='center'> <img align="center" src="https://i.imgur.com/Hr4Rs49.png" width="25"/> Option type Rotate<br>(Second)</td>
+    <td align='center'> <img align="center" src="https://i.imgur.com/Hr4Rs49.png" width="26"/> Option type Rotate<br>(Second)</td>
     <td>
       <img align="center" src="https://gamepedia.cursecdn.com/terraria_gamepedia/c/c3/Hel-Fire.png" width="24"/>
       <a href='https://terraria.gamepedia.com/Hel-Fire'>1 Hel-Fire</a><br>
@@ -65,7 +65,7 @@ The Rotate Options are separated into a total of 4 accessories. One may combine 
     </td>
   </tr>
   <tr>
-    <td align='center'> <img align="center" src="https://i.imgur.com/g1f8ZmW.png" width="25"/> Option type Rotate<br>(Third)</td>
+    <td align='center'> <img align="center" src="https://i.imgur.com/g1f8ZmW.png" width="26"/> Option type Rotate<br>(Third)</td>
     <td>
       <img align="center" src="https://gamepedia.cursecdn.com/terraria_gamepedia/c/c2/Yelets.png" width="24"/>
       <a href='https://terraria.gamepedia.com/Yelets'>1 Yelets</a><br>
@@ -82,7 +82,7 @@ The Rotate Options are separated into a total of 4 accessories. One may combine 
     </td>
   </tr>
   <tr>
-    <td align='center'> <img align="center" src="https://i.imgur.com/qrB3TPp.png" width="25"/> Option type Rotate<br>(Fourth)</td>
+    <td align='center'> <img align="center" src="https://i.imgur.com/qrB3TPp.png" width="26"/> Option type Rotate<br>(Fourth)</td>
     <td>
       <img align="center" src="https://gamepedia.cursecdn.com/terraria_gamepedia/c/c4/The_Eye_of_Cthulhu.png" width="24"/>
       <a href='https://terraria.gamepedia.com/The_Eye_of_Cthulhu'>1 The Eye of Cthulhu</a><br>
@@ -113,11 +113,11 @@ The Rotate Options are separated into a total of 4 accessories. One may combine 
 </thead>
 <tbody>
   <tr>
-    <td align='center'> <img align="center" src="https://i.imgur.com/2ny2HZu.png" width="25"/> Options type Rotate<br>(1st & 2nd)</td>
+    <td align='center'> <img align="center" src="https://i.imgur.com/2ny2HZu.png" width="26"/> Options type Rotate<br>(1st & 2nd)</td>
     <td>
-      <img align="center" src="https://i.imgur.com/B1AFI62.png" width="25"/>
+      <img align="center" src="https://i.imgur.com/B1AFI62.png" width="26"/>
       <a href='https://github.com/cheeeeeeeeeen/Chens-Gradius-Mod/wiki/Rotate-Option#base-accessories'>Option type Rotate (First)<a><br>
-      <img align="center" src="https://i.imgur.com/Hr4Rs49.png" width="25"/>
+      <img align="center" src="https://i.imgur.com/Hr4Rs49.png" width="26"/>
       <a href='https://github.com/cheeeeeeeeeen/Chens-Gradius-Mod/wiki/Rotate-Option#base-accessories'>Option type Rotate (Second)</a><br>
       <img align="center" src="https://gamepedia.cursecdn.com/terraria_gamepedia/5/5b/Chlorophyte_Ore.png" width="19"/>
       <a href='https://terraria.gamepedia.com/Chlorophyte_Ore'>5 Chlorophyte Ores</a>
@@ -127,11 +127,11 @@ The Rotate Options are separated into a total of 4 accessories. One may combine 
     </td>
   </tr>
   <tr>
-    <td align='center'> <img align="center" src="https://i.imgur.com/bl2d2wU.png" width="25"/> Options type Rotate<br>(3rd & 4th)</td>
+    <td align='center'> <img align="center" src="https://i.imgur.com/bl2d2wU.png" width="26"/> Options type Rotate<br>(3rd & 4th)</td>
     <td>
-      <img align="center" src="https://i.imgur.com/B1AFI62.png" width="25"/>
+      <img align="center" src="https://i.imgur.com/B1AFI62.png" width="26"/>
       <a href='https://github.com/cheeeeeeeeeen/Chens-Gradius-Mod/wiki/Rotate-Option#base-accessories'>Option type Rotate (Third)<a><br>
-      <img align="center" src="https://i.imgur.com/Hr4Rs49.png" width="25"/>
+      <img align="center" src="https://i.imgur.com/Hr4Rs49.png" width="26"/>
       <a href='https://github.com/cheeeeeeeeeen/Chens-Gradius-Mod/wiki/Rotate-Option#base-accessories'>Option type Rotate (Fourth)</a><br>
       <img align="center" src="https://gamepedia.cursecdn.com/terraria_gamepedia/c/cb/Beetle_Husk.png" width="18"/>
       <a href='https://terraria.gamepedia.com/Beetle_Husk'>5 Beetle Husk</a>
