@@ -13,7 +13,7 @@
     * [[Search|Search Option]]
   * [[Others|Options or Multiples#Others]]
     * [[Option Seed]]
-  * [[Recipes]]
+  * [[Recipes|Options or Multiples#Recipes]]
 * [[Forces]]
   * [[Standard]]
   * [[Needle]]
