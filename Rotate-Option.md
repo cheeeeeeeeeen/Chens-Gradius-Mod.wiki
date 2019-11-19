@@ -22,7 +22,7 @@ The Rotate Options are separated into a total of 4 accessories. One may combine 
 </thead>
 <tbody>
   <tr>
-    <td align='center'><img align="center" src="https://i.imgur.com/B1AFI62.png" width="24"/> Option type Rotate<br>(First)</td>
+    <td align='center' rowspan='2'><img align="center" src="https://i.imgur.com/B1AFI62.png" width="24"/> Option type Rotate<br>(First)</td>
     <td>
       <img align="center" src="https://gamepedia.cursecdn.com/terraria_gamepedia/2/25/Code_1.png" width="24"/>
       <a href='https://terraria.gamepedia.com/Code_1'>1 Code 1</a><br>
@@ -37,12 +37,28 @@ The Rotate Options are separated into a total of 4 accessories. One may combine 
       <img align="center" src="https://gamepedia.cursecdn.com/terraria_gamepedia/7/77/Wire.png" width="22"/>
       <a href='https://terraria.gamepedia.com/Wire'>150 Wires</a>
     </td>
-    <td align='center' rowspan='4'>
+    <td align='center' rowspan='8'>
       <img align="center" src="https://gamepedia.cursecdn.com/terraria_gamepedia/1/17/Tinkerer%27s_Workshop.png" width="22"/>
       <a href='https://terraria.gamepedia.com/Tinkerer%27s_Workshop'>Tinkerer's Workshop</a><br>
       &<br>
       <img align="center" src="https://gamepedia.cursecdn.com/terraria_gamepedia/3/3b/Loom.png" width="28"/>
       <a href='https://terraria.gamepedia.com/Loom'>Loom</a>
+    </td>
+  </tr>
+  <tr>
+    <td>
+      <img align="center" src="https://gamepedia.cursecdn.com/terraria_gamepedia/2/25/Code_1.png" width="24"/>
+      <a href='https://terraria.gamepedia.com/Code_1'>1 Code 1</a><br>
+      <img align="center" src="https://i.imgur.com/RkxpJag.png" width="24"/>
+      1 Option (First)</a><br>
+      <img align="center" src="https://gamepedia.cursecdn.com/terraria_gamepedia/3/3f/Gel.png" width="21"/>
+      <a href='https://terraria.gamepedia.com/Gel'>50 Gel</a><br>
+      <img align="center" src="https://gamepedia.cursecdn.com/terraria_gamepedia/2/2c/Bone.png" width="22"/>
+      <a href='https://terraria.gamepedia.com/Bone'>75 Bones</a><br>
+      <img align="center" src="https://gamepedia.cursecdn.com/terraria_gamepedia/d/d2/Platinum_Bar.png" width="22"/>
+      <a href='https://terraria.gamepedia.com/Platinum_Bar'>10 Platinum/Gold Bars</a><br>
+      <img align="center" src="https://gamepedia.cursecdn.com/terraria_gamepedia/7/77/Wire.png" width="22"/>
+      <a href='https://terraria.gamepedia.com/Wire'>150 Wires</a>
     </td>
   </tr>
   <tr>
