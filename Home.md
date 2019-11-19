@@ -8,6 +8,9 @@ This mod is mostly about adding content found in some shoot-em-up games such as 
 
 The mod is constantly being updated, so stay tuned about the progress.
 
+# Download
+Check the [Chen's Gradius Mod Releases](https://github.com/cheeeeeeeeeen/Chens-Gradius-Mod/releases) page. Only download the release that is labeled `Latest Release`.
+
 # Credits
 
 * Chen
