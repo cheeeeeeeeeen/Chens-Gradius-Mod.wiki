@@ -22,25 +22,7 @@ The Options will duplicate the host's projectiles, spawned from their positions 
 
 The Options are invulnerable from any damage. They will continue to persist for so long as the host is alive.
 
-# Option Types
-
-There are a wide array of Option Types available for the host to choose from. Each Option Type may have different movement and attack behaviors from their standard or regular variations as described above. These special options also has special abilities unique to them. The player must hold down the Option Action Key to have the Options perform these abilities. The Option Action key can be set in Controls settings.
-
-All other Option Types are upgraded from the standard option as an ingredient along with other materials. Below is a list of available and accessible Option Types the host may upgrade to.
-
-* [[Aim Option]] - Specializes in being able to control your option's direction of fire.
-* [[Charge Multiple]] - Able to charge itself into a powerful piercing homing missile.
-* [[Freeze Option]] - Can freeze their movement path in place, but directly copy their host's relative position.
-* [[Rotate Option]] - Can move in a pattern where the options circle around the host.
-* [[Search Option]] - Specializes in accuracy by seeking and pursuing hostiles, but with reduced firepower.
-
-# Others
-
-There are special Options that may be not classified as an Option Type or a standard one. They are part of the family, but they act differently than what has described. Below is a list of special Options.
-
-* [[Option Seed]] - An incomplete, but working drone.
-
-# Recipes
+# Crafting
 
 <table>
 <thead>
@@ -189,3 +171,21 @@ There are special Options that may be not classified as an Option Type or a stan
   </tr>
 </tbody>
 </table>
+
+# Option Types
+
+There are a wide array of Option Types available for the host to choose from. Each Option Type may have different movement and attack behaviors from their standard or regular variations as described above. These special options also has special abilities unique to them. The player must hold down the Option Action Key to have the Options perform these abilities. The Option Action key can be set in Controls settings.
+
+All other Option Types are upgraded from the standard option as an ingredient along with other materials. Below is a list of available and accessible Option Types the host may upgrade to.
+
+* [[Aim Option]] - Specializes in being able to control your option's direction of fire.
+* [[Charge Multiple]] - Able to charge itself into a powerful piercing homing missile.
+* [[Freeze Option]] - Can freeze their movement path in place, but directly copy their host's relative position.
+* [[Rotate Option]] - Can move in a pattern where the options circle around the host.
+* [[Search Option]] - Specializes in accuracy by seeking and pursuing hostiles, but with reduced firepower.
+
+# Others
+
+There are special Options that may be not classified as an Option Type or a standard one. They are part of the family, but they act differently than what has described. Below is a list of special Options.
+
+* [[Option Seed]] - An incomplete, but working drone.
