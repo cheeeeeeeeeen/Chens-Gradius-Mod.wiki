@@ -6,15 +6,13 @@ They are probably the most important weapon in the Gradius series due to its nat
 
 In this mod, the Options can be deployed through the means of equipping the accessory that spawns the Options. They can also be upgraded to take up less slots
 
-# Movement Behavior
+# Behavior
 
 <img src='https://forums.terraria.org/index.php?attachments/normal_option_movement_v2-gif.227873/' align='left' title='Option Movement' height=120/>
 
 The Options follow the owner's movement path. Having more them will automatically adjust themselves by set distances, but still mirroring the movement path of the host.
 
 If the host stops moving, they will also stop moving from their places. The Options phase through tiles and entities. Their movement is not hindered and will absolutely follow the player movement. They cannot also interact with enemies.
-
-# Attack Behavior
 
 <img src='https://forums.terraria.org/index.php?attachments/option_projectiles-gif.227874/' align='left' title='Option Attack' height=120/>
 
