@@ -22,6 +22,8 @@ The Options are invulnerable from any damage. They will continue to persist for 
 
 # Crafting
 
+## Base Accessories
+
 <table>
 <thead>
   <tr align='center'>
@@ -169,6 +171,10 @@ The Options are invulnerable from any damage. They will continue to persist for 
   </tr>
 </tbody>
 </table>
+
+## Combined Accessories
+
+Table here.
 
 # Option Types
 
