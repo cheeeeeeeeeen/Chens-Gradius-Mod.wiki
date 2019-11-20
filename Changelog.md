@@ -1,3 +1,15 @@
+0.9.6
+  - Implement Dagoom and Rush
+  - Optimize and generalized some codes while implementing new enemies
+  - Optimize sending of packets and minimized their sizes
+  - Improve the Ducker AI: Lower jump height and simplify behavior
+  - Increase Sagna's number of bullets when attacking
+  - Increase Ducker range and narrow down spread attack
+  - Increase Grazia's attack rate and range
+  - Lower spawn rate of Big Core Custom
+  - Add reforge cost and sell values to all Options
+  - Decrease Seek range of Search Options
+
 0.9.4.2
   - Reduce damage reduction of large enemies, currently Moai and Big Core and future enemies
   - Reduce defense to 0 of large enemies
