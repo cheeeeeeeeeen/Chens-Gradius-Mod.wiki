@@ -3,3 +3,31 @@
 The Aim Option inherits all characteristics of the standard Option. It is one of the direct upgrades from the standard Option. They are bright faded red in color, similar to a red dwarf star. They have a special ability triggered by holding the Option Action Key.
 
 The Aim Option's special ability is being able to focus the projectiles' direction towards the mouse cursor instead of firing the same angle as the player's main projectile. The movement behavior will still remain as is.
+
+# Crafting
+
+The Aim Options are separated into a total of 4 accessories. One may combine them to a total of just 2 as they progress through the game so they take up fewer accessory slots.
+
+## Base Accessories
+
+<table>
+<thead>
+  <tr>
+    <td><b>Result</b></td>
+    <td><b>Ingredients</b></td>
+    <td><b>Crafting Station</td>
+  </tr>
+</thead>
+</table>
+
+## Combined Accessories
+
+<table>
+<thead>
+  <tr>
+    <td><b>Result</b></td>
+    <td><b>Ingredients</b></td>
+    <td><b>Crafting Station</td>
+  </tr>
+</thead>
+</table>
