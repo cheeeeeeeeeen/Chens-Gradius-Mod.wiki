@@ -41,7 +41,7 @@ Taking this into consideration, the player might want to choose one of the [[Opt
     <td align='center' rowspan='2'><img align="center" src="https://i.imgur.com/RkxpJag.png" width="25"/> Option (First)</td>
     <td>
       <img align="center" src="https://i.imgur.com/F0eU8Ew.png" width="22"/>
-      <a href='https://github.com/cheeeeeeeeeen/Chens-Gradius-Mod/wiki/Option-Seed#recipe'>1 Option Seed</a><br>
+      <a href='https://github.com/cheeeeeeeeeen/Chens-Gradius-Mod/wiki/Option-Seed'>1 Option Seed</a><br>
       <img align="center" src="https://gamepedia.cursecdn.com/terraria_gamepedia/3/3f/Gel.png" width="20"/>
       <a href='https://terraria.gamepedia.com/Gel'>70 Gel</a><br>
       <img align="center" src="https://gamepedia.cursecdn.com/terraria_gamepedia/2/2c/Bone.png" width="21"/>
@@ -79,7 +79,7 @@ Taking this into consideration, the player might want to choose one of the [[Opt
     <td align='center' rowspan='2'> <img align="center" src="https://i.imgur.com/2WfYZWV.png" width="25"/> Option (Second)</td>
     <td>
       <img align="center" src="https://i.imgur.com/F0eU8Ew.png" width="22"/>
-      <a href='https://github.com/cheeeeeeeeeen/Chens-Gradius-Mod/wiki/Option-Seed#recipe'>1 Option Seed</a><br>
+      <a href='https://github.com/cheeeeeeeeeen/Chens-Gradius-Mod/wiki/Option-Seed'>1 Option Seed</a><br>
       <img align="center" src="https://gamepedia.cursecdn.com/terraria_gamepedia/3/3d/Soul_of_Light.gif" width="21"/>
       <a href='https://terraria.gamepedia.com/Soul_of_Light'>7 Souls of Light</a><br>
       <img align="center" src="https://gamepedia.cursecdn.com/terraria_gamepedia/0/02/Soul_of_Night.gif" width="22"/>
@@ -115,7 +115,7 @@ Taking this into consideration, the player might want to choose one of the [[Opt
     <td align='center' rowspan='2'> <img align="center" src="https://i.imgur.com/6Avilcc.png" width="25"/> Option (Third)</td>
     <td>
       <img align="center" src="https://i.imgur.com/F0eU8Ew.png" width="22"/>
-      <a href='https://github.com/cheeeeeeeeeen/Chens-Gradius-Mod/wiki/Option-Seed#recipe'>1 Option Seed</a><br>
+      <a href='https://github.com/cheeeeeeeeeen/Chens-Gradius-Mod/wiki/Option-Seed'>1 Option Seed</a><br>
       <img align="center" src="https://gamepedia.cursecdn.com/terraria_gamepedia/4/44/Soul_of_Might.gif" width="21"/>
       <a href='https://terraria.gamepedia.com/Souls'>10 Souls of Might/Sight/Fright</a><br>
       <img align="center" src="https://gamepedia.cursecdn.com/terraria_gamepedia/d/d9/Hallowed_Bar.png" width="22"/>
@@ -145,7 +145,7 @@ Taking this into consideration, the player might want to choose one of the [[Opt
     <td align='center' rowspan='2'> <img align="center" src="https://i.imgur.com/TjyFIkN.png" width="25"/> Option (Fourth)</td>
     <td>
       <img align="center" src="https://i.imgur.com/F0eU8Ew.png" width="22"/>
-      <a href='https://github.com/cheeeeeeeeeen/Chens-Gradius-Mod/wiki/Option-Seed#recipe'>1 Option Seed</a><br>
+      <a href='https://github.com/cheeeeeeeeeen/Chens-Gradius-Mod/wiki/Option-Seed'>1 Option Seed</a><br>
       <img align="center" src="https://gamepedia.cursecdn.com/terraria_gamepedia/3/36/Ectoplasm.png" width="20"/>
       <a href='https://terraria.gamepedia.com/Ectoplasm'>21 Ectoplasm</a><br>
       <img align="center" src="https://gamepedia.cursecdn.com/terraria_gamepedia/9/94/Solar_Tablet_Fragment.png" width="22"/>
