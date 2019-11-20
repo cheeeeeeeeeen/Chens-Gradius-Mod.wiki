@@ -11,6 +11,7 @@
     * [[Charge|Charge Multiple]]
     * [[Freeze|Freeze Option]]
     * [[Rotate|Rotate Option]]
+      * [[Crafting|Rotate Option#Crafting]]
     * [[Search|Search Option]]
   * [[Others|Options or Multiples#Others]]
     * [[Option Seed]]
