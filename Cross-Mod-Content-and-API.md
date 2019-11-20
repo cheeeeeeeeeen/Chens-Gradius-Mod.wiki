@@ -2,9 +2,34 @@ The Options do copy even modded projectiles from other mods, which is great. Thi
 
 This is why there is what we call an **[Option Rule List](https://github.com/cheeeeeeeeeen/Chens-Gradius-Mod/issues/14)**. The **Option Rule List** exists to explicitly stop a projectile from misbehaving, and thus will not be duplicated by the Options. The rule list is a work in progress always. It may never end due to the unlimited possibilities of other mods.
 
-As a modder, one might want to have the Options work well with their own mod's projectile. Below is a list of possible ways to make their projectiles work properly with the Options.
+As a modder, one might want to have the Options work well with their own mod's projectile. Below are ways on how to achieve this.
 
 # Option Compatibility
+
+It is highly unlikely that we will be able to support all existing mods. The more appropriate description for the task is it being impossible to complete.
+
+If you one wants their mod's projectiles to be compatible with the Options, then they should take these items below in mind when implementing their projectile:
+
+- Make sure the projectile is **active**. (`projectile.active = true;`)
+- Make sure that your projectile is **not a Yo-yo**.
+- Make sure the projectile is **not hostile**. (`projectile.hostile = false;`)
+- Make sure the projectile is **friendly**. (`projectile.friendly = true;`)
+- Make sure the projectile is **not an NPC projectile**. (`projectile.npcProj = false;`)
+- Make sure the projectile **has damage**.
+- Make sure the projectile **can deal critical damage**. (Melee, Ranged, Thrown and Magic)
+- Make sure the projectile is **not a minion**. (`projectile.minion = false;`)
+- Make sure the projectile is **not a trap**. (`projectile.trap = false;`)
+- Make sure the projectile is **owned by the same player who generated the projectile**.
+
+Following the list above, projectiles will surely be copied by the Options. There is still, however, something that should be tackled.
+
+If their projectile creates more projectiles, it is possible the Options may infinitely copy them, which can cause a severe lag and power output.
+
+If they want to avoid this problem, they should follow one of the items below to avoid infinite duplication.
+
+- Set the newer projectiles to **be an NPC projectile**. (`projectile.npcProj = true;`)
+- Set the newer projectiles to **be a trap projectile**. (`projectile.trap = true;`)
+- Set the newer projectiles to **be unable to deal critical damage**. (`projectile.melee`, `projectile.ranged`, etc is `false`)
 
 # "AddOptionRule"
 
