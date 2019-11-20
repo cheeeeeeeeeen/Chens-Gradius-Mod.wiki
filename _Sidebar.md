@@ -5,7 +5,7 @@
 * [[Options or Multiples]]
   * [[Movement Behavior|Options or Multiples#Movement Behavior]]
   * [[Attack Behavior|Options or Multiples#Attack Behavior]]
-  * [[Recipes|Options or Multiples#Crafting]]
+  * [[Crafting|Options or Multiples#Crafting]]
   * [[Option Types|Options or Multiples#Option Types]]
     * [[Aim|Aim Option]]
     * [[Charge|Charge Multiple]]
