@@ -7,6 +7,8 @@
   * [[Crafting|Options or Multiples#Crafting]]
   * [[Option Types|Options or Multiples#Option Types]]
     * [[Aim|Aim Option]]
+      * [[Crafting|Aim Option#Crafting]]
+      * [[Origin|Aim Option#Origin]]
     * [[Charge|Charge Multiple]]
     * [[Freeze|Freeze Option]]
     * [[Rotate|Rotate Option]]
