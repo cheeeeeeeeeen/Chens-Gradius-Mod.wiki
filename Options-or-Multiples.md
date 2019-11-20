@@ -22,6 +22,10 @@ The Options are invulnerable from any damage. They will continue to persist for 
 
 # Crafting
 
+There are a total of 4 accessories, each representing their positions. One may combine them so that they take a fewer slots while achieving the same effect, however the combined accessory cannot be upgraded.
+
+Taking this into consideration, the player might want to choose one of the [[Option Types|Options or Multiples#Option Types]] first as they offer more functionalities than the standard Option.
+
 ## Base Accessories
 
 <table>
