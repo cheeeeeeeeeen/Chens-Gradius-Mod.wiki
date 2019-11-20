@@ -4,8 +4,6 @@ The Rotate Option inherits all characteristics of the standard Option. It is con
 
 The Rotate Option can circle around the player by holding down the Option Action Key. They will rotate around the host in a fixed pattern and follow them while still able to duplicate the projectiles. By pressing the hotkey again, one can change the direction of the rotation.
 
-The player may possess up to 4 Rotate Options at once using different accessories.
-
 # Crafting
 
 The Rotate Options are separated into a total of 4 accessories. One may combine them to a total of just 2 as they progress through the game so they take up fewer accessory slots.
