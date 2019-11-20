@@ -25,7 +25,7 @@ The Rotate Options are separated into a total of 4 accessories. One may combine 
       <img align="center" src="https://gamepedia.cursecdn.com/terraria_gamepedia/2/25/Code_1.png" width="24"/>
       <a href='https://terraria.gamepedia.com/Code_1'>1 Code 1</a><br>
       <img align="center" src="https://i.imgur.com/RkxpJag.png" width="25"/>
-      <a href='https://github.com/cheeeeeeeeeen/Chens-Gradius-Mod/wiki/Options-or-Multiples#recipes'>1 Option (First)</a><br>
+      <a href='https://github.com/cheeeeeeeeeen/Chens-Gradius-Mod/wiki/Options-or-Multiples#base-accessories'>1 Option (First)</a><br>
       <img align="center" src="https://gamepedia.cursecdn.com/terraria_gamepedia/3/3f/Gel.png" width="20"/>
       <a href='https://terraria.gamepedia.com/Gel'>50 Gel</a><br>
       <img align="center" src="https://gamepedia.cursecdn.com/terraria_gamepedia/2/2c/Bone.png" width="21"/>
@@ -49,7 +49,7 @@ The Rotate Options are separated into a total of 4 accessories. One may combine 
       <img align="center" src="https://gamepedia.cursecdn.com/terraria_gamepedia/c/c3/Hel-Fire.png" width="24"/>
       <a href='https://terraria.gamepedia.com/Hel-Fire'>1 Hel-Fire</a><br>
       <img align="center" src="https://i.imgur.com/2WfYZWV.png" width="25"/>
-      <a href='https://github.com/cheeeeeeeeeen/Chens-Gradius-Mod/wiki/Options-or-Multiples#recipes'>1 Option (Second)</a><br>
+      <a href='https://github.com/cheeeeeeeeeen/Chens-Gradius-Mod/wiki/Options-or-Multiples#base-accessories'>1 Option (Second)</a><br>
       <img align="center" src="https://gamepedia.cursecdn.com/terraria_gamepedia/3/3d/Soul_of_Light.gif" width="21"/>
       <a href='https://terraria.gamepedia.com/Soul_of_Light'>5 Souls of Light</a><br>
       <img align="center" src="https://gamepedia.cursecdn.com/terraria_gamepedia/0/02/Soul_of_Night.gif" width="22"/>
@@ -68,7 +68,7 @@ The Rotate Options are separated into a total of 4 accessories. One may combine 
       <img align="center" src="https://gamepedia.cursecdn.com/terraria_gamepedia/c/c2/Yelets.png" width="24"/>
       <a href='https://terraria.gamepedia.com/Yelets'>1 Yelets</a><br>
       <img align="center" src="https://i.imgur.com/6Avilcc.png" width="25"/>
-      <a href='https://github.com/cheeeeeeeeeen/Chens-Gradius-Mod/wiki/Options-or-Multiples#recipes'>1 Option (Third)</a><br>
+      <a href='https://github.com/cheeeeeeeeeen/Chens-Gradius-Mod/wiki/Options-or-Multiples#base-accessories'>1 Option (Third)</a><br>
       <img align="center" src="https://gamepedia.cursecdn.com/terraria_gamepedia/4/44/Soul_of_Might.gif" width="21"/>
       <a href='https://terraria.gamepedia.com/Souls'>8 Souls of Might/Sight/Fright</a><br>
       <img align="center" src="https://gamepedia.cursecdn.com/terraria_gamepedia/d/d9/Hallowed_Bar.png" width="22"/>
@@ -85,7 +85,7 @@ The Rotate Options are separated into a total of 4 accessories. One may combine 
       <img align="center" src="https://gamepedia.cursecdn.com/terraria_gamepedia/c/c4/The_Eye_of_Cthulhu.png" width="24"/>
       <a href='https://terraria.gamepedia.com/The_Eye_of_Cthulhu'>1 The Eye of Cthulhu</a><br>
       <img align="center" src="https://i.imgur.com/TjyFIkN.png" width="25"/>
-      <a href='https://github.com/cheeeeeeeeeen/Chens-Gradius-Mod/wiki/Options-or-Multiples#recipes'>1 Option (Fourth)</a><br>
+      <a href='https://github.com/cheeeeeeeeeen/Chens-Gradius-Mod/wiki/Options-or-Multiples#base-accessories'>1 Option (Fourth)</a><br>
       <img align="center" src="https://gamepedia.cursecdn.com/terraria_gamepedia/3/36/Ectoplasm.png" width="20"/>
       <a href='https://terraria.gamepedia.com/Ectoplasm'>15 Ectoplasm</a><br>
       <img align="center" src="https://gamepedia.cursecdn.com/terraria_gamepedia/9/94/Solar_Tablet_Fragment.png" width="22"/>
