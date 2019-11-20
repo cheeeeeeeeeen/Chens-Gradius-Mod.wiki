@@ -12,6 +12,7 @@
     * [[Freeze|Freeze Option]]
     * [[Rotate|Rotate Option]]
       * [[Crafting|Rotate Option#Crafting]]
+      * [[Origin|Rotate Option#Origin]]
     * [[Search|Search Option]]
   * [[Others|Options or Multiples#Others]]
     * [[Option Seed]]
