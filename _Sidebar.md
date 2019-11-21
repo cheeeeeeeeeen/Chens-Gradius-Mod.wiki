@@ -10,6 +10,8 @@
       * [[Crafting|Aim Option#Crafting]]
       * [[Origin|Aim Option#Origin]]
     * [[Charge|Charge Multiple]]
+      * [[Crafting|Charge Multiple#Crafting]]
+      * [[Origin|Charge Multiple#Origin]]
     * [[Freeze|Freeze Option]]
     * [[Rotate|Rotate Option]]
       * [[Crafting|Rotate Option#Crafting]]
