@@ -50,4 +50,11 @@ This function will add an Option Rule in the lists that will be checked for Opti
 
 # "AddCustomDamage"
 
+This function will add **your mod's custom damage type** so that the Options may copy those projectiles as well!
+
+- *When to use:* Use this function if you want to allow the Options to duplicate your projectiles with custom damage type.
+- *Invoke:*&nbsp;&nbsp;&nbsp;`mod.Call("AddCustomDamage", "CalamityMod", "CalamityGlobalProjectile", "rogue");`
+- *Where to put:* In your Mod's `Load()` override.
+- *Returns:* `True` (Custom Damage added for support) or `False` (Custom Damage is already supported)
+
 # "ProjectileBanCheck"
