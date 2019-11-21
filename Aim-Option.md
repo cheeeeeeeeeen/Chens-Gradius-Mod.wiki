@@ -146,6 +146,6 @@ The Aim Options are separated into a total of 4 accessories. One may combine the
 
 They were based from the **Direction Options** from **Gradius V**. The special function of the Direction Option is for the player's bullets to change direction, except his own, in a full 360 degrees rotation.
 
-Since Terraria players can aim in a 360 degrees full rotation as well, the concept of the Direction Option in this game is pointless.
+Since Terraria players can aim in a full 360 degrees rotation as well, the concept of the Direction Option in this game is pointless.
 
 Using the same concept of being able to aim, the only lacking feature for the standard Options is targeting and focusing in one point. This is how the Aim Options came to mind, and thus implemented.
