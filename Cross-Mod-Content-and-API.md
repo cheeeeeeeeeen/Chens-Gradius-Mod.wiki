@@ -36,6 +36,7 @@ However, there may be side effects when using these fields. The **most recommend
 # "AddOptionRule"
 
 This function will add an Option Rule in the lists that will be checked for Options Projectile Duplication ability. Adding a rule in the list *will ban that projectile from being duplicated*.
+
 - *When to use:* Use this function to add projectiles that are:
   - Misbehaving in function (e.g. the Projectile has a limit on how much can exist in the world)
   - Produced by another projectile (e.g. Bees from the Beenade, and Bees from the Bee Arrow, not the arrow itself)
@@ -58,3 +59,10 @@ This function will add **your mod's custom damage type** so that the Options may
 - *Returns:* `True` (Custom Damage added for support) or `False` (Custom Damage is already supported)
 
 # "ProjectileBanCheck"
+
+This function is for checking whether a projectile is in the rule list or not.
+
+- *When to use:* This function is not really necessary, but it might help for debugging something.
+- *Invoke:*&nbsp;&nbsp;&nbsp;`mod.Call("ProjectileBanCheck", projectile.type);`
+- *Where to put:* Anywhere
+- *Returns:* `True` if banned, `False` if not.
