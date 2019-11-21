@@ -1,4 +1,4 @@
-<img src='https://cdn.discordapp.com/attachments/645959859375833098/645960021783478283/Rotate_Option.gif' align='right' title='Rotate Option' height=200/>
+<img src='https://i.imgur.com/rE7CX1S.gif' align='right' title='Rotate Option' height=200/>
 
 The Rotate Option inherits all characteristics of the standard Option. It is considered a direct upgrade from the standard Option. The only notable differences are: their color in which the Rotate Options are green, and having a special ability.
 
