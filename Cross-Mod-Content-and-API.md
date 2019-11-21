@@ -31,7 +31,22 @@ If they want to avoid this problem, they should follow one of the items below to
 - Set the newer projectiles to **be a trap projectile**. (`projectile.trap = true;`)
 - Set the newer projectiles to **be unable to deal critical damage**. (`projectile.melee`, `projectile.ranged`, etc is `false`)
 
+However, there may be side effects when using these fields. The **most recommended way** to approach this duplication problem is through the API offered by this mod through `Mod.Call`. Read on to find out more about this mod's API.
+
 # "AddOptionRule"
+
+This function will add an Option Rule in the lists that will be checked for Options Projectile Duplication ability. Adding a rule in the list [U]will ban that projectile from being duplicated[/U].
+- *When to use:* Use this function to add projectiles that are:
+  - Misbehaving in function (e.g. the Projectile has a limit on how much can exist in the world)
+  - Produced by another projectile (e.g. Bees from the Beenade, and Bees from the Bee Arrow, not the arrow itself)
+  - Duplicating a lot that can cause lag or crash (e.g. Vilethorn causes infinite duplication due to the nature of how it works)
+- *Invoke #1:*&nbsp;&nbsp;&nbsp;`mod.Call("AddOptionRule", ProjectileID.Bee);`
+  - Use this for adding a **vanilla** projectile in the rule list.
+- *Invoke #2:*&nbsp;&nbsp;&nbsp;`mod.Call("AddOptionRule", "Bluemagic", "PuriumArrowTrail");`
+  - Use this for adding a **mod** projectile in the rule list.
+  - Make sure to use internal names and not the display names.
+- *Where to put:* In your Mod's `Load()` override.
+- *Returns:* `True` (Rule was added) or `False` (Rule already existing)
 
 # "AddCustomDamage"
 
