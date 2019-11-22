@@ -1,9 +1,8 @@
-<img src='https://i.imgur.com/CWhGFGg.gif' align='right' title='Charge Multiple' height=220/>
+<img src='https://i.imgur.com/CWhGFGg.gif' align='right' title='Charge Multiple' height=210/>
 
 The Charge Multiple inherits all characteristics of the standard Option. It is considered a direct upgrade from the standard Option. Compared to the Regular Options they are light violet in color and have a special ability that can be activated by holding down the Option Action Key.
 
-The Charge Multiple will enter a charging phase upon pressing the hotkey. The longer the hotkey is being pressed, the more energy it will charge. When the hotkey is released they discharge towards the mouse cursor and automatically home at enemies, prioritizing enemies close to the Charge Multiple.
-After the action has ended the host needs to pick the Charge Multiple back up.
+The Charge Multiple will enter a charging phase upon pressing the hotkey. The longer the hotkey is being pressed, the more energy it will charge. When the hotkey is released they discharge towards the mouse cursor and automatically home at enemies, prioritizing enemies close to the Charge Multiple. After the action has ended the host needs to pick the Charge Multiple back up.
 
 # Crafting
 
