@@ -42,7 +42,7 @@ Taking this into consideration, the player might want to choose one of the [[Opt
     <td>
       <img align="center" src="https://i.imgur.com/F0eU8Ew.png" width="22"/>
       <a href='https://github.com/cheeeeeeeeeen/Chens-Gradius-Mod/wiki/Option-Seed'>1 Option Seed</a><br>
-      <img align="center" src="https://gamepedia.cursecdn.com/terraria_gamepedia/3/3f/Gel.png" width="20"/>
+      <img align="center" src="https://gamepedia.cursecdn.com/terraria_gamepedia/3/3f/Gel.png" width="18"/>
       <a href='https://terraria.gamepedia.com/Gel'>70 Gel</a><br>
       <img align="center" src="https://gamepedia.cursecdn.com/terraria_gamepedia/2/2c/Bone.png" width="21"/>
       <a href='https://terraria.gamepedia.com/Bone'>105 Bones</a><br>
