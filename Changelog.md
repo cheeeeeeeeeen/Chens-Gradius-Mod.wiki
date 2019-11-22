@@ -1,3 +1,10 @@
+0.9.7
+  - Fix an issue where the enemies won't spawn as their vertically inversed versions
+  - Improve spawn checks for Big Core where in he will never spawn when the player is inside a house or near a town
+  - Add more Option rules to support weapons from other mods (still incomplete)
+  - These mods are still specific to Calamity, Thorium, Spirit, Bluemagic and Crystilium
+  - Add Intermezzo, a Gradius V song, as music box
+
 0.9.6
   - Implement Dagoom and Rush
   - Optimize and generalized some codes while implementing new enemies
