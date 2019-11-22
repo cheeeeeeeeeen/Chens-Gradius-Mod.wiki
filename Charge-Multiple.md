@@ -1,4 +1,4 @@
-<img src='https://i.imgur.com/CWhGFGg.gif' align='right' title='Charge Multiple' height=280/>
+<img src='https://i.imgur.com/CWhGFGg.gif' align='right' title='Charge Multiple' height=250/>
 
 The Charge Multiple inherits all characteristics of the standard Option. It is considered a direct upgrade from the standard Option. Compared to the Regular Options they are light violet in color and have a special ability that can be activated by holding down the Option Action Key.
 
