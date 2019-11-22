@@ -26,7 +26,7 @@ The Rotate Options are separated into a total of 4 accessories. One may combine 
       <a href='https://terraria.gamepedia.com/Code_1'>1 Code 1</a><br>
       <img align="center" src="https://i.imgur.com/RkxpJag.png" width="25"/>
       <a href='https://github.com/cheeeeeeeeeen/Chens-Gradius-Mod/wiki/Options-or-Multiples#base-accessories'>1 Option (First)</a><br>
-      <img align="center" src="https://gamepedia.cursecdn.com/terraria_gamepedia/3/3f/Gel.png" width="20"/>
+      <img align="center" src="https://gamepedia.cursecdn.com/terraria_gamepedia/3/3f/Gel.png" width="18"/>
       <a href='https://terraria.gamepedia.com/Gel'>50 Gel</a><br>
       <img align="center" src="https://gamepedia.cursecdn.com/terraria_gamepedia/2/2c/Bone.png" width="21"/>
       <a href='https://terraria.gamepedia.com/Bone'>75 Bones</a><br>
