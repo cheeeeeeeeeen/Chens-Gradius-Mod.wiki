@@ -1,6 +1,6 @@
 The Freeze Option has all characteristics of the standard Option. It is considered a direct upgrade from the standard Option. They are navy blue in color and posses a unique special action that can be activated by pressing the Option Action Key.
 
-The Freeze Option will fixate their position relative to the player and maintain that position for as long as the hotkey is being held down, allowing the host more control and flexibility over them.
+The Freeze Options will fixate their position relative to the host and maintain that position for as long as the hotkey is being held down, allowing the host more control, flexibility and creative uses over them.
 
 
 # Crafting
