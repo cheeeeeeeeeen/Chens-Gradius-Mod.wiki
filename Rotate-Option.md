@@ -111,7 +111,7 @@ The Rotate Options are separated into a total of 4 accessories. One may combine 
 </thead>
 <tbody>
   <tr>
-    <td align='center'> <img align="center" src="https://i.imgur.com/2ny2HZu.png" width="26"/> Options type Rotate<br>(1st & 2nd)</td>
+    <td align='center'> <img align="center" src="https://i.imgur.com/2ny2HZu.png" width="28"/> Options type Rotate<br>(1st & 2nd)</td>
     <td>
       <img align="center" src="https://i.imgur.com/B1AFI62.png" width="26"/>
       <a href='https://github.com/cheeeeeeeeeen/Chens-Gradius-Mod/wiki/Rotate-Option#base-accessories'>Option type Rotate (First)<a><br>
@@ -125,7 +125,7 @@ The Rotate Options are separated into a total of 4 accessories. One may combine 
     </td>
   </tr>
   <tr>
-    <td align='center'> <img align="center" src="https://i.imgur.com/bl2d2wU.png" width="26"/> Options type Rotate<br>(3rd & 4th)</td>
+    <td align='center'> <img align="center" src="https://i.imgur.com/bl2d2wU.png" width="28"/> Options type Rotate<br>(3rd & 4th)</td>
     <td>
       <img align="center" src="https://i.imgur.com/B1AFI62.png" width="26"/>
       <a href='https://github.com/cheeeeeeeeeen/Chens-Gradius-Mod/wiki/Rotate-Option#base-accessories'>Option type Rotate (Third)<a><br>
