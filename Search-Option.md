@@ -1,4 +1,4 @@
-<img src='https://i.imgur.com/HdCkgdO.gif' align='right' title='Search Option' height=200/>
+<img src='https://i.imgur.com/HdCkgdO.gif' align='right' title='Search Option' height=240/>
 
 The Search Option inherits all characteristics of the standard Option. It is a direct upgrade from the Regular Option. Their color palette is a gold scheme and they posses a special feature unique to them.
 
