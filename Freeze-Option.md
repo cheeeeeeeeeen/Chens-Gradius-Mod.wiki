@@ -120,7 +120,7 @@ The Freeze Options are separated into a total of 4 accessories. One may combine 
 </thead>
 <tbody>
   <tr>
-    <td align='center'> <img align="center" src="https://i.imgur.com/6hbQgM9.png" width="26"/> Options type Freeze<br>(1st & 2nd)</td>
+    <td align='center'> <img align="center" src="https://i.imgur.com/6hbQgM9.png" width="28"/> Options type Freeze<br>(1st & 2nd)</td>
     <td>
       <img align="center" src="https://i.imgur.com/NTIbOUC.png" width="26"/>
       <a href='https://github.com/cheeeeeeeeeen/Chens-Gradius-Mod/wiki/Freeze-Option#base-accessories'>Option type Freeze (First)<a><br>
@@ -134,7 +134,7 @@ The Freeze Options are separated into a total of 4 accessories. One may combine 
     </td>
   </tr>
   <tr>
-    <td align='center'> <img align="center" src="https://i.imgur.com/82gUB2z.png" width="26"/> Options type Freeze<br>(3rd & 4th)</td>
+    <td align='center'> <img align="center" src="https://i.imgur.com/82gUB2z.png" width="28"/> Options type Freeze<br>(3rd & 4th)</td>
     <td>
       <img align="center" src="https://i.imgur.com/LsZW4r1.png" width="26"/>
       <a href='https://github.com/cheeeeeeeeeen/Chens-Gradius-Mod/wiki/Freeze-Option#base-accessories'>Option type Freeze (Third)<a><br>
