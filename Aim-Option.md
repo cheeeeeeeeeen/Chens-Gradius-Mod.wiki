@@ -115,7 +115,7 @@ The Aim Options are separated into a total of 4 accessories. One may combine the
 </thead>
 <tbody>
   <tr>
-    <td align='center'> <img align="center" src="https://i.imgur.com/3chGdUZ.png" width="26"/> Options type Aim<br>(1st & 2nd)</td>
+    <td align='center'> <img align="center" src="https://i.imgur.com/3chGdUZ.png" width="28"/> Options type Aim<br>(1st & 2nd)</td>
     <td>
       <img align="center" src="https://i.imgur.com/RkxpJag.png" width="25"/>
       <a href='https://github.com/cheeeeeeeeeen/Chens-Gradius-Mod/wiki/Aim-Option#base-accessories'>Option type Aim (First)<a><br>
@@ -129,7 +129,7 @@ The Aim Options are separated into a total of 4 accessories. One may combine the
     </td>
   </tr>
   <tr>
-    <td align='center'> <img align="center" src="https://i.imgur.com/S3ptTfc.png" width="26"/> Options type Aim<br>(3rd & 4th)</td>
+    <td align='center'> <img align="center" src="https://i.imgur.com/S3ptTfc.png" width="28"/> Options type Aim<br>(3rd & 4th)</td>
     <td>
       <img align="center" src="https://i.imgur.com/6Avilcc.png" width="25"/>
       <a href='https://github.com/cheeeeeeeeeen/Chens-Gradius-Mod/wiki/Aim-Option#base-accessories'>Option type Aim (Third)<a><br>
