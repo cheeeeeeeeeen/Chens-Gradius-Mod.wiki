@@ -19,6 +19,8 @@
       * [[Crafting|Rotate Option#Crafting]]
       * [[Origin|Rotate Option#Origin]]
     * [[Search|Search Option]]
+      * [[Crafting|Search Option#Crafting]]
+      * [[Origin|Search Option#Origin]]
   * [[Others|Options or Multiples#Others]]
     * [[Option Seed]]
 * [[Forces]]
