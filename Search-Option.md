@@ -2,7 +2,9 @@
 
 The Search Option inherits all characteristics of the standard Option. It is a direct upgrade from the Regular Option. Their color palette is a gold scheme and they posses a special feature unique to them.
 
-If the Option Action Key is being pressed, the Search Option will detect nearby enemies and seek towards them. They will rotate around the enemy and follow it. But this comes at a price. The Search Option will only copy the hosts projectiles at a reduced rate.
+If the Option Action Key is being held down, the Search Options will detect nearby enemies and seek towards them. They will rotate around the enemy and follow it. This comes at a price, however, for the Search Options will only copy the host's projectiles at a reduced rate.
+
+When their target dies, they will actively look for another target near them. If the player goes too far away from them, they will cancel pursuing an enemy and attempt to go back to the player in their respective positions. If they are near enough, then they will look for a target to seek.
 
 # Crafting
 
@@ -149,3 +151,5 @@ The Search Options are separated into a total of 4 accessories. One may combine 
 </table>
 
 # Origin
+
+The Search Options were inspired from the the **Search** type from Otomedius. Implementation-wise, they are not the same, but they do achieve the same concept of seeking enemy targets near the host.
