@@ -12,6 +12,8 @@ While attached, the Force will follow the owner around at all times.
 
 It is indestructible and will follow the host for as long as he is alive or the Force gets unequipped.
 
+---
+
 ## Offensive Behavior 
 
 <img src='https://i.imgur.com/S4xPFz6.gif' align='left' title='Force Projectile Attack' height=130/>
