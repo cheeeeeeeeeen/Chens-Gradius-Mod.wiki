@@ -4,11 +4,11 @@
 
 <img src='https://i.imgur.com/EDZweuz.gif' align='left' title='Force Attachment' height=100/>
 
-By equipping the Force it will automatically move towards the host and attach to them. Alternatively one can press the "Force Action Toggle" to manually let the Force attach. <br><br><br>
+By equipping the Force it will automatically move towards the host and attach to them. Alternatively one can press the "Force Action Toggle" to manually let the Force attach.
 
 <img src='https://i.imgur.com/whCTsDO.gif' align='left' title='Force Movement' height=130/>
 
-While attached, the Force will follow the owner around at all times. It is indestructible and will follow the host for as long as he is alive or the Force gets unequipped.<br><br><br><br>
+While attached, the Force will follow the owner around at all times. It is indestructible and will follow the host for as long as he is alive or the Force gets unequipped.
 
 ---
 
@@ -18,11 +18,11 @@ While attached, the Force will follow the owner around at all times. It is indes
 
 If the host causes damage to an enemy, the Force will start to rapidly fire projectiles in a set pattern towards the direction it faces. 
 
-The damage is based on the owners held weapon.<br><br><br>
+The damage is based on the owners held weapon.
 
 <img src='https://i.imgur.com/P5nOady.gif' align='left' title='Force Contact Damage' height=130/>
 
-Upon contact with enemies the Force will also inflict high amounts of damage towards them and, as with the projectiles, this damage is also based on the current weapon held.<br><br><br><br><br>
+Upon contact with enemies the Force will also inflict high amounts of damage towards them and, as with the projectiles, this damage is also based on the current weapon held.
 
 <img src='https://i.imgur.com/xTzffV5.gif' align='left' title='Force Launch' height=190/>
 
@@ -36,9 +36,7 @@ When the Force is attached to the host it is possible to perform a launching att
 
 The Force itself also offers good defensive capabilities by being able to block and destroy enemy projectiles that it comes into contact with. 
 
-Additionally the Force will also slightly boost the hosts life regeneration.<br><br><br>
-
-
+Additionally the Force will also slightly boost the hosts life regeneration.
 
 # Crafting
 
