@@ -8,7 +8,7 @@ In this mod, the Options can be deployed through the means of equipping the acce
 
 # Behavior
 
-<img src='https://imgur.com/yGLYa6H' align='left' title='Option Movement' height=120/>
+<img src='https://i.imgur.com/yGLYa6H.gif' align='left' title='Option Movement' height=120/>
 
 The Options follow the owner's movement path. Having more them will automatically adjust themselves by set distances, but still mirroring the movement path of the host.
 
