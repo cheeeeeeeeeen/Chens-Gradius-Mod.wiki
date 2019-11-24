@@ -147,3 +147,5 @@ The Freeze Options are separated into a total of 4 accessories. One may combine 
 </table>
 
 # Origin
+
+The Freeze Options are directly based from the **Freeze** type from **Gradius V**. They perfectly work the same way as how the mod handles them.
