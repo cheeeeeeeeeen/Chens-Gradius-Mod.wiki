@@ -8,8 +8,9 @@ By equipping the Force it will automatically move towards the host and attach to
 
 <img src='https://i.imgur.com/whCTsDO.gif' align='left' title='Force Movement' height=100/>
 
-While attached, the Force will follow the owner around at all times. It is indestructible and will follow the host for as long as he is alive or the Force gets unequipped.
+While attached, the Force will follow the owner around at all times. 
 
+It is indestructible and will follow the host for as long as he is alive or the Force gets unequipped.
 
 ## Offensive Behavior 
 
