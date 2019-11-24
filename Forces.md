@@ -24,7 +24,7 @@ The damage is based on the owners held weapon.
 
 Upon contact with enemies the Force will also inflict high amounts of damage towards them and, as with the projectiles, this damage is also based on the current weapon held.
 
-<img src='https://i.imgur.com/xTzffV5.gif' align='left' title='Force Launch' height=190/>
+<img src='https://i.imgur.com/xTzffV5.gif' align='left' title='Force Launch' height=180/>
 
 When the Force is attached to the host it is possible to perform a launching attack by pressing the "Force Action Toggle". The Force will quickly detach from the host and fly towards the direction it faces at high speed, damaging any enemies in its path. Afterwards the Force will hover around a set distance from the owner and will have a new projectile attack pattern. By pressing the "Force Action Toggle" again the Force will slowly move towards the host again and attach itself.
 
