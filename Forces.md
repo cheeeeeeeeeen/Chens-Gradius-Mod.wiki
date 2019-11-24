@@ -2,11 +2,11 @@
 
 ## General Behavior
 
-<img src='https://i.imgur.com/EDZweuz.gif' align='left' title='Force Attachment' height=80/>
+<img src='https://i.imgur.com/EDZweuz.gif' align='left' title='Force Attachment' height=100/>
 
 By equipping the Force it will automatically move towards the host and attach to them. Alternatively one can press the "Force Action Toggle" to manually let the Force attach.
 
-<img src='https://i.imgur.com/whCTsDO.gif' align='left' title='Force Movement' height=100/>
+<img src='https://i.imgur.com/whCTsDO.gif' align='left' title='Force Movement' height=120/>
 
 While attached, the Force will follow the owner around at all times. 
 
