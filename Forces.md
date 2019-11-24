@@ -12,7 +12,6 @@ While attached, the Force will follow the owner around at all times.
 
 It is indestructible and will keep closely following the host for as long as the host is alive or the "Force Action Toggle" gets used to detach the Force.
 
-
 ---
 
 ## Offensive Behavior 
@@ -25,7 +24,7 @@ The damage is based on the owners held weapon.
 
 <img src='https://i.imgur.com/P5nOady.gif' align='left' title='Force Contact Damage' height=130/>
 
-Upon contact with enemies the Force will also inflict high amounts of damage towards them and, as with the projectiles, this damage is also based on the current weapon held.
+Upon contact with enemies the Force will also inflict high amounts of damage towards them and, as with the projectiles, this damage is also based on the current weapon held. But the high damage output comes with the risk of getting hit by the enemy, so one should be careful and not rely too much on the contact damage.
 
 <img src='https://i.imgur.com/xTzffV5.gif' align='left' title='Force Launch' height=180/>
 
