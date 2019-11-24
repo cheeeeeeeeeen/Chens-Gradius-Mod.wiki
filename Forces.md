@@ -1,0 +1,88 @@
+# Behavior
+
+## General Behavior
+
+<img src='https://i.imgur.com/EDZweuz.gif' align='left' title='Force Attachment' height=100/>
+
+By equipping the Force it will automatically move towards the host and attach to them. Alternatively one can press the "Force Action Toggle" to manually let the Force attach. <br><br><br>
+
+<img src='https://i.imgur.com/whCTsDO.gif' align='left' title='Force Movement' height=130/>
+
+While attached, the Force will follow the owner around at all times. It is indestructible and will follow the host for as long as he is alive or the Force gets unequipped.<br><br><br><br>
+
+---
+
+## Offensive Behavior 
+
+<img src='https://i.imgur.com/S4xPFz6.gif' align='left' title='Force Projectile Attack' height=130/>
+
+If the host causes damage to an enemy, the Force will start to rapidly fire projectiles in a set pattern towards the direction it faces. 
+
+The damage is based on the owners held weapon.<br><br><br>
+
+<img src='https://i.imgur.com/P5nOady.gif' align='left' title='Force Contact Damage' height=130/>
+
+Upon contact with enemies the Force will also inflict high amounts of damage towards them and, as with the projectiles, this damage is also based on the current weapon held.<br><br><br><br><br>
+
+<img src='https://i.imgur.com/xTzffV5.gif' align='left' title='Force Launch' height=190/>
+
+When the Force is attached to the host it is possible to perform a launching attack by pressing the "Force Action Toggle". The Force will quickly detach from the host and fly towards the direction it faces at high speed, damaging any enemies in its path. Afterwards the Force will hover around a set distance from the owner and will have a new projectile attack pattern. By pressing the "Force Action Toggle" again the Force will slowly move towards the host again and attach itself.
+
+---
+
+## Defensive Behavior
+
+<img src='https://i.imgur.com/qpNgQld.gif' align='left' title='Force Projectile Destroying' height=140/>
+
+The Force itself also offers good defensive capabilities by being able to block and destroy enemy projectiles that it comes into contact with. 
+
+Additionally the Force will also slightly boost the hosts life regeneration.<br><br><br>
+
+
+
+# Crafting
+
+The Base Force, **Bydo Embryo**, is available for crafting after the player has defeated [Skeletron](https://terraria.gamepedia.com/Skeletron) and gained access to the dungeon. It is possible to upgrade the Bydo Embryo as one progresses through the game into different Force Types to make it more potent and give it special abilities.
+
+## Base Accessories
+
+<table>
+<thead>
+  <tr align='center'>
+    <td><b>Result</b></td>
+    <td><b>Ingredients</b></td>
+    <td><b>Crafting Station</b></td>
+  </tr>
+</thead>
+<tbody>
+  <tr>
+    <td align='center'> <img align="center" src="https://i.imgur.com/jiWsl8U.png" width="21"/> Bydo Embryo </td>
+    <td>
+      <img align="center" src="https://gamepedia.cursecdn.com/terraria_gamepedia/3/3f/Gel.png" width="18"/>
+      <a href='https://terraria.gamepedia.com/Gel'>200 Gel</a><br>
+      <img align="center" src="https://gamepedia.cursecdn.com/terraria_gamepedia/d/df/Wood.png" width="22"/>
+      <a href='https://terraria.gamepedia.com/Woods'>400 of any wood</a><br>
+      <img align="center" src="https://gamepedia.cursecdn.com/terraria_gamepedia/6/6c/Iron_Bar.png" width="22"/>
+      <a href='https://terraria.gamepedia.com/Iron_Bar'>70 Iron/Lead Bars</a><br>
+      <img align="center" src="https://gamepedia.cursecdn.com/terraria_gamepedia/6/64/Ebonstone_Block.png" width="18"/>
+      <a href='https://terraria.gamepedia.com/Ebonstone_Block'>100 Ebonstone/Crimstone Blocks</a><br>
+      <img align="center" src="https://gamepedia.cursecdn.com/terraria_gamepedia/e/ea/Tissue_Sample.png" width="21"/>
+      <a href='https://terraria.gamepedia.com/Tissue_Sample'>40 Tissue Samples/Shadow Scales</a><br>
+      <img align="center" src="https://gamepedia.cursecdn.com/terraria_gamepedia/8/82/Bunny.png" width="23"/>
+      <a href='https://terraria.gamepedia.com/Bunny'>1 Bunny</a>
+    </td>
+    <td align='center'>
+      <img align="center" src="https://gamepedia.cursecdn.com/terraria_gamepedia/f/f8/Demon_Altar.png" width="30"/>
+      <a href='https://terraria.gamepedia.com/Altars'>Demon/Crimson Altar</a>
+    </td>
+  </tr>
+</tbody>
+</table>
+
+# Force Types
+
+Currently it is only possible to upgrade the Base Force into one new Force Type. This might change in the future as the mod gets updated. New Force Types will offer new attack patterns, increased damage and special abilities unique to them, while still possessing all of the Base Force's behaviors and advantages. As one progresses through the game it is recommended to upgrade the Force into an upgraded type.
+
+All Force Types are upgraded from the Base Force as an ingredient along with other materials. Below is a list of available and accessible Force Types the host may upgrade to.
+
+* [[Needle Force]] - An offensive variant of the Force, offering higher damage output and new attack patterns.
