@@ -152,4 +152,4 @@ The Search Options are separated into a total of 4 accessories. One may combine 
 
 # Origin
 
-The Search Options were inspired from the the **Search** type from Otomedius. Implementation-wise, they are not the same, but they do achieve the same concept of seeking enemy targets near the host.
+The Search Options were inspired from the the **Search** type from **Otomedius**. Implementation-wise, they are not the same, but they do achieve the same concept of seeking enemy targets near the host.
