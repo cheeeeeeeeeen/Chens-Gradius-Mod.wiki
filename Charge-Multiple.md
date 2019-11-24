@@ -4,6 +4,8 @@ The Charge Multiple inherits all characteristics of the standard Option. It is c
 
 The Charge Multiple will enter a charging phase upon holding down the Option Action Key. The longer the key is held down, the more energy it will charge. The Charge Multiples cannot duplicate projectiles when they are charging. When the hotkey is released, they will discharge into a Multiple Missile towards the mouse cursor and automatically pursue towards hostile entities, prioritizing those who are closest from the Charge Multiple. When the Charge Multiple turns into a Multiple Missile, the host will lose the accessory from their equipment. Having more energy charged results into a longer duration of the Multiple Missile attack sequence. After the Multiple Missile expires, it will turn back into an item that can be picked up by a player.
 
+The Multiple Missile
+
 # Crafting
 
 The Charge Multiples are separated into a total of 4 accessories. Unlike other upgraded Option types, it is not possible to combine them.
