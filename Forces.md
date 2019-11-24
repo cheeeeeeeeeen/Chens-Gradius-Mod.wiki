@@ -10,7 +10,7 @@ By equipping the Force it will automatically move towards the host and attach to
 
 While attached, the Force will follow the owner around at all times. 
 
-It is indestructible and will follow the host for as long as he is alive or the Force gets unequipped.
+It is indestructible and will follow the host for as long as he is alive or the Force gets unequipped.<br>
 
 
 ---
