@@ -1,9 +1,8 @@
 <img src='https://i.imgur.com/a6SUnab.gif' align='right' title='Freeze Option' height=240/>
 
-The Freeze Option inherits all characteristics of the standard Option. It is considered a direct upgrade from the standard Option. They are navy blue in color and posses a unique special action that can be activated by pressing the Option Action Key.
+The Freeze Option inherits all characteristics of the standard Option. It is considered a direct upgrade from the standard Option. They are light blue in color and posses a unique special action that can be activated by holding the Option Action Key down.
 
-The Freeze Options will fixate their position relative to the host and maintain that position for as long as the hotkey is being held down, allowing the host more control, flexibility and creative uses over them.
-
+The Freeze Options will fixate their position relative to the host. They will move the same way as how the host moves around the world while maintaining their relative vectors for as long as the hotkey is being held down, allowing the host more control, flexibility and creative uses over them.
 
 # Crafting
 
