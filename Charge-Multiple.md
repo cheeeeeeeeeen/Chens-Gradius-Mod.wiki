@@ -1,12 +1,12 @@
 <img src='https://i.imgur.com/CWhGFGg.gif' align='right' title='Charge Multiple' height=230/>
 
-The Charge Multiple inherits all characteristics of the standard Option. It is considered a direct upgrade from the standard Option. Compared to the Regular Options they are light violet in color and have a special ability that can be activated by holding down the Option Action Key.
+The Charge Multiple inherits all characteristics of the standard Option. It is considered a direct upgrade from the standard Option. Compared to the Regular Options, they are violet in color, having the same palette as the **Falchion β** from **Gradius Gaiden**. They also have a special ability that can be activated by holding down the Option Action Key.
 
-The Charge Multiple will enter a charging phase upon pressing the hotkey. The longer the hotkey is being pressed, the more energy it will charge. When the hotkey is released, they discharge towards the mouse cursor and automatically home at enemies, prioritizing enemies close to the Charge Multiple. After the action has ended, the host needs to pick the Charge Multiple back up.
+The Charge Multiple will enter a charging phase upon holding down the Option Action Key. The longer the key is held down, the more energy it will charge. The Charge Multiples cannot duplicate projectiles when they are charging. When the hotkey is released, they will discharge into a Multiple Missile towards the mouse cursor and automatically pursue towards hostile entities, prioritizing those who are closest from the Charge Multiple. When the Charge Multiple turns into a Multiple Missile, the host will lose the accessory from their equipment. Having more energy charged results into a longer duration of the Multiple Missile attack sequence. After the Multiple Missile expires, it will turn back into an item that can be picked up by a player.
 
 # Crafting
 
-The Charge Multiples are separated into a total of 4 accessories. Unlike other upgraded Option types it is not possible to combine them.
+The Charge Multiples are separated into a total of 4 accessories. Unlike other upgraded Option types, it is not possible to combine them.
 
 ## Base Accessories
 
@@ -100,3 +100,5 @@ The Charge Multiples are separated into a total of 4 accessories. Unlike other u
 </table>
 
 # Origin
+
+Charge Multiples is a name made up by the developers of this mod. They are originally seen in **Salamander 2**. In that game, they are still called Options despite having a new ability to be charged the same way as the current implementation of the Charge Multiple.
