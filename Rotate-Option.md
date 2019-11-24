@@ -142,4 +142,4 @@ The Rotate Options are separated into a total of 4 accessories. One may combine 
 
 The Rotate Options were first seen in **Gradius III**, although the behavior implemented in this mod is inspired from **Gradius V**.
 
-In Gradius V, the player may only change the rotational direction of the Rotate Options. In other games, they may change the radius of the Rotate Options to make them farther from the host.
+In **Gradius V**, the player may only change the rotational direction of the options. In other games, they may change the radius of the Rotate Options to make them farther from the host.
