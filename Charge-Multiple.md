@@ -1,4 +1,4 @@
-<img src='https://i.imgur.com/CWhGFGg.gif' align='right' title='Charge Multiple' height=230/>
+<img src='https://i.imgur.com/CWhGFGg.gif' align='right' title='Charge Multiple' height=250/>
 
 The Charge Multiple inherits all characteristics of the standard Option. It is considered a direct upgrade from the standard Option. Compared to the Regular Options, they are violet in color, having the same palette as the **Falchion β** from **Gradius Gaiden**. They also have a special ability that can be activated by holding down the Option Action Key.
 
