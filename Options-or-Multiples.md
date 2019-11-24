@@ -8,13 +8,13 @@ In this mod, the Options can be deployed through the means of equipping the acce
 
 # Behavior
 
-<img src='https://forums.terraria.org/index.php?attachments/normal_option_movement_v2-gif.227873/' align='left' title='Option Movement' height=120/>
+<img src='https://imgur.com/yGLYa6H' align='left' title='Option Movement' height=120/>
 
 The Options follow the owner's movement path. Having more them will automatically adjust themselves by set distances, but still mirroring the movement path of the host.
 
 If the host stops moving, they will also stop moving from their places. The Options phase through tiles and entities. Their movement is not hindered and will absolutely follow the player movement. They cannot also interact with enemies.
 
-<img src='https://forums.terraria.org/index.php?attachments/option_projectiles-gif.227874/' align='left' title='Option Attack' height=120/>
+<img src='https://i.imgur.com/7Bvm7s4.gif' align='left' title='Option Attack' height=120/>
 
 The Options will duplicate the host's projectiles, spawned from their positions and fired with the same bearing and speed. Not all projectiles in Terraria can be copied as it may cause massive lag, or worse a crash. Modded projectiles can also be copied.
 
