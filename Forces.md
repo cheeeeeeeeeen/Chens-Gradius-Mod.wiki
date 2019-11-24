@@ -85,7 +85,9 @@ The Base Force, **Bydo Embryo**, is available for crafting after the player has 
 
 # Force Types
 
-Currently it is only possible to upgrade the Base Force into one new Force Type. This might change in the future as the mod gets updated. New Force Types will offer new attack patterns, increased damage and special abilities unique to them, while still possessing all of the Base Force's behaviors and advantages. As one progresses through the game it is recommended to upgrade the Force into an upgraded type.
+Currently it is only possible to upgrade the Base Force into one new Force Type. This might change in the future as the mod gets updated. 
+
+New Force Types will offer new attack patterns, increased damage and special abilities unique to them, while still possessing all of the Base Force's behaviors and advantages. As one progresses through the game it is recommended to upgrade the Force into an upgraded type.
 
 All Force Types are upgraded from the Base Force as an ingredient along with other materials. Below is a list of available and accessible Force Types the host may upgrade to.
 
