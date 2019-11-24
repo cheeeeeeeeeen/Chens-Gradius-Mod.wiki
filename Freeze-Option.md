@@ -1,4 +1,4 @@
-<img src='https://i.imgur.com/a6SUnab.gif' align='right' title='Freeze Option' height=280/>
+<img src='https://i.imgur.com/a6SUnab.gif' align='right' title='Freeze Option' height=240/>
 
 The Freeze Option inherits all characteristics of the standard Option. It is considered a direct upgrade from the standard Option. They are navy blue in color and posses a unique special action that can be activated by pressing the Option Action Key.
 
