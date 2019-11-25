@@ -42,5 +42,5 @@ The Force became a popular need to use as a weapon against evil threats, and thu
 
 Different Force types offer different patterns on behavior and usability that are unique. It is up to the host whether which fits their needs. Below is a list of available and accessible Force Types the host may upgrade to.
 
-* [[Standard Force|Standard]] - The very first Bydo-controllable weapon to be utilized.
-* [[Needle Force|Needle]] - An offensive variant of the Standard Force, offering higher damage output and new attack patterns.
+* [[Standard Force]] - The very first Bydo-controllable weapon to be utilized.
+* [[Needle Force]] - An offensive variant of the Standard Force, offering higher damage output and new attack patterns.
