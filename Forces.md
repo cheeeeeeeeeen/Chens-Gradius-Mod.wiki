@@ -4,11 +4,15 @@
 
 By equipping the Bydo Embryo, the Force will spawn from outside the host's screen on the side behind them. It will automatically be in their Detached state.
 
+<img src='https://i.imgur.com/qpNgQld.gif' align='left' title='Force Projectile Destroying' height=140/>
+
+The Force is indestructible from all attacks and cannot be destroyed. Any hostile projectile that comes in contact with it is destroyed.
+
 <img src='https://i.imgur.com/whCTsDO.gif' align='left' title='Force Movement' height=110/>
 
 While attached, the Force will follow the owner around at all times. 
 
-It is indestructible and will keep closely following the host for as long as the host is alive or the "Force Action Toggle" gets used to detach the Force.
+will keep closely following the host for as long as the host is alive or the "Force Action Toggle" gets used to detach the Force.
 
 <img src='https://i.imgur.com/S4xPFz6.gif' align='left' title='Force Projectile Attack' height=130/>
 
@@ -18,17 +22,13 @@ The damage is based on the owners held weapon.
 
 <img src='https://i.imgur.com/P5nOady.gif' align='left' title='Force Contact Damage' height=130/>
 
-Upon contact with enemies the Force will also inflict high amounts of damage towards them and, as with the projectiles, this damage is also based on the current weapon held. 
-
-But the high damage output comes with the risk of getting hit by the enemy, so one should be careful and not rely too much on it.
+Upon contact with enemies the Force will also inflict high amounts of damage towards them and, as with the projectiles, this damage is also based on the current weapon held.
 
 <img src='https://i.imgur.com/xTzffV5.gif' align='left' title='Force Launch' height=180/>
 
 When the Force is attached to the host it is possible to perform a launching attack by pressing the "Force Action Toggle". The Force will quickly detach from the host and fly towards the direction it faces at high speed, damaging any enemies in its path. 
 
 Afterwards the Force will hover around a set distance from the owner and will have a new projectile attack pattern. By pressing the "Force Action Toggle" again the Force will slowly move towards the host again and attach itself.
-
-<img src='https://i.imgur.com/qpNgQld.gif' align='left' title='Force Projectile Destroying' height=140/>
 
 The Force itself also offers good defensive capabilities by being able to block and destroy enemy projectiles that it comes into contact with. 
 
