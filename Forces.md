@@ -26,9 +26,9 @@ While in Detached state, the host may press the Force Action Toggle to pull the 
 
 Other than that, each type of Force may display a different attack and movement patterns.
 
-<img src='https://i.imgur.com/qpNgQld.gif' align='left' title='Force Projectile Destroying' height=100/>
-<img src='https://i.imgur.com/P5nOady.gif' align='left' title='Force Contact Damage' height=100/>
-<img src='https://i.imgur.com/S4xPFz6.gif' align='left' title='Force Projectile Attack' height=100/>
+<img src='https://i.imgur.com/qpNgQld.gif' title='Force Projectile Destroying' height=110/>
+<img src='https://i.imgur.com/P5nOady.gif' title='Force Contact Damage' height=110/>
+<img src='https://i.imgur.com/S4xPFz6.gif' title='Force Projectile Attack' height=110/>
 
 The Force is indestructible from all attacks and cannot be destroyed. Any hostile projectile that comes in contact with it is destroyed.
 
