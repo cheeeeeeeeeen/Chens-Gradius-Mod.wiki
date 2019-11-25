@@ -1,3 +1,11 @@
+<img src='https://i.imgur.com/0mQtKvD.gif' align='right' title='Standard Force from R-Type Tactics' height=100/>
+
+The Force is a really powerful satellite weapon which is created from a violent artificial life form. With the control rods attached around an orange sphere consisting of Bydo life essence, it is possible to control it as a weapon.
+
+They are one of the important main weapons used from the R-Type spacecrafts. They offer different enhancements and defensive capabilities added to a generic spacecraft which can control them.
+
+In this mod, the Force can be deployed through the means of an accessory which spawns it. The Forces have unique upgrades based from the canon technology tree.
+
 # Behavior
 
 <img src='https://i.imgur.com/EDZweuz.gif' align='left' title='Force Attachment' height=100/>
