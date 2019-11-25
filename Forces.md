@@ -18,7 +18,7 @@ While attached, the Force will link itself to the host positioned just left or r
 
 The host may press the Force Action Toggle to detach the Force, having it enter Detached state.
 
-<img src='https://i.imgur.com/xTzffV5.gif' align='left' title='Force Launch' height=200/>
+<img src='https://i.imgur.com/xTzffV5.gif' align='left' title='Force Launch' height=180/>
 
 Each type of Force may have unique differences in their Detached state behaviors. The only similarity among them is being able to move independently on its own.
 
