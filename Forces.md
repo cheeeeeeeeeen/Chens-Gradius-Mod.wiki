@@ -1,7 +1,5 @@
 # Behavior
 
-## General Behavior
-
 <img src='https://i.imgur.com/EDZweuz.gif' align='left' title='Force Attachment' height=100/>
 
 By equipping the Force it will automatically move towards the host and attach to them. Alternatively one can press the "Force Action Toggle" to manually let the Force attach.
@@ -11,10 +9,6 @@ By equipping the Force it will automatically move towards the host and attach to
 While attached, the Force will follow the owner around at all times. 
 
 It is indestructible and will keep closely following the host for as long as the host is alive or the "Force Action Toggle" gets used to detach the Force.
-
----
-
-## Offensive Behavior 
 
 <img src='https://i.imgur.com/S4xPFz6.gif' align='left' title='Force Projectile Attack' height=130/>
 
@@ -33,10 +27,6 @@ But the high damage output comes with the risk of getting hit by the enemy, so o
 When the Force is attached to the host it is possible to perform a launching attack by pressing the "Force Action Toggle". The Force will quickly detach from the host and fly towards the direction it faces at high speed, damaging any enemies in its path. 
 
 Afterwards the Force will hover around a set distance from the owner and will have a new projectile attack pattern. By pressing the "Force Action Toggle" again the Force will slowly move towards the host again and attach itself.
-
----
-
-## Defensive Behavior
 
 <img src='https://i.imgur.com/qpNgQld.gif' align='left' title='Force Projectile Destroying' height=140/>
 
