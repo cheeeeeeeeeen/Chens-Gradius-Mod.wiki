@@ -16,7 +16,7 @@ By equipping the Bydo Embryo, the Force will spawn from outside the host's scree
 
 While attached, the Force will link itself to the host positioned just left or right from them depending on which side the Force was touched.
 
-The host may press the Force Action Toggle to detach the Force, having it enter Detached state.
+The host may press the Force Action Toggle to detach the Force, launching it forward towards the direction the Force faces, and then having it enter Detached state.
 
 <img src='https://i.imgur.com/xTzffV5.gif' align='left' title='Force Launch' height=180/>
 
@@ -30,23 +30,11 @@ Other than that, each type of Force may display a different attack and movement 
 <img src='https://i.imgur.com/P5nOady.gif' title='Force Contact Damage' height=110/>
 <img src='https://i.imgur.com/S4xPFz6.gif' title='Force Projectile Attack' height=110/>
 
-The Force is indestructible from all attacks and cannot be destroyed. Any hostile projectile that comes in contact with it is destroyed.
+The Force is indestructible from all attacks and cannot be destroyed. Any hostile projectile that comes in contact with it is destroyed. Upon contact with a hostile entity, that said entity will suffer a severe amount of damage.
 
+Once the Force or the host inflicts damage to any hostile, the Force will fire Light Bullets for itself. The attack pattern depends on the type of Force and their states. The damage of the Force and the Light Bullets is based on the owner's held weapon multiplied by a certain amount, also depending on the Force.
 
-
-If the host causes damage to an enemy, the Force will start to rapidly fire projectiles in a set pattern towards the direction it faces. 
-
-The damage is based on the owners held weapon.
-
-Upon contact with enemies the Force will also inflict high amounts of damage towards them and, as with the projectiles, this damage is also based on the current weapon held.
-
-When the Force is attached to the host it is possible to perform a launching attack by pressing the "Force Action Toggle". The Force will quickly detach from the host and fly towards the direction it faces at high speed, damaging any enemies in its path. 
-
-Afterwards the Force will hover around a set distance from the owner and will have a new projectile attack pattern. By pressing the "Force Action Toggle" again the Force will slowly move towards the host again and attach itself.
-
-The Force itself also offers good defensive capabilities by being able to block and destroy enemy projectiles that it comes into contact with. 
-
-Additionally the Force will also slightly boost the hosts life regeneration.
+Additionally, the Force provides a life regeneration boost on its host.
 
 # Crafting
 
