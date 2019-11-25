@@ -2,7 +2,7 @@
 
 <img src='https://i.imgur.com/EDZweuz.gif' align='left' title='Force Attachment' height=100/>
 
-By equipping the Force it will automatically move towards the host and attach to them. Alternatively one can press the "Force Action Toggle" to manually let the Force attach.
+By equipping the Bydo Embryo, the Force will spawn from outside the host's screen on the side behind them. It will automatically be in their Detached state.
 
 <img src='https://i.imgur.com/whCTsDO.gif' align='left' title='Force Movement' height=110/>
 
