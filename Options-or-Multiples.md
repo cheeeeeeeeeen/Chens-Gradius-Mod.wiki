@@ -4,7 +4,7 @@ Options (also synonymous to Multiples) are drones vastly known for following the
 
 They are probably the most important weapon in the Gradius series due to its nature of multiplying the amount of firepower the host has.
 
-In this mod, the Options can be deployed through the means of equipping the accessory that spawns the Options. They can also be upgraded to take up less slots
+In this mod, the Options can be deployed through the means of equipping the accessory that spawns the Options. They can also be upgraded to take up less slots.
 
 # Behavior
 
