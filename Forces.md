@@ -1,4 +1,4 @@
-<img src='https://i.imgur.com/0mQtKvD.gif' align='right' title='Standard Force from R-Type Tactics' height=100/>
+<img src='https://i.imgur.com/0mQtKvD.gif' align='right' title='Standard Force from R-Type Tactics' height=250/>
 
 The Force is a really powerful satellite weapon which is created from a violent artificial life form. With the control rods attached around an orange sphere consisting of Bydo life essence, it is possible to control it as a weapon.
 
