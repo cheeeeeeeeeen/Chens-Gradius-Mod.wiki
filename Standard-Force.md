@@ -1,6 +1,6 @@
 # Crafting
 
-The **Bydo Embryo** is the catalyst in allowing the Force to be controllable. It is possible to upgrade the Bydo Embryo as one progresses through the game into different Force Types to make it more potent and give it special abilities.
+The **Bydo Embryo** is the catalyst in allowing the Standard Force to be controllable. It is possible to upgrade the Bydo Embryo as one progresses through the game into different Force Types that fall under its family tree to make it more potent.
 
 ## Base Accessories
 
