@@ -44,4 +44,5 @@ New Force Types will offer new attack patterns, increased damage and special abi
 
 All Force Types are upgraded from the Base Force as an ingredient along with other materials. Below is a list of available and accessible Force Types the host may upgrade to.
 
-* [[Needle Force]] - An offensive variant of the Force, offering higher damage output and new attack patterns.
+* [[Standard Force]] - The very first Bydo-controllable weapon to be utilized.
+  * [[Needle Force]] - An offensive variant of the Standard Force, offering higher damage output and new attack patterns.
