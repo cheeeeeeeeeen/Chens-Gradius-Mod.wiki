@@ -8,17 +8,15 @@ In this mod, the Force can be deployed through the means of an accessory which s
 
 # Behavior
 
-<img src='https://i.imgur.com/EDZweuz.gif' align='left' title='Force Attachment' height=100/>
+<img src='https://i.imgur.com/EDZweuz.gif' title='Force Attachment' height=100/>
+<img src='https://i.imgur.com/whCTsDO.gif' title='Force Movement' height=100/>
+<img src='https://i.imgur.com/xTzffV5.gif' title='Force Launch' height=100/>
 
 By equipping the Bydo Embryo, the Force will spawn from outside the host's screen on the side behind them. It will automatically be in their Detached state and move automatically based on their Force's A.I. movement. When the host comes in contact with the Force, the Force will enter Attached state.
-
-<img src='https://i.imgur.com/whCTsDO.gif' align='left' title='Force Movement' height=110/>
 
 While attached, the Force will link itself to the host positioned just left or right from them depending on which side the Force was touched.
 
 The host may press the Force Action Toggle to detach the Force, having it enter Detached state.
-
-<img src='https://i.imgur.com/xTzffV5.gif' align='left' title='Force Launch' height=150/>
 
 Each type of Force may have unique differences in their Detached state behaviors. The only similarity among them is being able to move independently on its own.
 
