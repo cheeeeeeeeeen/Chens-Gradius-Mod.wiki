@@ -38,11 +38,9 @@ Additionally, the Force provides a life regeneration boost on its host.
 
 # Force Types
 
-Currently it is only possible to upgrade the Base Force into one new Force Type. This might change in the future as the mod gets updated. 
+The Force became a popular need to use as a weapon against evil threats, and thus research was extended. From the Standard Force, there came more improvements. Utilizing different kinds of control rods and pods, other types of Force were born, some starting their own branch of the technology tree.
 
-New Force Types will offer new attack patterns, increased damage and special abilities unique to them, while still possessing all of the Base Force's behaviors and advantages. As one progresses through the game it is recommended to upgrade the Force into an upgraded type.
+Different Force types offer different patterns on behavior and usability that are unique. It is up to the host whether which fits their needs. Below is a list of available and accessible Force Types the host may upgrade to.
 
-All Force Types are upgraded from the Base Force as an ingredient along with other materials. Below is a list of available and accessible Force Types the host may upgrade to.
-
-* [[Standard Force]] - The very first Bydo-controllable weapon to be utilized.
-  * [[Needle Force]] - An offensive variant of the Standard Force, offering higher damage output and new attack patterns.
+* [[Standard Force|Standard]] - The very first Bydo-controllable weapon to be utilized.
+* [[Needle Force|Needle]] - An offensive variant of the Standard Force, offering higher damage output and new attack patterns.
