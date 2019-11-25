@@ -10,17 +10,19 @@ In this mod, the Force can be deployed through the means of an accessory which s
 
 <img src='https://i.imgur.com/EDZweuz.gif' align='left' title='Force Attachment' height=100/>
 
-By equipping the Bydo Embryo, the Force will spawn from outside the host's screen on the side behind them. It will automatically be in their Detached state.
+By equipping the Bydo Embryo, the Force will spawn from outside the host's screen on the side behind them. It will automatically be in their Detached state and move automatically based on their Force's A.I. movement. When the host comes in contact with the Force, the Force will enter Attached state.
+
+<img src='https://i.imgur.com/whCTsDO.gif' align='left' title='Force Movement' height=110/>
+
+While attached, the Force will link itself to the host positioned just left or right from them depending on which side the Force was touched.
+
+<img src='https://i.imgur.com/xTzffV5.gif' align='left' title='Force Launch' height=180/>
 
 <img src='https://i.imgur.com/qpNgQld.gif' align='left' title='Force Projectile Destroying' height=140/>
 
 The Force is indestructible from all attacks and cannot be destroyed. Any hostile projectile that comes in contact with it is destroyed.
 
-<img src='https://i.imgur.com/whCTsDO.gif' align='left' title='Force Movement' height=110/>
-
-While attached, the Force will follow the owner around at all times. 
-
-will keep closely following the host for as long as the host is alive or the "Force Action Toggle" gets used to detach the Force.
+<img src='https://i.imgur.com/P5nOady.gif' align='left' title='Force Contact Damage' height=130/>
 
 <img src='https://i.imgur.com/S4xPFz6.gif' align='left' title='Force Projectile Attack' height=130/>
 
@@ -28,11 +30,7 @@ If the host causes damage to an enemy, the Force will start to rapidly fire proj
 
 The damage is based on the owners held weapon.
 
-<img src='https://i.imgur.com/P5nOady.gif' align='left' title='Force Contact Damage' height=130/>
-
 Upon contact with enemies the Force will also inflict high amounts of damage towards them and, as with the projectiles, this damage is also based on the current weapon held.
-
-<img src='https://i.imgur.com/xTzffV5.gif' align='left' title='Force Launch' height=180/>
 
 When the Force is attached to the host it is possible to perform a launching attack by pressing the "Force Action Toggle". The Force will quickly detach from the host and fly towards the direction it faces at high speed, damaging any enemies in its path. 
 
