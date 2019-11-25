@@ -20,6 +20,8 @@ The host may press the Force Action Toggle to detach the Force, having it enter 
 
 <img src='https://i.imgur.com/xTzffV5.gif' align='left' title='Force Launch' height=180/>
 
+Each type of Force may have unique differences in their Detached state behaviors. The only somolarity
+
 <img src='https://i.imgur.com/qpNgQld.gif' align='left' title='Force Projectile Destroying' height=140/>
 
 The Force is indestructible from all attacks and cannot be destroyed. Any hostile projectile that comes in contact with it is destroyed.
