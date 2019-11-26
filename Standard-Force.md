@@ -56,5 +56,3 @@ The **Bydo Embryo** is the catalyst in allowing the Standard Force to be control
   </tr>
 </tbody>
 </table>
-
-# Origin
