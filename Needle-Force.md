@@ -14,7 +14,7 @@ It moves the same as the [[Standard Force|Standard Force#Detached Movement]].
 
 ## Light Bullets Pattern
 
-<img src='https://i.imgur.com/rNl4LaZ.gif' align=left height=180 title='Needle Force Attacks'/>
+<img src='https://i.imgur.com/3CVCeJI.gif' align='left' height='100' title='Needle Force Attacks'/>
 
 When attached, the Needle Force fires 3 volleys of single Light Bullets forward within a 3-round burst. The fire rate is faster than the [[Standard Force|Light Bullets Pattern]].
 
@@ -34,12 +34,20 @@ The **Needle Bydo** is a modified Bydo Embryo, being bluish in color. It is an i
 </thead>
 <tbody>
   <tr>
-    <td align='center'><img align=center src='https://i.imgur.com/wnM8NP8.png' width=21/> Needle Bydo</td>
+    <td align='center'><img align=center src='https://i.imgur.com/wnM8NP8.png' width=22/> Needle Bydo</td>
     <td>
-      <img align="center" src="https://i.imgur.com/jiWsl8U.png" width="21"/>
+      <img align="center" src="https://i.imgur.com/jiWsl8U.png" width="22"/>
       <a href='https://github.com/cheeeeeeeeeen/Chens-Gradius-Mod/wiki/Standard-Force#Crafting'>1 Bydo Embryo</a><br>
-      <img align="center" src="https://gamepedia.cursecdn.com/terraria_gamepedia/7/77/Wire.png" width="18"/>
+      <img align="center" src="https://gamepedia.cursecdn.com/terraria_gamepedia/7/77/Wire.png" width="22"/>
       <a href='https://terraria.gamepedia.com/Wire'>200 Wires</a><br>
+      <img align="center" src="https://gamepedia.cursecdn.com/terraria_gamepedia/d/de/Spike.png" width="22"/>
+      <a href='https://terraria.gamepedia.com/Spike'>30 Spikes</a><br>
+      <img align="center" src="https://gamepedia.cursecdn.com/terraria_gamepedia/d/d9/Spiky_Ball.png" width="22"/>
+      <a href='https://terraria.gamepedia.com/Spiky_Ball'>200 Spiky Balls</a><br>
+      <img align="center" src="https://gamepedia.cursecdn.com/terraria_gamepedia/6/64/Ebonstone_Block.png" width="22"/>
+      <a href='https://terraria.gamepedia.com/Ebonstone_Block'>40 Ebonstone/Crimstone Blocks</a><br>
+      <img align="center" src="https://gamepedia.cursecdn.com/terraria_gamepedia/0/0d/Shadow_Scale.png" width="22"/>
+      <a href='https://terraria.gamepedia.com/Shadow_Scale'>10 Shadow Scales/Tissue Samples</a><br>
     </td>
     <td align='center'>
       <img align="center" src="https://gamepedia.cursecdn.com/terraria_gamepedia/f/f8/Demon_Altar.png" width="30"/>
