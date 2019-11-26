@@ -2,19 +2,15 @@ The Needle Force is a type of Force that is derived directly from the Standard F
 
 The control pods of this Force resembles that of a spiked mine, glowing orange in color. The reason behind this design is for it to be able to spray bullets all around it.
 
+When equipped, the host will gain a health regeneration boost. The boost is greater than that of its predecessor, the [[Standard Force]]. The damage of the Needle Force is 3x the base damage of the host's held weapon.
+
 # Actions
 
-
+The Needle Force has an amplified attack power, but there were sacrifices that must be made. The attached attack pattern, for example, was reduced to a maximum of a bullet per volley within a 2-round burst, albeit faster in fire rate. The detached spread pattern is heavily improved on, allowing it to spray a lot of Light bullets in a circular pattern.
 
 ## Detached Movement
 
-<img src='https://i.imgur.com/Ewy7jv5.gif' align=left title='Standard Force Movement' height=200/>
-
-The Standard Force moves in a fixed speed when detached. They are only able to move vertically and horizontally, but never both at the same time. It attempts to move towards the position in front of the host within a set distance away.
-
-The Standard Force prioritizes moving horizontally. It will move vertically if the Standard Force is blocked by a tile, preventing it from moving horizontally or if the Standard Force is within a distance away in terms of width.
-
-The Standard Force will always face the direction away from the host.
+It moves the same as the [[Standard Force|Standard Force#Detached Movement]].
 
 ## Light Bullets Pattern
 
