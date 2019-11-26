@@ -18,7 +18,7 @@ The Standard Force will always face the direction away from the host.
 
 ## Light Bullets Pattern
 
-<img src='https://i.imgur.com/xTzffV5.gif' align=left height=200 title='Standard Force Attacks'/>
+<img src='https://i.imgur.com/xTzffV5.gif' align=left height=190 title='Standard Force Attacks'/>
 
 When attached, the Standard Force fires 5 volleys of paired Light Bullets, allowing it to fire a maximum of 10 bullets before stopping and reloading another 5-round burst.
 
