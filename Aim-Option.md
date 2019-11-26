@@ -115,27 +115,27 @@ The Aim Options are separated into a total of 4 accessories. One may combine the
 </thead>
 <tbody>
   <tr>
-    <td align='center'> <img align="center" src="https://i.imgur.com/3chGdUZ.png" width="28"/> Options type Aim<br>(1st & 2nd)</td>
+    <td align='center'> <img align="center" src="https://i.imgur.com/3chGdUZ.png" width="22"/> Options type Aim<br>(1st & 2nd)</td>
     <td>
-      <img align="center" src="https://i.imgur.com/RkxpJag.png" width="25"/>
+      <img align="center" src="https://i.imgur.com/RkxpJag.png" width="22"/>
       <a href='https://github.com/cheeeeeeeeeen/Chens-Gradius-Mod/wiki/Aim-Option#base-accessories'>Option type Aim (First)<a><br>
-      <img align="center" src="https://i.imgur.com/2WfYZWV.png" width="25"/>
+      <img align="center" src="https://i.imgur.com/2WfYZWV.png" width="22"/>
       <a href='https://github.com/cheeeeeeeeeen/Chens-Gradius-Mod/wiki/Aim-Option#base-accessories'>Option type Aim (Second)</a><br>
-      <img align="center" src="https://gamepedia.cursecdn.com/terraria_gamepedia/5/5b/Chlorophyte_Ore.png" width="19"/>
+      <img align="center" src="https://gamepedia.cursecdn.com/terraria_gamepedia/5/5b/Chlorophyte_Ore.png" width="22"/>
       <a href='https://terraria.gamepedia.com/Chlorophyte_Ore'>5 Chlorophyte Ores</a>
     <td rowspan='2' align='center'>
-      <img align="center" src="https://gamepedia.cursecdn.com/terraria_gamepedia/1/17/Tinkerer%27s_Workshop.png" width="23"/>
+      <img align="center" src="https://gamepedia.cursecdn.com/terraria_gamepedia/1/17/Tinkerer%27s_Workshop.png" width="22"/>
       <a href='https://terraria.gamepedia.com/Tinkerer%27s_Workshop'>Tinkerer's Workshop</a>
     </td>
   </tr>
   <tr>
-    <td align='center'> <img align="center" src="https://i.imgur.com/S3ptTfc.png" width="28"/> Options type Aim<br>(3rd & 4th)</td>
+    <td align='center'> <img align="center" src="https://i.imgur.com/S3ptTfc.png" width="22"/> Options type Aim<br>(3rd & 4th)</td>
     <td>
-      <img align="center" src="https://i.imgur.com/6Avilcc.png" width="25"/>
+      <img align="center" src="https://i.imgur.com/6Avilcc.png" width="22"/>
       <a href='https://github.com/cheeeeeeeeeen/Chens-Gradius-Mod/wiki/Aim-Option#base-accessories'>Option type Aim (Third)<a><br>
-      <img align="center" src="https://i.imgur.com/TjyFIkN.png" width="25"/>
+      <img align="center" src="https://i.imgur.com/TjyFIkN.png" width="22"/>
       <a href='https://github.com/cheeeeeeeeeen/Chens-Gradius-Mod/wiki/Aim-Option#base-accessories'>Option type Aim (Fourth)</a><br>
-      <img align="center" src="https://gamepedia.cursecdn.com/terraria_gamepedia/c/cb/Beetle_Husk.png" width="18"/>
+      <img align="center" src="https://gamepedia.cursecdn.com/terraria_gamepedia/c/cb/Beetle_Husk.png" width="22"/>
       <a href='https://terraria.gamepedia.com/Beetle_Husk'>5 Beetle Husk</a>
     </td>
   </tr>
