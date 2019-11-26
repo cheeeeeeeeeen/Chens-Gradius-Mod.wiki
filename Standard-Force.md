@@ -1,6 +1,16 @@
 The Standard Force is the type that had led to the evolution of other Force types. It has no special capabilities in such a way that the control rods and pods attached to the orange Bydo sphere of energy only has a purpose of being able to control it into a weapon.
 
+The first spacecraft to be able to manifest the Force's power is the **R-9A Arrowhead**, also the first spacecraft to have a Force Control Device installed within its systems.
+
 # Actions
+
+The Standard Force boasts on a general-purpose combat usage, and thus because of simplicity of use, it was never obsolete. Even the upgraded versions of the Standard Force are harder to use than their parent.
+
+## Detached Movement
+
+
+
+## Light Bullets Pattern
 
 When attached, the Standard Force fires 5 volleys of paired Light Bullets, allowing it to fire a maximum of 10 bullets before stopping and reloading another 5-round burst.
 
