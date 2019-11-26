@@ -40,6 +40,8 @@
   * [[Rush]]
   * [[Sagna]]
   * [[Zalk]]
+  * [[Bacterion Bullet|Enemies#Bacterion Bullet]]
+  * [[Retaliation Mechanics|Enemies#Retaliation Mechanics]]
 * [[Music]]
 * [[Cross Mod Content and API]]
   * [[Option Compatibility|Cross Mod Content and API#Option Compatibility]]
