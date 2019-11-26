@@ -4,11 +4,15 @@ The first spacecraft to be able to manifest the Force's power is the **R-9A Arro
 
 # Actions
 
-The Standard Force boasts on a general-purpose combat usage, and thus because of simplicity of use, it was never obsolete. Even the upgraded versions of the Standard Force are harder to use than their parent.
+The Standard Force boasts on a general-purpose combat usage. Because of simplicity in use, it never became obsolete. Even the upgraded versions of the Standard Force are harder to use than their predecessor.
 
 ## Detached Movement
 
+The Standard Force moves in a fixed speed when detached. They are only able to move vertically and horizontally, but never both at the same time. It attempts to move towards the position in front of the host within a set distance away.
 
+The Standard Force prioritizes moving horizontally. It will move vertically if the Standard Force is blocked by a tile, preventing it from moving horizontally or if the Standard Force is within a distance away in terms of width.
+
+The Standard Force will always face the direction away from the host.
 
 ## Light Bullets Pattern
 
