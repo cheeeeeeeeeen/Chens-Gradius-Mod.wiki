@@ -18,6 +18,8 @@ The Standard Force will always face the direction away from the host.
 
 ## Light Bullets Pattern
 
+<img src='https://i.imgur.com/xTzffV5.gif' align=left height=200 title='Standard Force Attacks'/>
+
 When attached, the Standard Force fires 5 volleys of paired Light Bullets, allowing it to fire a maximum of 10 bullets before stopping and reloading another 5-round burst.
 
 When detached, the Standard Force fires 4 Light bullets in a forward spread pattern within 5 volleys instead, allowing it to have a maximum of 20 bullets in a 5-round burst. The Light Bullets' directed angles are as follows in degrees, assuming the Standard Force is facing right: 90°, 270°, 15° and 345°. If the Standard Force is facing left, then these are the Light Bullets' directed angles in degrees: 90°, 270°, 195° and 165°.
