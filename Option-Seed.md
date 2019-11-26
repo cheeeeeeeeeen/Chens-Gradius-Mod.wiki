@@ -20,26 +20,26 @@ The host can control the rotational direction of the Option Seed by toggling the
 </thead>
 <tbody>
   <tr>
-    <td align='center'> <img align="center" src="https://i.imgur.com/F0eU8Ew.png" width="21"/> Option Seed </td>
+    <td align='center'> <img align="center" src="https://i.imgur.com/F0eU8Ew.png" width="22"/> Option Seed </td>
     <td>
       <img align="center" src="https://gamepedia.cursecdn.com/terraria_gamepedia/d/df/Wood.png" width="22"/>
       <a href='https://terraria.gamepedia.com/Woods'>400 of any wood</a><br>
       <img align="center" src="https://gamepedia.cursecdn.com/terraria_gamepedia/6/6c/Iron_Bar.png" width="22"/>
       <a href='https://terraria.gamepedia.com/Iron_Bar'>10 Iron/Lead Bars</a><br>
-      <img align="center" src="https://gamepedia.cursecdn.com/terraria_gamepedia/0/02/Daybloom.png" width="14"/>
+      <img align="center" src="https://gamepedia.cursecdn.com/terraria_gamepedia/0/02/Daybloom.png" width="22"/>
       <a href='https://terraria.gamepedia.com/Daybloom'>1 Daybloom</a><br>
-      <img align="center" src="https://gamepedia.cursecdn.com/terraria_gamepedia/5/5b/Moonglow.png" width="12"/>
+      <img align="center" src="https://gamepedia.cursecdn.com/terraria_gamepedia/5/5b/Moonglow.png" width="22"/>
       <a href='https://terraria.gamepedia.com/Moonglow'>1 Moonglow</a><br>
-      <img align="center" src="https://gamepedia.cursecdn.com/terraria_gamepedia/8/8c/Mushroom.png" width="18"/>
+      <img align="center" src="https://gamepedia.cursecdn.com/terraria_gamepedia/8/8c/Mushroom.png" width="22"/>
       <a href='https://terraria.gamepedia.com/Mushroom'>1 Mushroom</a><br>
-      <img align="center" src="https://gamepedia.cursecdn.com/terraria_gamepedia/3/30/Vicious_Mushroom.png" width="18"/>
+      <img align="center" src="https://gamepedia.cursecdn.com/terraria_gamepedia/3/30/Vicious_Mushroom.png" width="22"/>
       <a href='https://terraria.gamepedia.com/Mushrooms'>1 Vile/Vicious Mushroom</a><br>
-      <img align="center" src="https://gamepedia.cursecdn.com/terraria_gamepedia/b/b7/Gray_Pressure_Plate.png" width="21"/>
+      <img align="center" src="https://gamepedia.cursecdn.com/terraria_gamepedia/b/b7/Gray_Pressure_Plate.png" width="22"/>
       <a href='https://terraria.gamepedia.com/Pressure_Plates'>1 Pressure Plate</a>
     </td>
     <td align='center'>
-      <img align="center" src="https://gamepedia.cursecdn.com/terraria_gamepedia/9/91/Heavy_Work_Bench.png" width="23"/>
-      <a href='https://terraria.gamepedia.com/Heavy_Work_Bench'>Heavy Workbench</a>
+      <img align="center" src="https://gamepedia.cursecdn.com/terraria_gamepedia/9/91/Work_Bench.png" width="22"/>
+      <a href='https://terraria.gamepedia.com/Work_Benches'>Any Work Bench</a>
     </td>
   </tr>
 </tbody>
