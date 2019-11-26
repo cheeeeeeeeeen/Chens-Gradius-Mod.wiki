@@ -2,6 +2,8 @@ The Standard Force is the type that had led to the evolution of other Force type
 
 The first spacecraft to be able to manifest the Force's power is the **R-9A Arrowhead**, also the first spacecraft to have a Force Control Device installed within its systems.
 
+When equipped by the host, they will gain a slight health regeneration boost.
+
 # Actions
 
 The Standard Force boasts on a general-purpose combat usage. Because of simplicity in use, it never became obsolete. Even the upgraded versions of the Standard Force are harder to use than their predecessor.
