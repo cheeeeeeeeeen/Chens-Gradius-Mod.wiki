@@ -1,3 +1,12 @@
+0.9.8
+  - Fix Rush desync issues and other enemies that might have a similar problem
+  - Add an item which spawns Big Core
+  - Remove spawn chance of Big Core in space
+  - Adjust hitboxes of all items to the correct dimensions
+  - Remove all AchievementLib related content
+  - Add all banners for all enemies in this mod
+  - Code optimizations regarding tile class structures
+
 0.9.7
   - Fix an issue where the enemies won't spawn as their vertically inversed versions
   - Improve spawn checks for Big Core where in he will never spawn when the player is inside a house or near a town
