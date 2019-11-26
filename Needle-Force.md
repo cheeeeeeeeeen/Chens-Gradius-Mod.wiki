@@ -6,7 +6,7 @@ When equipped, the host will gain a health regeneration boost. The boost is grea
 
 # Actions
 
-The Needle Force has an amplified attack power, but there were sacrifices that must be made. The attached attack pattern, for example, was reduced to a maximum of a bullet per volley within a 2-round burst, albeit faster in fire rate. The detached spread pattern is heavily improved on, allowing it to spray a lot of Light bullets in a circular pattern.
+The Needle Force has an amplified attack power, but there were sacrifices that must be made. The attached attack pattern, for example, was reduced to a maximum of a bullet per volley within a 3-round burst, albeit faster in fire rate. The detached spread pattern is heavily improved on, allowing it to spray a lot of Light bullets in a circular pattern.
 
 ## Detached Movement
 
@@ -14,15 +14,15 @@ It moves the same as the [[Standard Force|Standard Force#Detached Movement]].
 
 ## Light Bullets Pattern
 
-<img src='https://i.imgur.com/xTzffV5.gif' align=left height=180 title='Standard Force Attacks'/>
+<img src='https://i.imgur.com/rNl4LaZ.gif' align=left height=180 title='Needle Force Attacks'/>
 
-When attached, the Standard Force fires 5 volleys of paired Light Bullets, allowing it to fire a maximum of 10 bullets before stopping and reloading another 5-round burst.
+When attached, the Needle Force fires 3 volleys of single Light Bullets forward within a 3-round burst. The fire rate is faster than the [[Standard Force|Light Bullets Pattern]].
 
-When detached, the Standard Force fires 4 Light bullets in a forward spread pattern within 5 volleys instead, allowing it to have a maximum of 20 bullets in a 5-round burst. The Light Bullets' directed angles are as follows in degrees, assuming the Standard Force is facing right: 90°, 270°, 15° and 345°. If the Standard Force is facing left, then these are the Light Bullets' directed angles in degrees: 90°, 270°, 195° and 165°.
+When detached, the Needle Force rapidly fires Light bullets in a circular pattern. Each bullet will update previous directed angles by 6°, clockwise or counterclockwise. In a span of 1 second, the Needle Force accumulates up to 30 total of Light bullets fired. The rotational direction can be changed upon attaching the Needle Force and detaching them again.
 
 # Crafting
 
-The **Bydo Embryo** is the catalyst in allowing the Standard Force to be controllable. It is possible to upgrade the Bydo Embryo as one progresses through the game into different Force Types that fall under its family tree to make it more potent.
+The **Needle Bydo** is a modified Bydo Embryo, being bluish in color. It is an item that can spawn the Needle Force.
 
 <table>
 <thead>
@@ -34,20 +34,12 @@ The **Bydo Embryo** is the catalyst in allowing the Standard Force to be control
 </thead>
 <tbody>
   <tr>
-    <td align='center'> <img align="center" src="https://i.imgur.com/jiWsl8U.png" width="21"/> Bydo Embryo </td>
+    <td align='center'><img align=center src='https://i.imgur.com/wnM8NP8.png' width=21/> Needle Bydo</td>
     <td>
-      <img align="center" src="https://gamepedia.cursecdn.com/terraria_gamepedia/3/3f/Gel.png" width="18"/>
-      <a href='https://terraria.gamepedia.com/Gel'>200 Gel</a><br>
-      <img align="center" src="https://gamepedia.cursecdn.com/terraria_gamepedia/d/df/Wood.png" width="22"/>
-      <a href='https://terraria.gamepedia.com/Woods'>400 of any wood</a><br>
-      <img align="center" src="https://gamepedia.cursecdn.com/terraria_gamepedia/6/6c/Iron_Bar.png" width="22"/>
-      <a href='https://terraria.gamepedia.com/Iron_Bar'>70 Iron/Lead Bars</a><br>
-      <img align="center" src="https://gamepedia.cursecdn.com/terraria_gamepedia/6/64/Ebonstone_Block.png" width="18"/>
-      <a href='https://terraria.gamepedia.com/Ebonstone_Block'>100 Ebonstone/Crimstone Blocks</a><br>
-      <img align="center" src="https://gamepedia.cursecdn.com/terraria_gamepedia/e/ea/Tissue_Sample.png" width="21"/>
-      <a href='https://terraria.gamepedia.com/Tissue_Sample'>40 Tissue Samples/Shadow Scales</a><br>
-      <img align="center" src="https://gamepedia.cursecdn.com/terraria_gamepedia/8/82/Bunny.png" width="23"/>
-      <a href='https://terraria.gamepedia.com/Bunny'>1 Bunny</a>
+      <img align="center" src="https://i.imgur.com/jiWsl8U.png" width="21"/>
+      <a href='https://github.com/cheeeeeeeeeen/Chens-Gradius-Mod/wiki/Standard-Force#Crafting'>1 Bydo Embryo</a><br>
+      <img align="center" src="https://gamepedia.cursecdn.com/terraria_gamepedia/7/77/Wire.png" width="18"/>
+      <a href='https://terraria.gamepedia.com/Wire'>200 Wires</a><br>
     </td>
     <td align='center'>
       <img align="center" src="https://gamepedia.cursecdn.com/terraria_gamepedia/f/f8/Demon_Altar.png" width="30"/>
