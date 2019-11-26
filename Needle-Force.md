@@ -1,10 +1,10 @@
-The Standard Force is the type that had led to the evolution of other Force types. It has no special capabilities in such a way that the control rods and pods attached to the orange Bydo sphere of energy only has a purpose of being able to control it into a weapon.
+The Needle Force is a type of Force that is derived directly from the Standard Force. It focused on improving the attack prowess of such a weapon, modifying the attack patterns greatly. The detached movement remains the same, however.
 
-The first spacecraft to be able to manifest the Force's power is the **R-9A Arrowhead**, also the first spacecraft to have a Force Control Device installed within its systems.
+The control pods of this Force resembles that of a spiked mine, glowing orange in color. The reason behind this design is for it to be able to spray bullets all around it.
 
 # Actions
 
-The Standard Force boasts on a general-purpose combat usage. Because of simplicity in use, it never became obsolete. Even the upgraded versions of the Standard Force are harder to use than their predecessor.
+
 
 ## Detached Movement
 
