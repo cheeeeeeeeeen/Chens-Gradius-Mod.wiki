@@ -12,10 +12,24 @@ Below is a list of implemented enemies:
 * [[Sagna]]
 * [[Zalk]]
 
-# General Attacks
+# Bacterion Bullet
 
-All enemies, with the exception of some bosses, fire a **Bacterion Bullet** which inflicts serious damage when a player or NPC is hit.
+Most enemies fire a **Bacterion Bullet** which inflicts serious damage when a player or NPC is hit. This will be the main attack of all enemies to attack the players in a world.
+
+There are some exceptions like the [[Moai]] enemies who fire **Moai Bubbles** instead as their main attack. [[Big Core Custom]] also uses **Core Lasers** as their main attack instead.
+
+Even with these exceptions, these enemies will still fire Bacterion Bullets when [[retaliating|Enemies#Retaliation Mechanics]].
+
+The base damage of a Bacterion Bullet is 100 (200 in **Expert Mode**).
 
 # Retaliation Mechanics
 
-This is a behavior only displayed by the enemies if the world is in **Expert Mode**.
+This is a trait only displayed by the enemies if the world is in **Expert Mode**. Retaliation is an enemy trait where the enemy shoots Bacterion Bullets upon taking any amount of damage.
+
+There are three kinds of retaliation styles implemented: **Spray**, **Spread** and **Explode**.
+
+**Spray** style is a single inaccurate bullet spawned towards the player. They are often faster with varying speeds than the main attacks of the enemies.
+
+**Spread** style is a group of bullets fired in a single shot towards the player. All of the bullets have the same speed, only their directions differ. They are accurate in a sense that the middle bullet will always be towards the player.
+
+**Explode** style is a group of bullets fired in all directions with equal distances from each other in a single shot. There is room for evasion here compared to Spread pattern, and are often slower. They also have multiple layers in different speeds.
