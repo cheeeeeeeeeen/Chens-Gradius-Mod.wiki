@@ -1,6 +1,10 @@
-Standard Force is so standard that the description is standard.
+The Standard Force is the type that had led to the evolution of other Force types. It has no special capabilities in such a way that the control rods and pods attached to the orange Bydo sphere of energy only has a purpose of being able to control it into a weapon.
 
-# Detached Behavior
+# Actions
+
+When attached, the Standard Force fires 5 volleys of paired Light Bullets, allowing it to fire a maximum of 10 bullets before stopping and reloading another 5-round burst.
+
+When detached, the Standard Force fires 4 Light bullets in a forward spread pattern within 5 volleys instead, allowing it to have a maximum of 20 bullets in a 5-round burst. The Light Bullets' directed angles are as follows in degrees, assuming the Standard Force is facing right: 90°, 270°, 15° and 345°. If the Standard Force is facing left, then these are the Light Bullets' directed angles in degrees: 90°, 270°, 195° and 165°.
 
 # Crafting
 
