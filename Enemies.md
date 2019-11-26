@@ -11,3 +11,7 @@ Below is a list of implemented enemies:
 * [[Rush]]
 * [[Sagna]]
 * [[Zalk]]
+
+# Retaliation Mechanics
+
+This is a behavior only displayed by the enemies if the world is in **Expert Mode**.
