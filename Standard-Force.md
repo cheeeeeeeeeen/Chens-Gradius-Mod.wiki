@@ -8,6 +8,8 @@ The Standard Force boasts on a general-purpose combat usage. Because of simplici
 
 ## Detached Movement
 
+<img src='https://i.imgur.com/Ewy7jv5.gif' align=left title='Standard Force Movement' height=220/>
+
 The Standard Force moves in a fixed speed when detached. They are only able to move vertically and horizontally, but never both at the same time. It attempts to move towards the position in front of the host within a set distance away.
 
 The Standard Force prioritizes moving horizontally. It will move vertically if the Standard Force is blocked by a tile, preventing it from moving horizontally or if the Standard Force is within a distance away in terms of width.
