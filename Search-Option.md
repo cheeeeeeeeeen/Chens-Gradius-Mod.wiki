@@ -22,17 +22,17 @@ The Search Options are separated into a total of 4 accessories. One may combine 
 </thead>
 <tbody>
   <tr>
-    <td align='center'><img align="center" src="https://i.imgur.com/RkxpJag.png" width="25"/> Option type Search<br>(First)</td>
+    <td align='center'><img align="center" src="https://i.imgur.com/RkxpJag.png" width="22"/> Option type Search<br>(First)</td>
     <td>
-      <img align="center" src="https://gamepedia.cursecdn.com/terraria_gamepedia/4/4f/Hornet_Staff.png" width="24"/>
+      <img align="center" src="https://gamepedia.cursecdn.com/terraria_gamepedia/4/4f/Hornet_Staff.png" width="22"/>
       <a href='https://terraria.gamepedia.com/Hornet_Staff'>1 Hornet Staff</a><br>
-      <img align="center" src="https://gamepedia.cursecdn.com/terraria_gamepedia/4/46/Radar.png" width="21"/>
+      <img align="center" src="https://gamepedia.cursecdn.com/terraria_gamepedia/4/46/Radar.png" width="22"/>
       <a href='https://terraria.gamepedia.com/Radar'>1 Radar</a><br>
-      <img align="center" src="https://i.imgur.com/RkxpJag.png" width="25"/>
+      <img align="center" src="https://i.imgur.com/RkxpJag.png" width="22"/>
       <a href='https://github.com/cheeeeeeeeeen/Chens-Gradius-Mod/wiki/Options-or-Multiples#base-accessories'>1 Option (First)</a><br>
-      <img align="center" src="https://gamepedia.cursecdn.com/terraria_gamepedia/3/3f/Gel.png" width="18"/>
+      <img align="center" src="https://gamepedia.cursecdn.com/terraria_gamepedia/3/3f/Gel.png" width="22"/>
       <a href='https://terraria.gamepedia.com/Gel'>50 Gel</a><br>
-      <img align="center" src="https://gamepedia.cursecdn.com/terraria_gamepedia/2/2c/Bone.png" width="21"/>
+      <img align="center" src="https://gamepedia.cursecdn.com/terraria_gamepedia/2/2c/Bone.png" width="22"/>
       <a href='https://terraria.gamepedia.com/Bone'>75 Bones</a><br>
       <img align="center" src="https://gamepedia.cursecdn.com/terraria_gamepedia/d/d2/Platinum_Bar.png" width="22"/>
       <a href='https://terraria.gamepedia.com/Platinum_Bar'>10 Platinum/Gold Bars</a><br>
@@ -40,25 +40,25 @@ The Search Options are separated into a total of 4 accessories. One may combine 
       <a href='https://terraria.gamepedia.com/Wire'>150 Wires</a>
     </td>
     <td align='center' rowspan='4'>
-      <img align="center" src="https://gamepedia.cursecdn.com/terraria_gamepedia/1/17/Tinkerer%27s_Workshop.png" width="23"/>
+      <img align="center" src="https://gamepedia.cursecdn.com/terraria_gamepedia/1/17/Tinkerer%27s_Workshop.png" width="22"/>
       <a href='https://terraria.gamepedia.com/Tinkerer%27s_Workshop'>Tinkerer's Workshop</a><br>
       &<br>
-      <img align="center" src="https://gamepedia.cursecdn.com/terraria_gamepedia/9/91/Heavy_Work_Bench.png" width="25"/>
+      <img align="center" src="https://gamepedia.cursecdn.com/terraria_gamepedia/9/91/Heavy_Work_Bench.png" width="22"/>
       <a href='https://terraria.gamepedia.com/Heavy_Work_Bench'>Heavy Work Bench</a>
     </td>
   </tr>
   <tr>
-    <td align='center'> <img align="center" src="https://i.imgur.com/2WfYZWV.png" width="25"/> Option type Search<br>(Second)</td>
+    <td align='center'> <img align="center" src="https://i.imgur.com/2WfYZWV.png" width="22"/> Option type Search<br>(Second)</td>
     <td>
-      <img align="center" src="https://gamepedia.cursecdn.com/terraria_gamepedia/7/72/Imp_Staff.png" width="25"/>
+      <img align="center" src="https://gamepedia.cursecdn.com/terraria_gamepedia/7/72/Imp_Staff.png" width="22"/>
       <a href='https://terraria.gamepedia.com/Imp_Staff'>1 Imp Staff</a><br>
-      <img align="center" src="https://gamepedia.cursecdn.com/terraria_gamepedia/1/1d/Depth_Meter.png" width="23"/>
+      <img align="center" src="https://gamepedia.cursecdn.com/terraria_gamepedia/1/1d/Depth_Meter.png" width="22"/>
       <a href='https://terraria.gamepedia.com/Depth_Meter'>1 Depth Meter</a><br>
-      <img align="center" src="https://gamepedia.cursecdn.com/terraria_gamepedia/9/92/Compass.png" width="21"/>
+      <img align="center" src="https://gamepedia.cursecdn.com/terraria_gamepedia/9/92/Compass.png" width="22"/>
       <a href='https://terraria.gamepedia.com/Compass'>1 Compass</a><br>
-      <img align="center" src="https://i.imgur.com/2WfYZWV.png" width="25"/>
+      <img align="center" src="https://i.imgur.com/2WfYZWV.png" width="22"/>
       <a href='https://github.com/cheeeeeeeeeen/Chens-Gradius-Mod/wiki/Options-or-Multiples#base-accessories'>1 Option (Second)</a><br>
-      <img align="center" src="https://gamepedia.cursecdn.com/terraria_gamepedia/3/3d/Soul_of_Light.gif" width="21"/>
+      <img align="center" src="https://gamepedia.cursecdn.com/terraria_gamepedia/3/3d/Soul_of_Light.gif" width="22"/>
       <a href='https://terraria.gamepedia.com/Soul_of_Light'>5 Souls of Light</a><br>
       <img align="center" src="https://gamepedia.cursecdn.com/terraria_gamepedia/0/02/Soul_of_Night.gif" width="22"/>
       <a href='https://terraria.gamepedia.com/Soul_of_Night'>3 Souls of Night</a><br>
@@ -71,15 +71,15 @@ The Search Options are separated into a total of 4 accessories. One may combine 
     </td>
   </tr>
   <tr>
-    <td align='center'> <img align="center" src="https://i.imgur.com/6Avilcc.png" width="25"/> Option type Search<br>(Third)</td>
+    <td align='center'> <img align="center" src="https://i.imgur.com/6Avilcc.png" width="22"/> Option type Search<br>(Third)</td>
     <td>
-      <img align="center" src="https://gamepedia.cursecdn.com/terraria_gamepedia/6/65/Spider_Staff.png" width="25"/>
+      <img align="center" src="https://gamepedia.cursecdn.com/terraria_gamepedia/6/65/Spider_Staff.png" width="22"/>
       <a href='https://terraria.gamepedia.com/Spider_Staff'>1 Spider Staff</a><br>
-      <img align="center" src="https://gamepedia.cursecdn.com/terraria_gamepedia/c/c3/Lifeform_Analyzer.png" width="24"/>
+      <img align="center" src="https://gamepedia.cursecdn.com/terraria_gamepedia/c/c3/Lifeform_Analyzer.png" width="22"/>
       <a href='https://terraria.gamepedia.com/Lifeform_Analyzer'>1 Lifeform Analyzer</a><br>
-      <img align="center" src="https://i.imgur.com/6Avilcc.png" width="25"/>
+      <img align="center" src="https://i.imgur.com/6Avilcc.png" width="22"/>
       <a href='https://github.com/cheeeeeeeeeen/Chens-Gradius-Mod/wiki/Options-or-Multiples#base-accessories'>1 Option (Third)</a><br>
-      <img align="center" src="https://gamepedia.cursecdn.com/terraria_gamepedia/4/44/Soul_of_Might.gif" width="21"/>
+      <img align="center" src="https://gamepedia.cursecdn.com/terraria_gamepedia/4/44/Soul_of_Might.gif" width="22"/>
       <a href='https://terraria.gamepedia.com/Souls'>8 Souls of Might/Sight/Fright</a><br>
       <img align="center" src="https://gamepedia.cursecdn.com/terraria_gamepedia/d/d9/Hallowed_Bar.png" width="22"/>
       <a href='https://terraria.gamepedia.com/Hallowed_Bar'>12 Hallowed Bars</a><br>
@@ -90,15 +90,15 @@ The Search Options are separated into a total of 4 accessories. One may combine 
     </td>
   </tr>
   <tr>
-    <td align='center'> <img align="center" src="https://i.imgur.com/TjyFIkN.png" width="25"/> Option type Search<br>(Fourth)</td>
+    <td align='center'> <img align="center" src="https://i.imgur.com/TjyFIkN.png" width="22"/> Option type Search<br>(Fourth)</td>
     <td>
-      <img align="center" src="https://gamepedia.cursecdn.com/terraria_gamepedia/b/b1/Pygmy_Staff.png" width="24"/>
+      <img align="center" src="https://gamepedia.cursecdn.com/terraria_gamepedia/b/b1/Pygmy_Staff.png" width="22"/>
       <a href='https://terraria.gamepedia.com/Pygmy_Staff'>1 Pygmy Staff</a><br>
       <img align="center" src="https://gamepedia.cursecdn.com/terraria_gamepedia/3/35/Metal_Detector.png" width="22"/>
       <a href='https://terraria.gamepedia.com/Metal_Detector'>1 Metal Detector</a><br>
-      <img align="center" src="https://i.imgur.com/TjyFIkN.png" width="25"/>
+      <img align="center" src="https://i.imgur.com/TjyFIkN.png" width="22"/>
       <a href='https://github.com/cheeeeeeeeeen/Chens-Gradius-Mod/wiki/Options-or-Multiples#base-accessories'>1 Option (Fourth)</a><br>
-      <img align="center" src="https://gamepedia.cursecdn.com/terraria_gamepedia/3/36/Ectoplasm.png" width="20"/>
+      <img align="center" src="https://gamepedia.cursecdn.com/terraria_gamepedia/3/36/Ectoplasm.png" width="22"/>
       <a href='https://terraria.gamepedia.com/Ectoplasm'>15 Ectoplasm</a><br>
       <img align="center" src="https://gamepedia.cursecdn.com/terraria_gamepedia/9/94/Solar_Tablet_Fragment.png" width="22"/>
       <a href='https://terraria.gamepedia.com/Solar_Tablet_Fragment'>15 Solar Tablet Fragments</a><br>
@@ -123,27 +123,27 @@ The Search Options are separated into a total of 4 accessories. One may combine 
 </thead>
 <tbody>
   <tr>
-    <td align='center'> <img align="center" src="https://i.imgur.com/wNBMbQz.png" width="28"/> Options type Search<br>(1st & 2nd)</td>
+    <td align='center'> <img align="center" src="https://i.imgur.com/wNBMbQz.png" width="22"/> Options type Search<br>(1st & 2nd)</td>
     <td>
-      <img align="center" src="https://i.imgur.com/RkxpJag.png" width="25"/>
+      <img align="center" src="https://i.imgur.com/RkxpJag.png" width="22"/>
       <a href='https://github.com/cheeeeeeeeeen/Chens-Gradius-Mod/wiki/Search-Option#base-accessories'>Option type Search (First)<a><br>
-      <img align="center" src="https://i.imgur.com/2WfYZWV.png" width="25"/>
+      <img align="center" src="https://i.imgur.com/2WfYZWV.png" width="22"/>
       <a href='https://github.com/cheeeeeeeeeen/Chens-Gradius-Mod/wiki/Search-Option#base-accessories'>Option type Search (Second)</a><br>
-      <img align="center" src="https://gamepedia.cursecdn.com/terraria_gamepedia/5/5b/Chlorophyte_Ore.png" width="19"/>
+      <img align="center" src="https://gamepedia.cursecdn.com/terraria_gamepedia/5/5b/Chlorophyte_Ore.png" width="22"/>
       <a href='https://terraria.gamepedia.com/Chlorophyte_Ore'>5 Chlorophyte Ores</a>
     <td rowspan='2' align='center'>
-      <img align="center" src="https://gamepedia.cursecdn.com/terraria_gamepedia/1/17/Tinkerer%27s_Workshop.png" width="23"/>
+      <img align="center" src="https://gamepedia.cursecdn.com/terraria_gamepedia/1/17/Tinkerer%27s_Workshop.png" width="22"/>
       <a href='https://terraria.gamepedia.com/Tinkerer%27s_Workshop'>Tinkerer's Workshop</a>
     </td>
   </tr>
   <tr>
-    <td align='center'> <img align="center" src="https://i.imgur.com/ev1Wqcf.png" width="28"/> Options type Search<br>(3rd & 4th)</td>
+    <td align='center'> <img align="center" src="https://i.imgur.com/ev1Wqcf.png" width="22"/> Options type Search<br>(3rd & 4th)</td>
     <td>
-      <img align="center" src="https://i.imgur.com/6Avilcc.png" width="25"/>
+      <img align="center" src="https://i.imgur.com/6Avilcc.png" width="22"/>
       <a href='https://github.com/cheeeeeeeeeen/Chens-Gradius-Mod/wiki/Search-Option#base-accessories'>Option type Search (Third)<a><br>
-      <img align="center" src="https://i.imgur.com/TjyFIkN.png" width="25"/>
+      <img align="center" src="https://i.imgur.com/TjyFIkN.png" width="22"/>
       <a href='https://github.com/cheeeeeeeeeen/Chens-Gradius-Mod/wiki/Search-Option#base-accessories'>Option type Search (Fourth)</a><br>
-      <img align="center" src="https://gamepedia.cursecdn.com/terraria_gamepedia/c/cb/Beetle_Husk.png" width="18"/>
+      <img align="center" src="https://gamepedia.cursecdn.com/terraria_gamepedia/c/cb/Beetle_Husk.png" width="22"/>
       <a href='https://terraria.gamepedia.com/Beetle_Husk'>5 Beetle Husk</a>
     </td>
   </tr>
