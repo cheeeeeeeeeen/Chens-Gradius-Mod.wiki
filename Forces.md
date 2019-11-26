@@ -34,7 +34,7 @@ The Force is indestructible from all attacks and cannot be destroyed. Any hostil
 
 Once the Force or the host inflicts damage to any hostile, the Force will fire Light Bullets from itself. The attack pattern depends on the type of Force and their states. The damage of the Force and the Light Bullets is based on the owner's held weapon multiplied by a certain amount, also depending on the Force.
 
-Additionally, the Force provides a life regeneration boost on its host.
+Additionally, the Force provides a stat boost on its host depending on its type.
 
 # Force Types
 
