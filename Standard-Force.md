@@ -1,8 +1,12 @@
+<img src="https://i.imgur.com/WwPoi97.gif" align='right' height='310'/>
+
+The Aim Option inherits all characteristics of the standard Option. It is one of the direct upgrades from the standard Option. They are bright faded red in color, similar to a red dwarf star. They have a special ability triggered by holding the Option Action Key.
+
+The Aim Option's special ability is being able to focus the projectiles' direction towards the mouse cursor instead of firing the same angle as the player's main projectile. The movement behavior will still remain as is.
+
 # Crafting
 
 The **Bydo Embryo** is the catalyst in allowing the Standard Force to be controllable. It is possible to upgrade the Bydo Embryo as one progresses through the game into different Force Types that fall under its family tree to make it more potent.
-
-## Base Accessories
 
 <table>
 <thead>
@@ -36,3 +40,5 @@ The **Bydo Embryo** is the catalyst in allowing the Standard Force to be control
   </tr>
 </tbody>
 </table>
+
+# Origin
