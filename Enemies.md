@@ -12,6 +12,10 @@ Below is a list of implemented enemies:
 * [[Sagna]]
 * [[Zalk]]
 
+# General Attacks
+
+All enemies, with the exception of some bosses, fire a **Bacterion Bullet** which inflicts serious damage when a player or NPC is hit.
+
 # Retaliation Mechanics
 
 This is a behavior only displayed by the enemies if the world is in **Expert Mode**.
