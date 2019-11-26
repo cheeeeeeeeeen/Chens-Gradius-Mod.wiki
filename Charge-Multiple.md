@@ -22,15 +22,15 @@ The Charge Multiples are separated into a total of 4 accessories. Unlike other u
 </thead>
 <tbody>
   <tr>
-    <td align='center'><img align="center" src="https://i.imgur.com/RkxpJag.png" width="25"/> Charge Multiple<br>(First)</td>
+    <td align='center'><img align="center" src="https://i.imgur.com/RkxpJag.png" width="22"/> Charge Multiple<br>(First)</td>
     <td>
-      <img align="center" src="https://gamepedia.cursecdn.com/terraria_gamepedia/d/d7/Firefly.png" width="20"/>
+      <img align="center" src="https://gamepedia.cursecdn.com/terraria_gamepedia/d/d7/Firefly.png" width="22"/>
       <a href='https://terraria.gamepedia.com/Firefly'>4 Fireflies</a><br>
-      <img align="center" src="https://i.imgur.com/RkxpJag.png" width="25"/>
+      <img align="center" src="https://i.imgur.com/RkxpJag.png" width="22"/>
       <a href='https://github.com/cheeeeeeeeeen/Chens-Gradius-Mod/wiki/Options-or-Multiples#base-accessories'>1 Option (First)</a><br>
-      <img align="center" src="https://gamepedia.cursecdn.com/terraria_gamepedia/3/3f/Gel.png" width="20"/>
+      <img align="center" src="https://gamepedia.cursecdn.com/terraria_gamepedia/3/3f/Gel.png" width="22"/>
       <a href='https://terraria.gamepedia.com/Gel'>50 Gel</a><br>
-      <img align="center" src="https://gamepedia.cursecdn.com/terraria_gamepedia/2/2c/Bone.png" width="21"/>
+      <img align="center" src="https://gamepedia.cursecdn.com/terraria_gamepedia/2/2c/Bone.png" width="22"/>
       <a href='https://terraria.gamepedia.com/Bone'>75 Bones</a><br>
       <img align="center" src="https://gamepedia.cursecdn.com/terraria_gamepedia/d/d2/Platinum_Bar.png" width="22"/>
       <a href='https://terraria.gamepedia.com/Platinum_Bar'>10 Platinum/Gold Bars</a><br>
@@ -38,21 +38,21 @@ The Charge Multiples are separated into a total of 4 accessories. Unlike other u
       <a href='https://terraria.gamepedia.com/Wire'>150 Wires</a>
     </td>
     <td align='center' rowspan='4'>
-      <img align="center" src="https://gamepedia.cursecdn.com/terraria_gamepedia/1/17/Tinkerer%27s_Workshop.png" width="23"/>
+      <img align="center" src="https://gamepedia.cursecdn.com/terraria_gamepedia/1/17/Tinkerer%27s_Workshop.png" width="22"/>
       <a href='https://terraria.gamepedia.com/Tinkerer%27s_Workshop'>Tinkerer's Workshop</a><br>
       &<br>
-      <img align="center" src="https://gamepedia.cursecdn.com/terraria_gamepedia/9/9d/Bewitching_Table.png" width="24"/>
+      <img align="center" src="https://gamepedia.cursecdn.com/terraria_gamepedia/9/9d/Bewitching_Table.png" width="22"/>
       <a href='https://terraria.gamepedia.com/Bewitching_Table'>Bewitching Table</a>
     </td>
   </tr>
   <tr>
-    <td align='center'> <img align="center" src="https://i.imgur.com/2WfYZWV.png" width="25"/> Charge Multiple<br>(Second)</td>
+    <td align='center'> <img align="center" src="https://i.imgur.com/2WfYZWV.png" width="22"/> Charge Multiple<br>(Second)</td>
     <td>
-      <img align="center" src="https://gamepedia.cursecdn.com/terraria_gamepedia/4/43/Glowing_Snail.png" width="24"/>
+      <img align="center" src="https://gamepedia.cursecdn.com/terraria_gamepedia/4/43/Glowing_Snail.png" width="22"/>
       <a href='https://terraria.gamepedia.com/Glowing_Snail'>2 Glowing Snails</a><br>
-      <img align="center" src="https://i.imgur.com/2WfYZWV.png" width="25"/>
+      <img align="center" src="https://i.imgur.com/2WfYZWV.png" width="22"/>
       <a href='https://github.com/cheeeeeeeeeen/Chens-Gradius-Mod/wiki/Options-or-Multiples#base-accessories'>1 Option (Second)</a><br>
-      <img align="center" src="https://gamepedia.cursecdn.com/terraria_gamepedia/3/3d/Soul_of_Light.gif" width="21"/>
+      <img align="center" src="https://gamepedia.cursecdn.com/terraria_gamepedia/3/3d/Soul_of_Light.gif" width="22"/>
       <a href='https://terraria.gamepedia.com/Soul_of_Light'>5 Souls of Light</a><br>
       <img align="center" src="https://gamepedia.cursecdn.com/terraria_gamepedia/0/02/Soul_of_Night.gif" width="22"/>
       <a href='https://terraria.gamepedia.com/Soul_of_Night'>3 Souls of Night</a><br>
@@ -65,13 +65,13 @@ The Charge Multiples are separated into a total of 4 accessories. Unlike other u
     </td>
   </tr>
   <tr>
-    <td align='center'> <img align="center" src="https://i.imgur.com/6Avilcc.png" width="25"/> Charge Multiple<br>(Third)</td>
+    <td align='center'> <img align="center" src="https://i.imgur.com/6Avilcc.png" width="22"/> Charge Multiple<br>(Third)</td>
     <td>
-      <img align="center" src="https://gamepedia.cursecdn.com/terraria_gamepedia/9/9b/Lightning_Bug.png" width="20"/>
+      <img align="center" src="https://gamepedia.cursecdn.com/terraria_gamepedia/9/9b/Lightning_Bug.png" width="22"/>
       <a href='https://terraria.gamepedia.com/ightning_Bug'>3 Lightning Bugs</a><br>
-      <img align="center" src="https://i.imgur.com/6Avilcc.png" width="25"/>
+      <img align="center" src="https://i.imgur.com/6Avilcc.png" width="22"/>
       <a href='https://github.com/cheeeeeeeeeen/Chens-Gradius-Mod/wiki/Options-or-Multiples#base-accessories'>1 Option (Third)</a><br>
-      <img align="center" src="https://gamepedia.cursecdn.com/terraria_gamepedia/4/44/Soul_of_Might.gif" width="21"/>
+      <img align="center" src="https://gamepedia.cursecdn.com/terraria_gamepedia/4/44/Soul_of_Might.gif" width="22"/>
       <a href='https://terraria.gamepedia.com/Souls'>8 Souls of Might/Sight/Fright</a><br>
       <img align="center" src="https://gamepedia.cursecdn.com/terraria_gamepedia/d/d9/Hallowed_Bar.png" width="22"/>
       <a href='https://terraria.gamepedia.com/Hallowed_Bar'>12 Hallowed Bars</a><br>
@@ -82,13 +82,13 @@ The Charge Multiples are separated into a total of 4 accessories. Unlike other u
     </td>
   </tr>
   <tr>
-    <td align='center'> <img align="center" src="https://i.imgur.com/TjyFIkN.png" width="25"/> Charge Multiple<br>(Fourth)</td>
+    <td align='center'> <img align="center" src="https://i.imgur.com/TjyFIkN.png" width="22"/> Charge Multiple<br>(Fourth)</td>
     <td>
       <img align="center" src="https://gamepedia.cursecdn.com/terraria_gamepedia/3/3e/Truffle_Worm.png" width="22"/>
       <a href='https://terraria.gamepedia.com/Truffle_Worm'>1 Truffle Worm</a><br>
-      <img align="center" src="https://i.imgur.com/TjyFIkN.png" width="25"/>
+      <img align="center" src="https://i.imgur.com/TjyFIkN.png" width="22"/>
       <a href='https://github.com/cheeeeeeeeeen/Chens-Gradius-Mod/wiki/Options-or-Multiples#base-accessories'>1 Option (Fourth)</a><br>
-      <img align="center" src="https://gamepedia.cursecdn.com/terraria_gamepedia/3/36/Ectoplasm.png" width="20"/>
+      <img align="center" src="https://gamepedia.cursecdn.com/terraria_gamepedia/3/36/Ectoplasm.png" width="22"/>
       <a href='https://terraria.gamepedia.com/Ectoplasm'>15 Ectoplasm</a><br>
       <img align="center" src="https://gamepedia.cursecdn.com/terraria_gamepedia/9/94/Solar_Tablet_Fragment.png" width="22"/>
       <a href='https://terraria.gamepedia.com/Solar_Tablet_Fragment'>15 Solar Tablet Fragments</a><br>
