@@ -17,6 +17,10 @@ Upon aligning with the player vertically, they will start retreating horizontall
 </thead>
 <tbody>
   <tr>
+    <td>Classification</td>
+    <td><b>Small</b></td>
+  </tr>
+  <tr>
     <td>Base Health</td>
     <td align=center>110 (220 in Expert)</td>
   </tr>
