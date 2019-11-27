@@ -53,7 +53,7 @@ They have a chance to spawn in the Surface and Space. They will not spawn Underg
 
 # Origin
 
-Zalk is a variation of a **Fan** from the Gradius series. They are recurring enemies known for their grouped patterns which drops a **Power Capsule** only when every unit within the squadron is defeated. They were called Zalk in **Gradius II**.
+Zalk is a variation of a **Fan** from the **Gradius** series. They are recurring enemies known for their grouped patterns which drops a **Power Capsule** only when every unit within the squadron is defeated. They were called Zalk in **Gradius II**.
 
 They all have different movement patterns, but this mod implemented only the pattern as seen in the first Gradius game.
 
