@@ -6,6 +6,8 @@ Upon doing so, they move towards their target horizontally in a line. If one is 
 
 Upon aligning with the player vertically, they will start retreating horizontally, nearly doubling their speed and fire rate.
 
+They have a chance to spawn in the Surface and Space. They will not spawn Underground.
+
 # Stats
 
 <table>
