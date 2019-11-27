@@ -18,11 +18,11 @@ Upon aligning with the player vertically, they will start retreating horizontall
 <tbody>
   <tr>
     <td>Base Health</td>
-    <td align=center>110</td>
+    <td align=center>110 (220 in Expert)</td>
   </tr>
   <tr>
     <td>Base Damage</td>
-    <td align=center>100</td>
+    <td align=center>100 (200 in Expert)</td>
   </tr>
   <tr>
     <td>Defense</td>
