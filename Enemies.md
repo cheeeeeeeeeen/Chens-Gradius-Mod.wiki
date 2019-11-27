@@ -1,5 +1,7 @@
 This mod adds various enemies from the **Gradius** series. The mod will try to replicate their original behavior as seen from the original games as much as possible, but Terraria is not a Shoot-em-up game, so modifications will always be a solution for balance and feasibility of the implemented behavior.
 
+In this mod, all implemented enemies will have a 100% Knockback resistance. All enemies that are classified as **Large** or **Boss** will have a damage reduction of 95%. All enemies will also have their own respective banner, which also includes bosses.
+
 Below is a list of implemented enemies:
 
 * [[Big Core Custom]]
