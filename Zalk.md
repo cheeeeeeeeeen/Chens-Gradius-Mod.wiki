@@ -10,7 +10,41 @@ Upon aligning with the player vertically, they will start retreating horizontall
 
 <table>
 <thead>
+  <tr>
+    <th>Stat Name</th>
+    <th>Value</th>
+  </tr>
 </thead>
+<tbody>
+  <tr>
+    <td>Base Health</td>
+    <td align=center>110</td>
+  </tr>
+  <tr>
+    <td>Base Damage</td>
+    <td align=center>100</td>
+  </tr>
+  <tr>
+    <td>Defense</td>
+    <td align=center>40</td>
+  </tr>
+  <tr>
+    <td>Flying</td>
+    <td align=center>Yes</td>
+  </tr>
+  <tr>
+    <td>Phases through tiles</td>
+    <td align=center>Yes</td>
+  </tr>
+  <tr>
+    <td>Average Coin Drop</td>
+    <td align=center>2 <img src='https://gamepedia.cursecdn.com/terraria_gamepedia/4/4e/Silver_Coin.png'/></td>
+  </tr>
+</tbody>
 </table>
 
 # Origin
+
+Zalk is a variation of a **Fan** from the Gradius series. They are recurring enemies known for their grouped patterns which drops a **Power Capsule** only when every unit within the squadron is defeated. They were called Zalk in **Gradius II**.
+
+They all have different movement patterns, but this mod implemented only the pattern as seen in the first Gradius game.
