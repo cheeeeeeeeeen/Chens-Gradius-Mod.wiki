@@ -1,3 +1,9 @@
+0.10.0
+  - Implement Recurve Options
+  - Add new Cross Mod Content API for adding a custom damage type that is found on ModProjectile
+  - Change Option Seed crafting station to Work benches instead of Heavy work bench
+  - Add more Option rules for Calamity weapons
+
 0.9.8
   - Fix Rush desync issues and other enemies that might have a similar problem
   - Add an item which spawns Big Core
