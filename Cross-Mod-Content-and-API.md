@@ -43,10 +43,11 @@ This function will add an Option Rule in the lists that will be checked for Opti
   - Duplicating a lot that can cause lag or crash (e.g. Vilethorn causes infinite duplication due to the nature of how it works)
 - *Invoke #1:*&nbsp;&nbsp;&nbsp;`mod.Call("AddOptionRule", ProjectileID.Bee);`
   - Use this for adding a **vanilla** projectile in the rule list.
+  - Use this also for modded projectiles as long as the projectile integer type is known.
 - *Invoke #2:*&nbsp;&nbsp;&nbsp;`mod.Call("AddOptionRule", "Bluemagic", "PuriumArrowTrail");`
   - Use this for adding a **mod** projectile in the rule list.
   - Make sure to use internal names and not the display names.
-- *Where to put:* In your Mod's `Load()` override.
+- *Where to put:* In your Mod's `Load()` override, or anywhere if projectile addition is dynamic and projectile integer types are known.
 - *Returns:* `True` (Rule was added) or `False` (Rule already existing)
 
 # "AddCustomDamage"
