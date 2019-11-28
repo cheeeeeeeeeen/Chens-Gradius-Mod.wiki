@@ -119,7 +119,7 @@ The Recurve Options are separated into a total of 4 accessories. One may combine
 </thead>
 <tbody>
   <tr>
-    <td align='center'> <img align="center" src="https://i.imgur.com/7PHdx2g.png" width="22"/> Options type Aim<br>(1st & 2nd)</td>
+    <td align='center'> <img align="center" src="https://i.imgur.com/7PHdx2g.png" width="22"/> Options type Recurve<br>(1st & 2nd)</td>
     <td>
       <img align="center" src="https://i.imgur.com/RkxpJag.png" width="22"/>
       <a href='https://github.com/cheeeeeeeeeen/Chens-Gradius-Mod/wiki/Aim-Option#base-accessories'>Option type Recurve (First)<a><br>
