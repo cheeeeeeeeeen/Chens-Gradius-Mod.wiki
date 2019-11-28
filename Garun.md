@@ -1,10 +1,10 @@
 Garun is a fast enemy that moves in a sine wave pattern.
 
-Upon spawning, they choose a target. They will never change their targets after this. They travel eastward of westward depending on where their target is located.
+Upon spawning, they choose a target. They will never change their targets after this. They travel eastwards or westwards depending on where their target is located.
 
 Once they pass by the player, they will start to rapidly fire Bacterion Bullets towards the target.
 
-Their retalitation style is Spray, only triggered when they are defeated.
+Their retaliation style is Spray, only triggered when they are defeated.
 
 They have a chance to spawn in the Surface and Space. They will not spawn Underground.
 
