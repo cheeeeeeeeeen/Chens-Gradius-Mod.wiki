@@ -224,6 +224,7 @@ All other Option Types are upgraded from the standard option as an ingredient al
 * [[Aim Option]] - Specializes in being able to control your option's direction of fire.
 * [[Charge Multiple]] - Able to charge itself into a powerful piercing homing missile.
 * [[Freeze Option]] - Can freeze their movement path in place, but directly copy their host's relative position.
+* [[Recurve Option]] - Able to decrease/increase the space between each option allowing for concentrated or wide attacks.
 * [[Rotate Option]] - Can move in a pattern where the options circle around the host.
 * [[Search Option]] - Specializes in accuracy by seeking and pursuing hostiles, but with reduced firepower.
 
