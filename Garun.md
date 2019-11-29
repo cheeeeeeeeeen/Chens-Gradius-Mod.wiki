@@ -4,7 +4,7 @@ Upon spawning, they choose a target. They will never change their targets after 
 
 Once they pass by the player, they will start to rapidly fire Bacterion Bullets towards the target.
 
-Their retaliation style is Spray, only triggered when they are defeated.
+Their retaliation style is Spray, only triggered when they are defeated. However, the Bacterion Bullet accuracy of this one is accurate and very fast, so caution is advised.
 
 They have a chance to spawn in the Surface and Space. They will not spawn Underground.
 
