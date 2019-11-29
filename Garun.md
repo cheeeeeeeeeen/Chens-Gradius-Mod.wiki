@@ -32,7 +32,7 @@ They have a chance to spawn in the Surface and Space. They will not spawn Underg
   </tr>
   <tr>
     <td>Defense</td>
-    <td align=center>30</td>
+    <td align=center>30 (0%)</td>
   </tr>
   <tr>
     <td>Flying</td>
