@@ -44,7 +44,7 @@ They have a chance to spawn in the Surface and Space. They will not spawn Underg
   </tr>
   <tr>
     <td>Average Coin Drop</td>
-    <td align=center>100 <img src='https://gamepedia.cursecdn.com/terraria_gamepedia/4/4e/Silver_Coin.png'/></td>
+    <td align=center>10 <img src='https://gamepedia.cursecdn.com/terraria_gamepedia/4/4e/Silver_Coin.png'/></td>
   </tr>
 </tbody>
 </table>
