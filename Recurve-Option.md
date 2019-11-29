@@ -149,3 +149,5 @@ The Recurve Options are separated into a total of 4 accessories. One may combine
 </table>
 
 # Origin
+
+Based from the **Formation Options** from **Gradius III**, this mod also implemented the special action ability that is seen in the Spacing Options from **Gradius V**.
