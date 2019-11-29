@@ -150,4 +150,4 @@ The Recurve Options are separated into a total of 4 accessories. One may combine
 
 # Origin
 
-Based from the **Formation Options** from **Gradius III**, this mod also implemented the special action ability that is seen in the Spacing Options from **Gradius V**.
+Based from the **Formation Options** in **Gradius III**, this mod also implemented the special action ability that is seen in the Spacing Options from **Gradius V**. They were originally from Thunder Cross.
