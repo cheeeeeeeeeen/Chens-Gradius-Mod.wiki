@@ -30,14 +30,12 @@ This is a trait only displayed by the enemies if the world is in **Expert Mode**
 
 There are three kinds of retaliation styles implemented: **Spray**, **Spread** and **Explode**.
 
-<img src='https://i.imgur.com/zO56vpz.gif' align='left' title='Spray' height=180/>
+<img src='https://i.imgur.com/zO56vpz.gif' title='Spray' height=180/>
+<img src='https://i.imgur.com/ndsdq5v.gif' title='Spread' height=180/>
+<img src='https://i.imgur.com/ntXmRqj.gif' title='Explode' height=180/>
 
 **Spray** style is a single inaccurate bullet spawned towards the player. They are often faster with varying speeds than the main attacks of the enemies.
 
-<img src='https://i.imgur.com/ndsdq5v.gif' align='left' title='Spread' height=180/>
-
 **Spread** style is a group of bullets fired in a single shot towards the player. All of the bullets have the same speed, only their directions differ. They are accurate in a sense that the middle bullet will always be towards the player.
-
-<img src='https://i.imgur.com/ntXmRqj.gif' align='left' title='Explode' height=210/>
 
 **Explode** style is a group of bullets fired in all directions with equal distances from each other in a single shot. There is room for evasion here compared to Spread pattern, and are often slower. They also have multiple layers in different speeds.
