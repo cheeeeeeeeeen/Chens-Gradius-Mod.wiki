@@ -1,8 +1,10 @@
 <img src="https://i.imgur.com/QQXUqRt.gif" align='right' height='290'/>
 
-The Recurve Option inherits all characteristics of the standard Option. It is one of the direct upgrades from the standard Option. Their differences are: their color, in which the Recurve Option is cyan and that they posses a special ability.
+The Recurve Option is one of the Option Types that do not follow the standard movement behavior, however it is one of upgrades from the standard Option. They are cyan and turquoise in color.
 
-The Recurve Option is static in position, relative to the host, regardless of character movement. They will however follow the mouse cursors position and angle themselves towards it. By pressing the Option Action Key one can adjust the spacing between each Recurve Option in order to widen or shorten the gap. This allows for coverage of a wider or a more focused and smaller area.
+The Recurve Option is static in position, anchored on the host and relative to angle from the host towards the mouse cursor, regardless of character movement. By pressing the Option Action Key, one can adjust the spacing between each Recurve Option in order to widen or shorten the gap.
+
+The first Recurve Option accessory's visibility icon can be toggled to determine which side the option will spawn at. This is noticeable if the host had odd-numbered Options count.
 
 # Crafting
 
