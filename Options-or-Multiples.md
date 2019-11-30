@@ -53,12 +53,9 @@ Taking this into consideration, the player might want to choose one of the [[Opt
       <img align="center" src="https://gamepedia.cursecdn.com/terraria_gamepedia/a/a5/Topaz.png" width="22"/>
       <a href='https://terraria.gamepedia.com/Topaz'>5 Topaz</a>
     </td>
-    <td align='center' rowspan='8'>
-      <img align="center" src="https://gamepedia.cursecdn.com/terraria_gamepedia/0/0f/Furnace.png" width="22"/>
-      <a href='https://terraria.gamepedia.com/Furnace'>Furnance</a><br>
-      &<br>
+    <td align='center' rowspan='4'>
       <img align="center" src="https://gamepedia.cursecdn.com/terraria_gamepedia/c/c3/Iron_Anvil.png" width="22"/>
-      <a href='https://terraria.gamepedia.com/Anvil'>Anvil</a>
+      <a href='https://terraria.gamepedia.com/Anvil'>Any Anvil</a>
     </td>
   </tr>
   <tr>
@@ -126,6 +123,10 @@ Taking this into consideration, the player might want to choose one of the [[Opt
       <a href='https://terraria.gamepedia.com/Wire'>350 Wires</a><br>
       <img align="center" src="https://gamepedia.cursecdn.com/terraria_gamepedia/6/6a/Emerald.png" width="22"/>
       <a href='https://terraria.gamepedia.com/Emerald'>12 Emerald</a>
+    </td>
+    <td align='center' rowspan='4'>
+      <img align="center" src="https://gamepedia.cursecdn.com/terraria_gamepedia/3/3d/Mythril_Anvil.png" width="22"/>
+      <a href='https://terraria.gamepedia.com/Anvil'>Any Hardmode Anvil</a>
     </td>
   <tr>
     <td>
