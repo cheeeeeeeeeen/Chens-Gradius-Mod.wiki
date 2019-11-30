@@ -1,6 +1,6 @@
 ![Gradius Mod Banner](https://i.imgur.com/FKqzjlB.png)
 
-Welcome to the **Wiki of Chen's Gradius Mod**. From here, you will find useful information about the mod. Chen's Gradius Mod is a Terraria mod built through the **tModLoader API**, so this mod requires people who want to play this mod to have **[tModLoader v0.11.5](https://github.com/tModLoader/tModLoader/releases)** installed.
+Welcome to the **Wiki of Chen's Gradius Mod**. From here, you will find useful information about the mod. Chen's Gradius Mod is a Terraria mod built through the **tModLoader API**, so this mod requires people who want to play this mod to have **[tModLoader v0.11.5](https://github.com/tModLoader/tModLoader/releases)** installed. This wiki has information in this version of the mod: **0.10.1**
 
 # About
 
