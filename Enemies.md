@@ -16,7 +16,7 @@ Below is a list of implemented enemies:
 
 # Bacterion Bullet
 
-Most enemies fire a **Bacterion Bullet** which inflicts serious damage when a player or NPC is hit. This will be the main attack of all enemies to attack the players in a world.
+Most enemies fire a **Bacterion Bullet** which inflicts serious damage when a player or NPC is hit. This will be the main attack of all enemies to attack the players in a world. I has a notorious amount of 100 base damage (200 on **Expert Mode**).
 
 There are some exceptions like the [[Moai]] enemies who fire **Moai Bubbles** instead as their main attack. [[Big Core Custom]] also uses **Core Lasers** as their main attack instead.
 
