@@ -38,9 +38,6 @@ The Aim Options are separated into a total of 4 accessories. One may combine the
       <a href='https://terraria.gamepedia.com/Wire'>150 Wires</a>
     </td>
     <td align='center' rowspan='4'>
-      <img align="center" src="https://gamepedia.cursecdn.com/terraria_gamepedia/1/17/Tinkerer%27s_Workshop.png" width="22"/>
-      <a href='https://terraria.gamepedia.com/Tinkerer%27s_Workshop'>Tinkerer's Workshop</a><br>
-      &<br>
       <img align="center" src="https://gamepedia.cursecdn.com/terraria_gamepedia/3/36/Ammo_Box.png" width="22"/>
       <a href='https://terraria.gamepedia.com/Ammo_Box'>Ammo Box</a>
     </td>
@@ -49,7 +46,9 @@ The Aim Options are separated into a total of 4 accessories. One may combine the
     <td align='center'> <img align="center" src="https://i.imgur.com/2WfYZWV.png" width="22"/> Option type Aim<br>(Second)</td>
     <td>
       <img align="center" src="https://gamepedia.cursecdn.com/terraria_gamepedia/2/24/Suspicious_Looking_Eye.png" width="22"/>
-      <a href='https://terraria.gamepedia.com/Suspicious_Looking_Eye'>10 Suspicious Looking Eyes</a><br>
+      <a href='https://terraria.gamepedia.com/Suspicious_Looking_Eye'>5 Suspicious Looking Eyes</a><br>
+      <img align="center" src="https://gamepedia.cursecdn.com/terraria_gamepedia/5/54/Mechanical_Lens.png" width="22"/>
+      <a href='https://terraria.gamepedia.com/Mechanical_Lens'>1 Mechanical Lens</a><br>
       <img align="center" src="https://i.imgur.com/2WfYZWV.png" width="22"/>
       <a href='https://github.com/cheeeeeeeeeen/Chens-Gradius-Mod/wiki/Options-or-Multiples#base-accessories'>1 Option (Second)</a><br>
       <img align="center" src="https://gamepedia.cursecdn.com/terraria_gamepedia/3/3d/Soul_of_Light.gif" width="22"/>
@@ -68,7 +67,9 @@ The Aim Options are separated into a total of 4 accessories. One may combine the
     <td align='center'> <img align="center" src="https://i.imgur.com/6Avilcc.png" width="22"/> Option type Aim<br>(Third)</td>
     <td>
       <img align="center" src="https://gamepedia.cursecdn.com/terraria_gamepedia/6/60/Mechanical_Eye_%28old%29.png" width="22"/>
-      <a href='https://terraria.gamepedia.com/Mechanical_Eye'>15 Mechanical Eyes</a><br>
+      <a href='https://terraria.gamepedia.com/Mechanical_Eye'>8 Mechanical Eyes</a><br>
+      <img align="center" src="https://gamepedia.cursecdn.com/terraria_gamepedia/6/6d/Mechanical_Worm.png" width="22"/>
+      <a href='https://terraria.gamepedia.com/Mechanical_Worm'>7 Mechanical Worms</a><br>
       <img align="center" src="https://i.imgur.com/6Avilcc.png" width="22"/>
       <a href='https://github.com/cheeeeeeeeeen/Chens-Gradius-Mod/wiki/Options-or-Multiples#base-accessories'>1 Option (Third)</a><br>
       <img align="center" src="https://gamepedia.cursecdn.com/terraria_gamepedia/4/44/Soul_of_Might.gif" width="22"/>
@@ -86,8 +87,8 @@ The Aim Options are separated into a total of 4 accessories. One may combine the
     <td>
       <img align="center" src="https://gamepedia.cursecdn.com/terraria_gamepedia/0/0f/Rifle_Scope.png" width="22"/>
       <a href='https://terraria.gamepedia.com/Rifle_Scope'>1 Rifle Scope</a><br>
-      <img align="center" src="https://gamepedia.cursecdn.com/terraria_gamepedia/5/54/Mechanical_Lens.png" width="22"/>
-      <a href='https://terraria.gamepedia.com/Mechanical_Lens'>1 Mechanical Lens</a><br>
+      <img align="center" src="https://gamepedia.cursecdn.com/terraria_gamepedia/7/74/Binoculars.png" width="22"/>
+      <a href='https://terraria.gamepedia.com/Binoculars'>1 Binoculars</a><br>
       <img align="center" src="https://i.imgur.com/TjyFIkN.png" width="22"/>
       <a href='https://github.com/cheeeeeeeeeen/Chens-Gradius-Mod/wiki/Options-or-Multiples#base-accessories'>1 Option (Fourth)</a><br>
       <img align="center" src="https://gamepedia.cursecdn.com/terraria_gamepedia/3/36/Ectoplasm.png" width="22"/>
