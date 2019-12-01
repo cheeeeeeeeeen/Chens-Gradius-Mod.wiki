@@ -22,7 +22,7 @@ The Recurve Options are separated into a total of 4 accessories. One may combine
 </thead>
 <tbody>
   <tr>
-    <td align='center'><img align="center" src="https://i.imgur.com/RkxpJag.png" width="22"/> Option type Recurve<br>(First)</td>
+    <td align='center'><img align="center" src="https://i.imgur.com/RkxpJag.png" width="25"/> Option type Recurve<br>(First)</td>
     <td>
       <img align="center" src="https://i.imgur.com/M8ho0gD.png" width="22"/>
       <a href='https://terraria.gamepedia.com/Bows'>1 Demon/Tendon Bow</a><br>
@@ -45,7 +45,7 @@ The Recurve Options are separated into a total of 4 accessories. One may combine
     </td>
   </tr>
   <tr>
-    <td align='center'> <img align="center" src="https://i.imgur.com/2WfYZWV.png" width="22"/> Option type Recurve<br>(Second)</td>
+    <td align='center'> <img align="center" src="https://i.imgur.com/2WfYZWV.png" width="25"/> Option type Recurve<br>(Second)</td>
     <td>
       <img align="center" src="https://i.imgur.com/UiWALcQ.png" width="22"/>
       <a href='https://terraria.gamepedia.com/Molten_Fury'>1 Molten Fury</a><br>
@@ -66,7 +66,7 @@ The Recurve Options are separated into a total of 4 accessories. One may combine
     </td>
   </tr>
   <tr>
-    <td align='center'> <img align="center" src="https://i.imgur.com/6Avilcc.png" width="22"/> Option type Recurve<br>(Third)</td>
+    <td align='center'> <img align="center" src="https://i.imgur.com/6Avilcc.png" width="25"/> Option type Recurve<br>(Third)</td>
     <td>
       <img align="center" src="https://i.imgur.com/E82JO39.png" width="22"/>
       <a href='https://terraria.gamepedia.com/Ice_Bow'>1 Ice Bow</a><br>
@@ -85,7 +85,7 @@ The Recurve Options are separated into a total of 4 accessories. One may combine
     </td>
   </tr>
   <tr>
-    <td align='center'> <img align="center" src="https://i.imgur.com/TjyFIkN.png" width="22"/> Option type Recurve<br>(Fourth)</td>
+    <td align='center'> <img align="center" src="https://i.imgur.com/TjyFIkN.png" width="25"/> Option type Recurve<br>(Fourth)</td>
     <td>
       <img align="center" src="https://i.imgur.com/KPDZoS3.png" width="22"/>
       <a href='https://terraria.gamepedia.com/Pulse_Bow'>1 Pulse Bow</a><br>
@@ -118,7 +118,7 @@ The Recurve Options are separated into a total of 4 accessories. One may combine
 </thead>
 <tbody>
   <tr>
-    <td align='center'> <img align="center" src="https://i.imgur.com/7PHdx2g.png" width="22"/> Options type Recurve<br>(1st & 2nd)</td>
+    <td align='center'> <img align="center" src="https://i.imgur.com/7PHdx2g.png" width="26"/> Options type Recurve<br>(1st & 2nd)</td>
     <td>
       <img align="center" src="https://i.imgur.com/RkxpJag.png" width="22"/>
       <a href='https://github.com/cheeeeeeeeeen/Chens-Gradius-Mod/wiki/Aim-Option#base-accessories'>Option type Recurve (First)<a><br>
@@ -127,12 +127,12 @@ The Recurve Options are separated into a total of 4 accessories. One may combine
       <img align="center" src="https://i.imgur.com/FrnPzPI.png" width="22"/>
       <a href='https://terraria.gamepedia.com/Chlorophyte_Ore'>5 Chlorophyte Ores</a>
     <td rowspan='2' align='center'>
-      <img align="center" src="https://gamepedia.cursecdn.com/terraria_gamepedia/1/17/Tinkerer%27s_Workshop.png" width="22"/>
+      <img align="center" src="https://gamepedia.cursecdn.com/terraria_gamepedia/1/17/Tinkerer%27s_Workshop.png" width="24"/>
       <a href='https://terraria.gamepedia.com/Tinkerer%27s_Workshop'>Tinkerer's Workshop</a>
     </td>
   </tr>
   <tr>
-    <td align='center'> <img align="center" src="https://i.imgur.com/xTCTvfo.png" width="22"/> Options type Recurve<br>(3rd & 4th)</td>
+    <td align='center'> <img align="center" src="https://i.imgur.com/xTCTvfo.png" width="26"/> Options type Recurve<br>(3rd & 4th)</td>
     <td>
       <img align="center" src="https://i.imgur.com/6Avilcc.png" width="22"/>
       <a href='https://github.com/cheeeeeeeeeen/Chens-Gradius-Mod/wiki/Aim-Option#base-accessories'>Option type Recurve (Third)<a><br>
