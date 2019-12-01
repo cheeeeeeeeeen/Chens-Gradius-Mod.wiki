@@ -1,5 +1,3 @@
-<img src='https://i.imgur.com/xMaQ2eA.gif' align='right'/>
-
 The Moai is an Eastern Head statue that tries to kill the player! They seem to be Bacterian in nature. What could this mean?
 
 The Moai enemies act as turrets. They are invulnerable from all damage apart from their only weakness. They only attack if they detect an enemy in front of them. They attack using Moai Bubbles. These bubbles block projectiles and can be destroyed with enough damage or penetration. When they attack, they open their mouths. This is only the only time they expose their weakness: their open mouth. To inflict damage to the Moai, the player must be facing towards the Moai. The Moai cannot be damaged from behind. The player's attacks must also land a hit on the mouth.
