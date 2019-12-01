@@ -1,3 +1,5 @@
+<img src='https://i.imgur.com/xMaQ2eA.gif' align='right'/>
+
 Dagoom is a stationary enemy which spawns other enemies. In this mod, they will only spawn [[Rush]]. They can spawn on the ground or on the ceiling. When spawning on the ceiling, they will appear vertically inversed and spawn Bacterion fighters downwards. Dagoom will target the closest player upon opening its hatch, and assign these targets to the newly spawned [[Rush]] enemies.
 
 It has 2 retaliation styles. It has a style of Spray when receiving damage, firing Bacterion bullets towards the player inaccurately. It has a style of Explode when defeated, spawning 2 layers of Bacterion bullets, each layer having 16 bullets spread out equally in all directions.
