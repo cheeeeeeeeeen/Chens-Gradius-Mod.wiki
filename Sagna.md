@@ -1,3 +1,5 @@
+<img src='https://i.imgur.com/dO3k6Fu.gif' height='250' align='right'/>
+
 Sagna is a weird spinning locomotive weapon, able to send itself flying from the ground. With enough power, it will be able to spray Bacterion Bullets in all directions. In this mod, it will spray Bacterion Bullets after it is about to fall from a jump. When they bump into an obstacle, they simply go the other direction and continue spraying whenever possible.
 
 These weapons may spawn bouncing off on ground, or the ceiling. Their retaliation style is Spread, even though it looks like an Explode type. The reason why this is a Spread style is due to it having one Bacterion Bullet basis for equally distributing the distances among the bullets. This one bullet will always be directed towards the player, where as the Explode style has no targets.
