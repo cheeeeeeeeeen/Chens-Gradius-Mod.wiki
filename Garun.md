@@ -1,4 +1,4 @@
-<img src='https://i.imgur.com/IJpK9AK.gif' height='230' align='right'/>
+<img src='https://i.imgur.com/IJpK9AK.gif' height='260' align='right'/>
 
 Garun is a fast enemy that moves in a sine wave pattern.
 
