@@ -30,13 +30,13 @@ The Search Options are separated into a total of 4 accessories. One may combine 
       <a href='https://terraria.gamepedia.com/Radar'>1 Radar</a><br>
       <img align="center" src="https://i.imgur.com/RkxpJag.png" width="22"/>
       <a href='https://github.com/cheeeeeeeeeen/Chens-Gradius-Mod/wiki/Options-or-Multiples#base-accessories'>1 Option (First)</a><br>
-      <img align="center" src="https://gamepedia.cursecdn.com/terraria_gamepedia/3/3f/Gel.png" width="22"/>
+      <img align="center" src="https://i.imgur.com/foNb4PG.png" width="22"/>
       <a href='https://terraria.gamepedia.com/Gel'>50 Gel</a><br>
-      <img align="center" src="https://gamepedia.cursecdn.com/terraria_gamepedia/2/2c/Bone.png" width="22"/>
+      <img align="center" src="https://i.imgur.com/X2aC4iH.png" width="22"/>
       <a href='https://terraria.gamepedia.com/Bone'>75 Bones</a><br>
       <img align="center" src="https://gamepedia.cursecdn.com/terraria_gamepedia/d/d2/Platinum_Bar.png" width="22"/>
       <a href='https://terraria.gamepedia.com/Platinum_Bar'>10 Platinum/Gold Bars</a><br>
-      <img align="center" src="https://gamepedia.cursecdn.com/terraria_gamepedia/7/77/Wire.png" width="22"/>
+      <img align="center" src="https://i.imgur.com/PzbnNv5.png" width="22"/>
       <a href='https://terraria.gamepedia.com/Wire'>150 Wires</a>
     </td>
     <td align='center' rowspan='4'>
@@ -63,7 +63,7 @@ The Search Options are separated into a total of 4 accessories. One may combine 
       <a href='https://terraria.gamepedia.com/Palladium_Bar'>10 Palladium/Cobalt Bars</a><br>
       <img align="center" src="https://gamepedia.cursecdn.com/terraria_gamepedia/f/f1/Copper_Bar.png" width="22"/>
       <a href='https://terraria.gamepedia.com/Copper_Bar'>40 Copper/Tin Bars</a><br>
-      <img align="center" src="https://gamepedia.cursecdn.com/terraria_gamepedia/7/77/Wire.png" width="22"/>
+      <img align="center" src="https://i.imgur.com/PzbnNv5.png" width="22"/>
       <a href='https://terraria.gamepedia.com/Wire'>200 Wires</a>
     </td>
   </tr>
@@ -82,7 +82,7 @@ The Search Options are separated into a total of 4 accessories. One may combine 
       <a href='https://terraria.gamepedia.com/Hallowed_Bar'>12 Hallowed Bars</a><br>
       <img align="center" src="https://gamepedia.cursecdn.com/terraria_gamepedia/9/94/Silver_Bar.png" width="22"/>
       <a href='https://terraria.gamepedia.com/Silver_Bar'>50 Silver/Tungsten Bars</a><br>
-      <img align="center" src="https://gamepedia.cursecdn.com/terraria_gamepedia/7/77/Wire.png" width="22"/>
+      <img align="center" src="https://i.imgur.com/PzbnNv5.png" width="22"/>
       <a href='https://terraria.gamepedia.com/Wire'>250 Wires</a>
     </td>
   </tr>
@@ -95,13 +95,13 @@ The Search Options are separated into a total of 4 accessories. One may combine 
       <a href='https://terraria.gamepedia.com/Metal_Detector'>1 Metal Detector</a><br>
       <img align="center" src="https://i.imgur.com/TjyFIkN.png" width="22"/>
       <a href='https://github.com/cheeeeeeeeeen/Chens-Gradius-Mod/wiki/Options-or-Multiples#base-accessories'>1 Option (Fourth)</a><br>
-      <img align="center" src="https://gamepedia.cursecdn.com/terraria_gamepedia/3/36/Ectoplasm.png" width="22"/>
+      <img align="center" src="https://i.imgur.com/PYhVLxH.png" width="22"/>
       <a href='https://terraria.gamepedia.com/Ectoplasm'>15 Ectoplasm</a><br>
       <img align="center" src="https://gamepedia.cursecdn.com/terraria_gamepedia/9/94/Solar_Tablet_Fragment.png" width="22"/>
       <a href='https://terraria.gamepedia.com/Solar_Tablet_Fragment'>15 Solar Tablet Fragments</a><br>
       <img align="center" src="https://gamepedia.cursecdn.com/terraria_gamepedia/0/03/Chlorophyte_Bar.png" width="22"/>
       <a href='https://terraria.gamepedia.com/Chlorophyte_Bar'>20 Chlorophyte Bars</a><br>
-      <img align="center" src="https://gamepedia.cursecdn.com/terraria_gamepedia/7/77/Wire.png" width="22"/>
+      <img align="center" src="https://i.imgur.com/PzbnNv5.png" width="22"/>
       <a href='https://terraria.gamepedia.com/Wire'>300 Wires</a>
     </td>
   </tr>
@@ -126,7 +126,7 @@ The Search Options are separated into a total of 4 accessories. One may combine 
       <a href='https://github.com/cheeeeeeeeeen/Chens-Gradius-Mod/wiki/Search-Option#base-accessories'>Option type Search (First)<a><br>
       <img align="center" src="https://i.imgur.com/2WfYZWV.png" width="22"/>
       <a href='https://github.com/cheeeeeeeeeen/Chens-Gradius-Mod/wiki/Search-Option#base-accessories'>Option type Search (Second)</a><br>
-      <img align="center" src="https://gamepedia.cursecdn.com/terraria_gamepedia/5/5b/Chlorophyte_Ore.png" width="22"/>
+      <img align="center" src="https://i.imgur.com/FrnPzPI.png" width="22"/>
       <a href='https://terraria.gamepedia.com/Chlorophyte_Ore'>5 Chlorophyte Ores</a>
     <td rowspan='2' align='center'>
       <img align="center" src="https://gamepedia.cursecdn.com/terraria_gamepedia/1/17/Tinkerer%27s_Workshop.png" width="22"/>
@@ -140,7 +140,7 @@ The Search Options are separated into a total of 4 accessories. One may combine 
       <a href='https://github.com/cheeeeeeeeeen/Chens-Gradius-Mod/wiki/Search-Option#base-accessories'>Option type Search (Third)<a><br>
       <img align="center" src="https://i.imgur.com/TjyFIkN.png" width="22"/>
       <a href='https://github.com/cheeeeeeeeeen/Chens-Gradius-Mod/wiki/Search-Option#base-accessories'>Option type Search (Fourth)</a><br>
-      <img align="center" src="https://gamepedia.cursecdn.com/terraria_gamepedia/c/cb/Beetle_Husk.png" width="22"/>
+      <img align="center" src="https://i.imgur.com/uUEf4oP.png" width="22"/>
       <a href='https://terraria.gamepedia.com/Beetle_Husk'>5 Beetle Husk</a>
     </td>
   </tr>
