@@ -1,7 +1,11 @@
 <img src='https://i.imgur.com/x6et8Zl.gif' align='right' height='240'/>
 
-Ducker is a bipedal walker unit designed to act as a mobile anti-air unit.
+Ducker is a bipedal walker unit designed to act as a mobile anti-air unit. It can suppress target movement by firing 2-way angled shots towards their target. They also have a fast fire rate compared to others.
 
+It moves by land either on the floor or ceiling. When the Ducker meets an obstacle, the bipedal unit attempts to jump over it.
+
+It has a retaliation style of Spray. The Bacterion Bullet spawned by retaliation is fast and accurate towards the target.
+ 
 # Stats
 
 <table>
@@ -45,8 +49,8 @@ Ducker is a bipedal walker unit designed to act as a mobile anti-air unit.
 
 # Origin
 
-The first boss created in the Gradius series and is a recurring boss and later as a staple enemy. They are known for its simple movement and attack pattern. With each appearance it makes, a noticeable improvement can be observed.
+The Ducker is one of the recurring enemies that appears a lot in the **Gradius** series in different variations and forms. They can have different attack patterns.
 
-In this mod, it retains its behavior of moving up and down, but this time, fluidly. It also does not stop moving whilst attacking.
+The mod combined behaviors from different games of the Ducker so that it would behave well in the environment of Terraria.
 
 For reference: [Ducker](https://gradius.fandom.com/wiki/Ducker)
