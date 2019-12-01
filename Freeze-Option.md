@@ -66,7 +66,7 @@ The Freeze Options are separated into a total of 4 accessories. One may combine 
     <td align='center'> <img align="center" src="https://i.imgur.com/LsZW4r1.png" width="22"/> Option type Freeze<br>(Third)</td>
     <td>
       <img align="center" src="https://gamepedia.cursecdn.com/terraria_gamepedia/2/25/Frost_Core.png" width="22"/>
-      <a href='https://terraria.gamepedia.com/Frost_Core'>5 Forst Cores</a><br>
+      <a href='https://terraria.gamepedia.com/Frost_Core'>5 Frost Cores</a><br>
       <img align="center" src="https://i.imgur.com/6Avilcc.png" width="22"/>
       <a href='https://github.com/cheeeeeeeeeen/Chens-Gradius-Mod/wiki/Options-or-Multiples#base-accessories'>1 Option (Third)</a><br>
       <img align="center" src="https://gamepedia.cursecdn.com/terraria_gamepedia/4/44/Soul_of_Might.gif" width="22"/>
