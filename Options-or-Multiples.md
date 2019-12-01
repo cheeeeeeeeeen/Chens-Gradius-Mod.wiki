@@ -42,15 +42,15 @@ Taking this into consideration, the player might want to choose one of the [[Opt
     <td>
       <img align="center" src="https://i.imgur.com/F0eU8Ew.png" width="22"/>
       <a href='https://github.com/cheeeeeeeeeen/Chens-Gradius-Mod/wiki/Option-Seed'>1 Option Seed</a><br>
-      <img align="center" src="https://gamepedia.cursecdn.com/terraria_gamepedia/3/3f/Gel.png" width="22"/>
+      <img align="center" src="https://i.imgur.com/foNb4PG.png" width="22"/>
       <a href='https://terraria.gamepedia.com/Gel'>70 Gel</a><br>
-      <img align="center" src="https://gamepedia.cursecdn.com/terraria_gamepedia/2/2c/Bone.png" width="22"/>
+      <img align="center" src="https://i.imgur.com/X2aC4iH.png" width="22"/>
       <a href='https://terraria.gamepedia.com/Bone'>105 Bones</a><br>
       <img align="center" src="https://gamepedia.cursecdn.com/terraria_gamepedia/d/d2/Platinum_Bar.png" width="22"/>
       <a href='https://terraria.gamepedia.com/Platinum_Bar'>14 Platinum/Gold Bars</a><br>
-      <img align="center" src="https://gamepedia.cursecdn.com/terraria_gamepedia/7/77/Wire.png" width="22"/>
+      <img align="center" src="https://i.imgur.com/PzbnNv5.png" width="22"/>
       <a href='https://terraria.gamepedia.com/Wire'>210 Wires</a><br>
-      <img align="center" src="https://gamepedia.cursecdn.com/terraria_gamepedia/a/a5/Topaz.png" width="22"/>
+      <img align="center" src="https://i.imgur.com/EKsZOe3.png" width="22"/>
       <a href='https://terraria.gamepedia.com/Topaz'>5 Topaz</a>
     </td>
     <td align='center' rowspan='4'>
@@ -60,15 +60,15 @@ Taking this into consideration, the player might want to choose one of the [[Opt
   </tr>
   <tr>
     <td>
-      <img align="center" src="https://gamepedia.cursecdn.com/terraria_gamepedia/3/3f/Gel.png" width="22"/>
+      <img align="center" src="https://i.imgur.com/foNb4PG.png" width="22"/>
       <a href='https://terraria.gamepedia.com/Gel'>100 Gel</a><br>
-      <img align="center" src="https://gamepedia.cursecdn.com/terraria_gamepedia/2/2c/Bone.png" width="22"/>
+      <img align="center" src="https://i.imgur.com/X2aC4iH.png" width="22"/>
       <a href='https://terraria.gamepedia.com/Bone'>150 Bones</a><br>
       <img align="center" src="https://gamepedia.cursecdn.com/terraria_gamepedia/d/d2/Platinum_Bar.png" width="22"/>
       <a href='https://terraria.gamepedia.com/Platinum_Bar'>20 Platinum/Gold Bars</a><br>
-      <img align="center" src="https://gamepedia.cursecdn.com/terraria_gamepedia/7/77/Wire.png" width="22"/>
+      <img align="center" src="https://i.imgur.com/PzbnNv5.png" width="22"/>
       <a href='https://terraria.gamepedia.com/Wire'>300 Wires</a><br>
-      <img align="center" src="https://gamepedia.cursecdn.com/terraria_gamepedia/a/a5/Topaz.png" width="22"/>
+      <img align="center" src="https://i.imgur.com/EKsZOe3.png" width="22"/>
       <a href='https://terraria.gamepedia.com/Topaz'>8 Topaz</a>
     </td>
   </tr>
@@ -85,9 +85,9 @@ Taking this into consideration, the player might want to choose one of the [[Opt
       <a href='https://terraria.gamepedia.com/Palladium_Bar'>14 Palladium/Cobalt Bars</a><br>
       <img align="center" src="https://gamepedia.cursecdn.com/terraria_gamepedia/f/f1/Copper_Bar.png" width="22"/>
       <a href='https://terraria.gamepedia.com/Copper_Bar'>56 Copper/Tin Bars</a><br>
-      <img align="center" src="https://gamepedia.cursecdn.com/terraria_gamepedia/7/77/Wire.png" width="22"/>
+      <img align="center" src="https://i.imgur.com/PzbnNv5.png" width="22"/>
       <a href='https://terraria.gamepedia.com/Wire'>280 Wires</a><br>
-      <img align="center" src="https://gamepedia.cursecdn.com/terraria_gamepedia/f/f7/Sapphire.png" width="22"/>
+      <img align="center" src="https://i.imgur.com/5IxDPpR.png" width="22"/>
       <a href='https://terraria.gamepedia.com/Sapphire'>8 Sapphire</a>
     </td>
    <tr> 
@@ -100,9 +100,9 @@ Taking this into consideration, the player might want to choose one of the [[Opt
       <a href='https://terraria.gamepedia.com/Palladium_Bar'>20 Palladium/Cobalt Bars</a><br>
       <img align="center" src="https://gamepedia.cursecdn.com/terraria_gamepedia/f/f1/Copper_Bar.png" width="22"/>
       <a href='https://terraria.gamepedia.com/Copper_Bar'>80 Copper/Tin Bars</a><br>
-      <img align="center" src="https://gamepedia.cursecdn.com/terraria_gamepedia/7/77/Wire.png" width="22"/>
+      <img align="center" src="https://i.imgur.com/PzbnNv5.png" width="22"/>
       <a href='https://terraria.gamepedia.com/Wire'>400 Wires</a><br>
-      <img align="center" src="https://gamepedia.cursecdn.com/terraria_gamepedia/f/f7/Sapphire.png" width="22"/>
+      <img align="center" src="https://i.imgur.com/5IxDPpR.png" width="22"/>
       <a href='https://terraria.gamepedia.com/Sapphire'>12 Sapphire</a>
     </td>
   </tr>
@@ -119,9 +119,9 @@ Taking this into consideration, the player might want to choose one of the [[Opt
       <a href='https://terraria.gamepedia.com/Hallowed_Bar'>17 Hallowed Bars</a><br>
       <img align="center" src="https://gamepedia.cursecdn.com/terraria_gamepedia/9/94/Silver_Bar.png" width="22"/>
       <a href='https://terraria.gamepedia.com/Silver_Bar'>70 Silver/Tungsten Bars</a><br>
-      <img align="center" src="https://gamepedia.cursecdn.com/terraria_gamepedia/7/77/Wire.png" width="22"/>
+      <img align="center" src="https://i.imgur.com/PzbnNv5.png" width="22"/>
       <a href='https://terraria.gamepedia.com/Wire'>350 Wires</a><br>
-      <img align="center" src="https://gamepedia.cursecdn.com/terraria_gamepedia/6/6a/Emerald.png" width="22"/>
+      <img align="center" src="https://i.imgur.com/Aj9N6yR.png" width="22"/>
       <a href='https://terraria.gamepedia.com/Emerald'>12 Emerald</a>
     </td>
     <td align='center' rowspan='4'>
@@ -136,9 +136,9 @@ Taking this into consideration, the player might want to choose one of the [[Opt
       <a href='https://terraria.gamepedia.com/Hallowed_Bar'>25 Hallowed Bars</a><br>
       <img align="center" src="https://gamepedia.cursecdn.com/terraria_gamepedia/9/94/Silver_Bar.png" width="22"/>
       <a href='https://terraria.gamepedia.com/Silver_Bar'>100 Silver/Tungsten Bars</a><br>
-      <img align="center" src="https://gamepedia.cursecdn.com/terraria_gamepedia/7/77/Wire.png" width="22"/>
+      <img align="center" src="https://i.imgur.com/PzbnNv5.png" width="22"/>
       <a href='https://terraria.gamepedia.com/Wire'>500 Wires</a><br>
-      <img align="center" src="https://gamepedia.cursecdn.com/terraria_gamepedia/6/6a/Emerald.png" width="22"/>
+      <img align="center" src="https://i.imgur.com/Aj9N6yR.png" width="22"/>
       <a href='https://terraria.gamepedia.com/Emerald'>18 Emerald</a>
     </td>
   </tr>
@@ -147,28 +147,28 @@ Taking this into consideration, the player might want to choose one of the [[Opt
     <td>
       <img align="center" src="https://i.imgur.com/F0eU8Ew.png" width="22"/>
       <a href='https://github.com/cheeeeeeeeeen/Chens-Gradius-Mod/wiki/Option-Seed'>1 Option Seed</a><br>
-      <img align="center" src="https://gamepedia.cursecdn.com/terraria_gamepedia/3/36/Ectoplasm.png" width="22"/>
+      <img align="center" src="https://i.imgur.com/PYhVLxH.png" width="22"/>
       <a href='https://terraria.gamepedia.com/Ectoplasm'>21 Ectoplasm</a><br>
       <img align="center" src="https://gamepedia.cursecdn.com/terraria_gamepedia/9/94/Solar_Tablet_Fragment.png" width="22"/>
       <a href='https://terraria.gamepedia.com/Solar_Tablet_Fragment'>21 Solar Tablet Fragments</a><br>
       <img align="center" src="https://gamepedia.cursecdn.com/terraria_gamepedia/0/03/Chlorophyte_Bar.png" width="22"/>
       <a href='https://terraria.gamepedia.com/Chlorophyte_Bar'>28 Chlorophyte Bars</a><br>
-      <img align="center" src="https://gamepedia.cursecdn.com/terraria_gamepedia/7/77/Wire.png" width="22"/>
+      <img align="center" src="https://i.imgur.com/PzbnNv5.png" width="22"/>
       <a href='https://terraria.gamepedia.com/Wire'>420 Wires</a><br>
-      <img align="center" src="https://gamepedia.cursecdn.com/terraria_gamepedia/a/a9/Ruby.png" width="22"/>
+      <img align="center" src="https://i.imgur.com/UIqNlAb.png" width="22"/>
       <a href='https://terraria.gamepedia.com/Ruby'>16 Ruby</a>
     </td>
   <tr>
     <td>
-      <img align="center" src="https://gamepedia.cursecdn.com/terraria_gamepedia/3/36/Ectoplasm.png" width="22"/>
+      <img align="center" src="https://i.imgur.com/PYhVLxH.png" width="22"/>
       <a href='https://terraria.gamepedia.com/Ectoplasm'>30 Ectoplasm</a><br>
       <img align="center" src="https://gamepedia.cursecdn.com/terraria_gamepedia/9/94/Solar_Tablet_Fragment.png" width="22"/>
       <a href='https://terraria.gamepedia.com/Solar_Tablet_Fragment'>30 Solar Tablet Fragments</a><br>
       <img align="center" src="https://gamepedia.cursecdn.com/terraria_gamepedia/0/03/Chlorophyte_Bar.png" width="22"/>
       <a href='https://terraria.gamepedia.com/Chlorophyte_Bar'>40 Chlorophyte Bars</a><br>
-      <img align="center" src="https://gamepedia.cursecdn.com/terraria_gamepedia/7/77/Wire.png" width="22"/>
+      <img align="center" src="https://i.imgur.com/PzbnNv5.png" width="22"/>
       <a href='https://terraria.gamepedia.com/Wire'>600 Wires</a><br>
-      <img align="center" src="https://gamepedia.cursecdn.com/terraria_gamepedia/a/a9/Ruby.png" width="22"/>
+      <img align="center" src="https://i.imgur.com/UIqNlAb.png" width="22"/>
       <a href='https://terraria.gamepedia.com/Ruby'>24 Ruby</a>
     </td>
   </tr>
@@ -195,7 +195,7 @@ Taking this into consideration, the player might want to choose one of the [[Opt
       <a href='https://github.com/cheeeeeeeeeen/Chens-Gradius-Mod/wiki/Options-or-Multiples#base-accessories'>Option (First)<a><br>
       <img align="center" src="https://i.imgur.com/2WfYZWV.png" width="22"/>
       <a href='https://github.com/cheeeeeeeeeen/Chens-Gradius-Mod/wiki/Options-or-Multiples#base-accessories'>Option (Second)</a><br>
-      <img align="center" src="https://gamepedia.cursecdn.com/terraria_gamepedia/5/5b/Chlorophyte_Ore.png" width="22"/>
+      <img align="center" src="https://i.imgur.com/FrnPzPI.png" width="22"/>
       <a href='https://terraria.gamepedia.com/Chlorophyte_Ore'>5 Chlorophyte Ores</a>
     <td rowspan='2' align='center'>
       <img align="center" src="https://gamepedia.cursecdn.com/terraria_gamepedia/1/17/Tinkerer%27s_Workshop.png" width="22"/>
@@ -209,7 +209,7 @@ Taking this into consideration, the player might want to choose one of the [[Opt
       <a href='https://github.com/cheeeeeeeeeen/Chens-Gradius-Mod/wiki/Options-or-Multiples#base-accessories'>Option (Third)<a><br>
       <img align="center" src="https://i.imgur.com/TjyFIkN.png" width="22"/>
       <a href='https://github.com/cheeeeeeeeeen/Chens-Gradius-Mod/wiki/Options-or-Multiples#base-accessories'>Option (Fourth)</a><br>
-      <img align="center" src="https://gamepedia.cursecdn.com/terraria_gamepedia/c/cb/Beetle_Husk.png" width="22"/>
+      <img align="center" src="https://i.imgur.com/uUEf4oP.png" width="22"/>
       <a href='https://terraria.gamepedia.com/Beetle_Husk'>5 Beetle Husk</a>
     </td>
   </tr>
