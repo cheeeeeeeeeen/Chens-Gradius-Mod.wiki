@@ -6,6 +6,8 @@ These long-ranged turrets can be stationed on ground or the ceiling.
 
 Grazia has a retaliation style of Spread upon destruction. They will release 3 compact Bacterion Bullets towards the nearest target.
 
+They have a chance to spawn in the sky, surface and underground caverns. It will, however, not spawn in space.
+
 # Stats
 
 <table>
