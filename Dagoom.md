@@ -49,7 +49,7 @@ They have a chance to spawn anywhere in the world. They can only spawn when tile
 
 # Origin
 
-Dagoiom is one of the famous recurring enemies from the **Gradius** series. They are known for their different variations in each stage, but they all do the same thing: spawn Bacterion Fighters.
+Dagoom is one of the famous recurring enemies from the **Gradius** series. They are known for their different variations in each stage, but they all do the same thing: spawn Bacterion Fighters.
 
 The mod implemented exactly how they behave originally.
 
