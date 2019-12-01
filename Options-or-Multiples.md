@@ -189,7 +189,7 @@ Taking this into consideration, the player might want to choose one of the [[Opt
 </thead>
 <tbody>
   <tr>
-    <td align='center'> <img align="center" src="https://i.imgur.com/ZXm4GGx.png?1" width="26"/> Options<br>(1st & 2nd)</td>
+    <td align='center'> <img align="center" src="https://i.imgur.com/jwGuDpd.png" width="26"/> Options<br>(1st & 2nd)</td>
     <td>
       <img align="center" src="https://i.imgur.com/RkxpJag.png" width="22"/>
       <a href='https://github.com/cheeeeeeeeeen/Chens-Gradius-Mod/wiki/Options-or-Multiples#base-accessories'>Option (First)<a><br>
@@ -203,7 +203,7 @@ Taking this into consideration, the player might want to choose one of the [[Opt
     </td>
   </tr>
   <tr>
-    <td align='center'> <img align="center" src="https://i.imgur.com/SWaCOik.png?1" width="26"/> Options<br>(3rd & 4th)</td>
+    <td align='center'> <img align="center" src="https://i.imgur.com/EsUJen7.png" width="26"/> Options<br>(3rd & 4th)</td>
     <td>
       <img align="center" src="https://i.imgur.com/6Avilcc.png" width="22"/>
       <a href='https://github.com/cheeeeeeeeeen/Chens-Gradius-Mod/wiki/Options-or-Multiples#base-accessories'>Option (Third)<a><br>
