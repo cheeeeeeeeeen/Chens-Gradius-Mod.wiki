@@ -5,6 +5,8 @@ Ducker is a bipedal walker unit designed to act as a mobile anti-air unit. It ca
 It moves by land either on the floor or ceiling. When the Ducker meets an obstacle, the bipedal unit attempts to jump over it.
 
 It has a retaliation style of Spray. The Bacterion Bullet spawned by retaliation is fast and accurate towards the target.
+
+Duckers have a chance to spawn in areas below the surface and above the underworld.
  
 # Stats
 
