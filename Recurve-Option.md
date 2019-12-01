@@ -24,19 +24,19 @@ The Recurve Options are separated into a total of 4 accessories. One may combine
   <tr>
     <td align='center'><img align="center" src="https://i.imgur.com/RkxpJag.png" width="22"/> Option type Recurve<br>(First)</td>
     <td>
-      <img align="center" src="https://gamepedia.cursecdn.com/terraria_gamepedia/7/73/Demon_Bow.png" width="22"/>
+      <img align="center" src="https://i.imgur.com/M8ho0gD.png" width="22"/>
       <a href='https://terraria.gamepedia.com/Bows'>1 Demon/Tendon Bow</a><br>
-      <img align="center" src="https://gamepedia.cursecdn.com/terraria_gamepedia/d/dc/Wooden_Boomerang.png" width="22"/>
+      <img align="center" src="https://i.imgur.com/TBz36mN.png" width="22"/>
       <a href='https://terraria.gamepedia.com/Wooden_Boomerang'>1 Wooden Boomerang</a><br>
       <img align="center" src="https://i.imgur.com/RkxpJag.png" width="22"/>
       <a href='https://github.com/cheeeeeeeeeen/Chens-Gradius-Mod/wiki/Options-or-Multiples#base-accessories'>1 Option (First)</a><br>
-      <img align="center" src="https://gamepedia.cursecdn.com/terraria_gamepedia/3/3f/Gel.png" width="22"/>
+      <img align="center" src="https://i.imgur.com/foNb4PG.png" width="22"/>
       <a href='https://terraria.gamepedia.com/Gel'>50 Gel</a><br>
-      <img align="center" src="https://gamepedia.cursecdn.com/terraria_gamepedia/2/2c/Bone.png" width="22"/>
+      <img align="center" src="https://i.imgur.com/X2aC4iH.png" width="22"/>
       <a href='https://terraria.gamepedia.com/Bone'>75 Bones</a><br>
       <img align="center" src="https://gamepedia.cursecdn.com/terraria_gamepedia/d/d2/Platinum_Bar.png" width="22"/>
       <a href='https://terraria.gamepedia.com/Platinum_Bar'>10 Platinum/Gold Bars</a><br>
-      <img align="center" src="https://gamepedia.cursecdn.com/terraria_gamepedia/7/77/Wire.png" width="22"/>
+      <img align="center" src="https://i.imgur.com/PzbnNv5.png" width="22"/>
       <a href='https://terraria.gamepedia.com/Wire'>150 Wires</a>
     </td>
     <td align='center' rowspan='4'>
@@ -47,9 +47,9 @@ The Recurve Options are separated into a total of 4 accessories. One may combine
   <tr>
     <td align='center'> <img align="center" src="https://i.imgur.com/2WfYZWV.png" width="22"/> Option type Recurve<br>(Second)</td>
     <td>
-      <img align="center" src="https://gamepedia.cursecdn.com/terraria_gamepedia/e/e4/Molten_Fury.png" width="22"/>
+      <img align="center" src="https://i.imgur.com/UiWALcQ.png" width="22"/>
       <a href='https://terraria.gamepedia.com/Molten_Fury'>1 Molten Fury</a><br>
-      <img align="center" src="https://gamepedia.cursecdn.com/terraria_gamepedia/b/b8/Flamarang.png" width="22"/>
+      <img align="center" src="https://i.imgur.com/I6RFIJW.png" width="22"/>
       <a href='https://terraria.gamepedia.com/Flamarang'>1 Flamarang</a><br>
       <img align="center" src="https://i.imgur.com/2WfYZWV.png" width="22"/>
       <a href='https://github.com/cheeeeeeeeeen/Chens-Gradius-Mod/wiki/Options-or-Multiples#base-accessories'>1 Option (Second)</a><br>
@@ -61,16 +61,16 @@ The Recurve Options are separated into a total of 4 accessories. One may combine
       <a href='https://terraria.gamepedia.com/Palladium_Bar'>10 Palladium/Cobalt Bars</a><br>
       <img align="center" src="https://gamepedia.cursecdn.com/terraria_gamepedia/f/f1/Copper_Bar.png" width="22"/>
       <a href='https://terraria.gamepedia.com/Copper_Bar'>40 Copper/Tin Bars</a><br>
-      <img align="center" src="https://gamepedia.cursecdn.com/terraria_gamepedia/7/77/Wire.png" width="22"/>
+      <img align="center" src="https://i.imgur.com/PzbnNv5.png" width="22"/>
       <a href='https://terraria.gamepedia.com/Wire'>200 Wires</a>
     </td>
   </tr>
   <tr>
     <td align='center'> <img align="center" src="https://i.imgur.com/6Avilcc.png" width="22"/> Option type Recurve<br>(Third)</td>
     <td>
-      <img align="center" src="https://gamepedia.cursecdn.com/terraria_gamepedia/a/a3/Ice_Bow.png" width="22"/>
+      <img align="center" src="https://i.imgur.com/E82JO39.png" width="22"/>
       <a href='https://terraria.gamepedia.com/Ice_Bow'>1 Ice Bow</a><br>
-      <img align="center" src="https://gamepedia.cursecdn.com/terraria_gamepedia/1/14/Ice_Boomerang.png" width="22"/>
+      <img align="center" src="https://i.imgur.com/J9rSWcA.png" width="22"/>
       <a href='https://terraria.gamepedia.com/Ice_Boomerang'>1 Ice Boomerang</a><br>
       <img align="center" src="https://i.imgur.com/6Avilcc.png" width="22"/>
       <a href='https://github.com/cheeeeeeeeeen/Chens-Gradius-Mod/wiki/Options-or-Multiples#base-accessories'>1 Option (Third)</a><br>
@@ -80,26 +80,26 @@ The Recurve Options are separated into a total of 4 accessories. One may combine
       <a href='https://terraria.gamepedia.com/Hallowed_Bar'>12 Hallowed Bars</a><br>
       <img align="center" src="https://gamepedia.cursecdn.com/terraria_gamepedia/9/94/Silver_Bar.png" width="22"/>
       <a href='https://terraria.gamepedia.com/Silver_Bar'>50 Silver/Tungsten Bars</a><br>
-      <img align="center" src="https://gamepedia.cursecdn.com/terraria_gamepedia/7/77/Wire.png" width="22"/>
+      <img align="center" src="https://i.imgur.com/PzbnNv5.png" width="22"/>
       <a href='https://terraria.gamepedia.com/Wire'>250 Wires</a>
     </td>
   </tr>
   <tr>
     <td align='center'> <img align="center" src="https://i.imgur.com/TjyFIkN.png" width="22"/> Option type Recurve<br>(Fourth)</td>
     <td>
-      <img align="center" src="https://gamepedia.cursecdn.com/terraria_gamepedia/4/44/Pulse_Bow.png" width="22"/>
+      <img align="center" src="https://i.imgur.com/KPDZoS3.png" width="22"/>
       <a href='https://terraria.gamepedia.com/Pulse_Bow'>1 Pulse Bow</a><br>
-      <img align="center" src="https://gamepedia.cursecdn.com/terraria_gamepedia/c/cd/Bananarang.png" width="22"/>
+      <img align="center" src="https://i.imgur.com/etAkB7v.png" width="22"/>
       <a href='https://terraria.gamepedia.com/Bananarang'>1 Bananarang</a><br>
       <img align="center" src="https://i.imgur.com/TjyFIkN.png" width="22"/>
       <a href='https://github.com/cheeeeeeeeeen/Chens-Gradius-Mod/wiki/Options-or-Multiples#base-accessories'>1 Option (Fourth)</a><br>
-      <img align="center" src="https://gamepedia.cursecdn.com/terraria_gamepedia/3/36/Ectoplasm.png" width="22"/>
+      <img align="center" src="https://i.imgur.com/PYhVLxH.png" width="22"/>
       <a href='https://terraria.gamepedia.com/Ectoplasm'>15 Ectoplasm</a><br>
       <img align="center" src="https://gamepedia.cursecdn.com/terraria_gamepedia/9/94/Solar_Tablet_Fragment.png" width="22"/>
       <a href='https://terraria.gamepedia.com/Solar_Tablet_Fragment'>15 Solar Tablet Fragments</a><br>
       <img align="center" src="https://gamepedia.cursecdn.com/terraria_gamepedia/0/03/Chlorophyte_Bar.png" width="22"/>
       <a href='https://terraria.gamepedia.com/Chlorophyte_Bar'>20 Chlorophyte Bars</a><br>
-      <img align="center" src="https://gamepedia.cursecdn.com/terraria_gamepedia/7/77/Wire.png" width="22"/>
+      <img align="center" src="https://i.imgur.com/PzbnNv5.png" width="22"/>
       <a href='https://terraria.gamepedia.com/Wire'>300 Wires</a>
     </td>
   </tr>
@@ -124,7 +124,7 @@ The Recurve Options are separated into a total of 4 accessories. One may combine
       <a href='https://github.com/cheeeeeeeeeen/Chens-Gradius-Mod/wiki/Aim-Option#base-accessories'>Option type Recurve (First)<a><br>
       <img align="center" src="https://i.imgur.com/2WfYZWV.png" width="22"/>
       <a href='https://github.com/cheeeeeeeeeen/Chens-Gradius-Mod/wiki/Aim-Option#base-accessories'>Option type Recurve (Second)</a><br>
-      <img align="center" src="https://gamepedia.cursecdn.com/terraria_gamepedia/5/5b/Chlorophyte_Ore.png" width="22"/>
+      <img align="center" src="https://i.imgur.com/FrnPzPI.png" width="22"/>
       <a href='https://terraria.gamepedia.com/Chlorophyte_Ore'>5 Chlorophyte Ores</a>
     <td rowspan='2' align='center'>
       <img align="center" src="https://gamepedia.cursecdn.com/terraria_gamepedia/1/17/Tinkerer%27s_Workshop.png" width="22"/>
@@ -138,7 +138,7 @@ The Recurve Options are separated into a total of 4 accessories. One may combine
       <a href='https://github.com/cheeeeeeeeeen/Chens-Gradius-Mod/wiki/Aim-Option#base-accessories'>Option type Recurve (Third)<a><br>
       <img align="center" src="https://i.imgur.com/TjyFIkN.png" width="22"/>
       <a href='https://github.com/cheeeeeeeeeen/Chens-Gradius-Mod/wiki/Aim-Option#base-accessories'>Option type Recurve (Fourth)</a><br>
-      <img align="center" src="https://gamepedia.cursecdn.com/terraria_gamepedia/c/cb/Beetle_Husk.png" width="22"/>
+      <img align="center" src="https://i.imgur.com/uUEf4oP.png" width="22"/>
       <a href='https://terraria.gamepedia.com/Beetle_Husk'>5 Beetle Husk</a>
     </td>
   </tr>
