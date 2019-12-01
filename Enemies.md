@@ -2,7 +2,7 @@ This mod adds various enemies from the **Gradius** series. The mod will try to r
 
 This mod allows all enemies implemented to scale up according to world checkpoints of defeated bosses. After **Plantera** is defeated, they will all receive an increase in health, defense and damage along with other minor stats unique to them. Additionally, after **Moon Lord** is defeated, they will receive another increase in stats. All implemented enemies will also have a 100% knock back resistance.
 
-<img src='https://i.imgur.com/eMljrLn.png' align=right/>
+<img src='https://i.imgur.com/eMljrLn.png'/>
 
 All enemies will have their own respective banner, which also includes bosses.
 
