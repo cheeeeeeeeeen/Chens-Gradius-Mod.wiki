@@ -22,10 +22,8 @@ The Freeze Options are separated into a total of 4 accessories. One may combine 
   <tr>
     <td align='center'><img align="center" src="https://i.imgur.com/NTIbOUC.png" width="22"/> Option type Freeze<br>(First)</td>
     <td>
-      <img align="center" src="https://gamepedia.cursecdn.com/terraria_gamepedia/b/b1/Ice_Block.png" width="22"/>
-      <a href='https://terraria.gamepedia.com/Ice_Blocks'>100 Ice Blocks</a><br>
       <img align="center" src="https://gamepedia.cursecdn.com/terraria_gamepedia/f/fa/Snow_Block.png" width="22"/>
-      <a href='https://terraria.gamepedia.com/Snow_Block'>80 Snow Blocks</a><br>
+      <a href='https://terraria.gamepedia.com/Snow_Block'>150 Snow Blocks</a><br>
       <img align="center" src="https://i.imgur.com/RkxpJag.png" width="22"/>
       <a href='https://github.com/cheeeeeeeeeen/Chens-Gradius-Mod/wiki/Options-or-Multiples#base-accessories'>1 Option (First)</a><br>
       <img align="center" src="https://gamepedia.cursecdn.com/terraria_gamepedia/3/3f/Gel.png" width="22"/>
@@ -49,9 +47,7 @@ The Freeze Options are separated into a total of 4 accessories. One may combine 
     <td align='center'> <img align="center" src="https://i.imgur.com/lEBGlDl.png" width="22"/> Option type Freeze<br>(Second)</td>
     <td>
       <img align="center" src="https://gamepedia.cursecdn.com/terraria_gamepedia/b/b1/Ice_Block.png" width="22"/>
-      <a href='https://terraria.gamepedia.com/Ice_Blocks'>200 Ice Blocks</a><br>
-      <img align="center" src="https://gamepedia.cursecdn.com/terraria_gamepedia/f/fa/Snow_Block.png" width="22"/>
-      <a href='https://terraria.gamepedia.com/Snow_Block'>160 Snow Blocks</a><br>
+      <a href='https://terraria.gamepedia.com/Ice_Blocks'>300 Ice Blocks</a><br>
       <img align="center" src="https://i.imgur.com/2WfYZWV.png" width="22"/>
       <a href='https://github.com/cheeeeeeeeeen/Chens-Gradius-Mod/wiki/Options-or-Multiples#base-accessories'>1 Option (Second)</a><br>
       <img align="center" src="https://gamepedia.cursecdn.com/terraria_gamepedia/3/3d/Soul_of_Light.gif" width="22"/>
@@ -69,10 +65,8 @@ The Freeze Options are separated into a total of 4 accessories. One may combine 
   <tr>
     <td align='center'> <img align="center" src="https://i.imgur.com/LsZW4r1.png" width="22"/> Option type Freeze<br>(Third)</td>
     <td>
-      <img align="center" src="https://gamepedia.cursecdn.com/terraria_gamepedia/b/b1/Ice_Block.png" width="22"/>
-      <a href='https://terraria.gamepedia.com/Ice_Blocks'>300 Ice Blocks</a><br>
-      <img align="center" src="https://gamepedia.cursecdn.com/terraria_gamepedia/f/fa/Snow_Block.png" width="22"/>
-      <a href='https://terraria.gamepedia.com/Snow_Block'>240 Snow Blocks</a><br>
+      <img align="center" src="https://gamepedia.cursecdn.com/terraria_gamepedia/2/25/Frost_Core.png" width="22"/>
+      <a href='https://terraria.gamepedia.com/Frost_Core'>5 Forst Cores</a><br>
       <img align="center" src="https://i.imgur.com/6Avilcc.png" width="22"/>
       <a href='https://github.com/cheeeeeeeeeen/Chens-Gradius-Mod/wiki/Options-or-Multiples#base-accessories'>1 Option (Third)</a><br>
       <img align="center" src="https://gamepedia.cursecdn.com/terraria_gamepedia/4/44/Soul_of_Might.gif" width="22"/>
@@ -88,10 +82,8 @@ The Freeze Options are separated into a total of 4 accessories. One may combine 
   <tr>
     <td align='center'> <img align="center" src="https://i.imgur.com/gzY8ab5.png" width="22"/> Option type Freeze<br>(Fourth)</td>
     <td>
-      <img align="center" src="https://gamepedia.cursecdn.com/terraria_gamepedia/b/b1/Ice_Block.png" width="22"/>
-      <a href='https://terraria.gamepedia.com/Ice_Blocks'>400 Ice Blocks</a><br>
-      <img align="center" src="https://gamepedia.cursecdn.com/terraria_gamepedia/f/fa/Snow_Block.png" width="22"/>
-      <a href='https://terraria.gamepedia.com/Snow_Block'>320 Snow Blocks</a><br>
+      <img align="center" src="https://gamepedia.cursecdn.com/terraria_gamepedia/2/2f/Frozen_Turtle_Shell.png" width="22"/>
+      <a href='https://terraria.gamepedia.com/Frozen_Turtle_Shell'>1 Frozen Turtle Shell</a><br>
       <img align="center" src="https://i.imgur.com/TjyFIkN.png" width="22"/>
       <a href='https://github.com/cheeeeeeeeeen/Chens-Gradius-Mod/wiki/Options-or-Multiples#base-accessories'>1 Option (Fourth)</a><br>
       <img align="center" src="https://gamepedia.cursecdn.com/terraria_gamepedia/3/36/Ectoplasm.png" width="22"/>
