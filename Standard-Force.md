@@ -42,13 +42,13 @@ The **Bydo Embryo** is the catalyst in allowing the Standard Force to be control
   <tr>
     <td align='center'> <img align="center" src="https://i.imgur.com/jiWsl8U.png" width="22"/> Bydo Embryo </td>
     <td>
-      <img align="center" src="https://gamepedia.cursecdn.com/terraria_gamepedia/3/3f/Gel.png" width="22"/>
+      <img align="center" src="https://i.imgur.com/foNb4PG.png" width="22"/>
       <a href='https://terraria.gamepedia.com/Gel'>200 Gel</a><br>
       <img align="center" src="https://gamepedia.cursecdn.com/terraria_gamepedia/d/df/Wood.png" width="22"/>
       <a href='https://terraria.gamepedia.com/Woods'>400 of any wood</a><br>
       <img align="center" src="https://gamepedia.cursecdn.com/terraria_gamepedia/6/6c/Iron_Bar.png" width="22"/>
       <a href='https://terraria.gamepedia.com/Iron_Bar'>70 Iron/Lead Bars</a><br>
-      <img align="center" src="https://gamepedia.cursecdn.com/terraria_gamepedia/6/64/Ebonstone_Block.png" width="22"/>
+      <img align="center" src="https://i.imgur.com/iVYhOtJ.png" width="22"/>
       <a href='https://terraria.gamepedia.com/Ebonstone_Block'>100 Ebonstone/Crimstone Blocks</a><br>
       <img align="center" src="https://gamepedia.cursecdn.com/terraria_gamepedia/e/ea/Tissue_Sample.png" width="22"/>
       <a href='https://terraria.gamepedia.com/Tissue_Sample'>40 Tissue Samples/Shadow Scales</a><br>
