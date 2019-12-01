@@ -49,7 +49,7 @@ It has a retaliation style of Spray. The Bacterion Bullet spawned by retaliation
 
 # Origin
 
-The Ducker is one of the recurring enemies that appears a lot in the **Gradius** series in different variations and forms. They can have different attack patterns.
+The Ducker is one of the recurring enemies that appears a lot in the **Gradius** series in different variations and forms. There are at least 2 variations of the Ducker in each Gradius game. They can have different attack patterns as well.
 
 The mod combined behaviors from different games of the Ducker so that it would behave well in the environment of Terraria.
 
