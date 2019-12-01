@@ -20,7 +20,7 @@ The Aim Options are separated into a total of 4 accessories. One may combine the
 </thead>
 <tbody>
   <tr>
-    <td align='center'><img align="center" src="https://i.imgur.com/RkxpJag.png" width="22"/> Option type Aim<br>(First)</td>
+    <td align='center'><img align="center" src="https://i.imgur.com/RkxpJag.png" width="25"/> Option type Aim<br>(First)</td>
     <td>
       <img align="center" src="https://i.imgur.com/RzopokB.png" width="22"/>
       <a href='https://terraria.gamepedia.com/Lens'>30 Lenses</a><br>
@@ -38,12 +38,12 @@ The Aim Options are separated into a total of 4 accessories. One may combine the
       <a href='https://terraria.gamepedia.com/Wire'>150 Wires</a>
     </td>
     <td align='center' rowspan='4'>
-      <img align="center" src="https://gamepedia.cursecdn.com/terraria_gamepedia/3/36/Ammo_Box.png" width="22"/>
+      <img align="center" src="https://gamepedia.cursecdn.com/terraria_gamepedia/3/36/Ammo_Box.png" width="24"/>
       <a href='https://terraria.gamepedia.com/Ammo_Box'>Ammo Box</a>
     </td>
   </tr>
   <tr>
-    <td align='center'> <img align="center" src="https://i.imgur.com/2WfYZWV.png" width="22"/> Option type Aim<br>(Second)</td>
+    <td align='center'> <img align="center" src="https://i.imgur.com/2WfYZWV.png" width="25"/> Option type Aim<br>(Second)</td>
     <td>
       <img align="center" src="https://gamepedia.cursecdn.com/terraria_gamepedia/2/24/Suspicious_Looking_Eye.png" width="22"/>
       <a href='https://terraria.gamepedia.com/Suspicious_Looking_Eye'>5 Suspicious Looking Eyes</a><br>
@@ -64,7 +64,7 @@ The Aim Options are separated into a total of 4 accessories. One may combine the
     </td>
   </tr>
   <tr>
-    <td align='center'> <img align="center" src="https://i.imgur.com/6Avilcc.png" width="22"/> Option type Aim<br>(Third)</td>
+    <td align='center'> <img align="center" src="https://i.imgur.com/6Avilcc.png" width="25"/> Option type Aim<br>(Third)</td>
     <td>
       <img align="center" src="https://gamepedia.cursecdn.com/terraria_gamepedia/6/60/Mechanical_Eye_%28old%29.png" width="22"/>
       <a href='https://terraria.gamepedia.com/Mechanical_Eye'>8 Mechanical Eyes</a><br>
@@ -83,7 +83,7 @@ The Aim Options are separated into a total of 4 accessories. One may combine the
     </td>
   </tr>
   <tr>
-    <td align='center'> <img align="center" src="https://i.imgur.com/TjyFIkN.png" width="22"/> Option type Aim<br>(Fourth)</td>
+    <td align='center'> <img align="center" src="https://i.imgur.com/TjyFIkN.png" width="25"/> Option type Aim<br>(Fourth)</td>
     <td>
       <img align="center" src="https://gamepedia.cursecdn.com/terraria_gamepedia/0/0f/Rifle_Scope.png" width="22"/>
       <a href='https://terraria.gamepedia.com/Rifle_Scope'>1 Rifle Scope</a><br>
@@ -116,7 +116,7 @@ The Aim Options are separated into a total of 4 accessories. One may combine the
 </thead>
 <tbody>
   <tr>
-    <td align='center'> <img align="center" src="https://i.imgur.com/3chGdUZ.png" width="22"/> Options type Aim<br>(1st & 2nd)</td>
+    <td align='center'> <img align="center" src="https://i.imgur.com/3chGdUZ.png" width="26"/> Options type Aim<br>(1st & 2nd)</td>
     <td>
       <img align="center" src="https://i.imgur.com/RkxpJag.png" width="22"/>
       <a href='https://github.com/cheeeeeeeeeen/Chens-Gradius-Mod/wiki/Aim-Option#base-accessories'>Option type Aim (First)<a><br>
@@ -125,12 +125,12 @@ The Aim Options are separated into a total of 4 accessories. One may combine the
       <img align="center" src="https://i.imgur.com/FrnPzPI.png" width="22"/>
       <a href='https://terraria.gamepedia.com/Chlorophyte_Ore'>5 Chlorophyte Ores</a>
     <td rowspan='2' align='center'>
-      <img align="center" src="https://gamepedia.cursecdn.com/terraria_gamepedia/1/17/Tinkerer%27s_Workshop.png" width="22"/>
+      <img align="center" src="https://gamepedia.cursecdn.com/terraria_gamepedia/1/17/Tinkerer%27s_Workshop.png" width="24"/>
       <a href='https://terraria.gamepedia.com/Tinkerer%27s_Workshop'>Tinkerer's Workshop</a>
     </td>
   </tr>
   <tr>
-    <td align='center'> <img align="center" src="https://i.imgur.com/S3ptTfc.png" width="22"/> Options type Aim<br>(3rd & 4th)</td>
+    <td align='center'> <img align="center" src="https://i.imgur.com/S3ptTfc.png" width="26"/> Options type Aim<br>(3rd & 4th)</td>
     <td>
       <img align="center" src="https://i.imgur.com/6Avilcc.png" width="22"/>
       <a href='https://github.com/cheeeeeeeeeen/Chens-Gradius-Mod/wiki/Aim-Option#base-accessories'>Option type Aim (Third)<a><br>
