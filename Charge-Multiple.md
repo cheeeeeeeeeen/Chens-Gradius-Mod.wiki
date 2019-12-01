@@ -22,7 +22,7 @@ The Charge Multiples are separated into a total of 4 accessories. Unlike other u
 </thead>
 <tbody>
   <tr>
-    <td align='center'><img align="center" src="https://i.imgur.com/RkxpJag.png" width="22"/> Charge Multiple<br>(First)</td>
+    <td align='center'><img align="center" src="https://i.imgur.com/RkxpJag.png" width="25"/> Charge Multiple<br>(First)</td>
     <td>
       <img align="center" src="https://gamepedia.cursecdn.com/terraria_gamepedia/d/d7/Firefly.png" width="22"/>
       <a href='https://terraria.gamepedia.com/Firefly'>4 Fireflies</a><br>
@@ -38,12 +38,12 @@ The Charge Multiples are separated into a total of 4 accessories. Unlike other u
       <a href='https://terraria.gamepedia.com/Wire'>150 Wires</a>
     </td>
     <td align='center' rowspan='4'>
-      <img align="center" src="https://gamepedia.cursecdn.com/terraria_gamepedia/9/9d/Bewitching_Table.png" width="22"/>
+      <img align="center" src="https://gamepedia.cursecdn.com/terraria_gamepedia/9/9d/Bewitching_Table.png" width="24"/>
       <a href='https://terraria.gamepedia.com/Bewitching_Table'>Bewitching Table</a>
     </td>
   </tr>
   <tr>
-    <td align='center'> <img align="center" src="https://i.imgur.com/2WfYZWV.png" width="22"/> Charge Multiple<br>(Second)</td>
+    <td align='center'> <img align="center" src="https://i.imgur.com/2WfYZWV.png" width="25"/> Charge Multiple<br>(Second)</td>
     <td>
       <img align="center" src="https://gamepedia.cursecdn.com/terraria_gamepedia/4/43/Glowing_Snail.png" width="22"/>
       <a href='https://terraria.gamepedia.com/Glowing_Snail'>2 Glowing Snails</a><br>
@@ -62,7 +62,7 @@ The Charge Multiples are separated into a total of 4 accessories. Unlike other u
     </td>
   </tr>
   <tr>
-    <td align='center'> <img align="center" src="https://i.imgur.com/6Avilcc.png" width="22"/> Charge Multiple<br>(Third)</td>
+    <td align='center'> <img align="center" src="https://i.imgur.com/6Avilcc.png" width="25"/> Charge Multiple<br>(Third)</td>
     <td>
       <img align="center" src="https://gamepedia.cursecdn.com/terraria_gamepedia/9/9b/Lightning_Bug.png" width="22"/>
       <a href='https://terraria.gamepedia.com/ightning_Bug'>3 Lightning Bugs</a><br>
@@ -79,7 +79,7 @@ The Charge Multiples are separated into a total of 4 accessories. Unlike other u
     </td>
   </tr>
   <tr>
-    <td align='center'> <img align="center" src="https://i.imgur.com/TjyFIkN.png" width="22"/> Charge Multiple<br>(Fourth)</td>
+    <td align='center'> <img align="center" src="https://i.imgur.com/TjyFIkN.png" width="25"/> Charge Multiple<br>(Fourth)</td>
     <td>
       <img align="center" src="https://gamepedia.cursecdn.com/terraria_gamepedia/3/3e/Truffle_Worm.png" width="22"/>
       <a href='https://terraria.gamepedia.com/Truffle_Worm'>1 Truffle Worm</a><br>
