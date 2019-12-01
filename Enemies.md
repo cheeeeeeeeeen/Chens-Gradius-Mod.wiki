@@ -1,6 +1,10 @@
 This mod adds various enemies from the **Gradius** series. The mod will try to replicate their original behavior as seen from the original games as much as possible, but Terraria is not a Shoot-em-up game, so modifications will always be a solution for balance and feasibility of the implemented behavior.
 
-In this mod, all implemented enemies will have a 100% Knockback resistance. All enemies that are classified as **Large** or **Boss** will have a damage reduction of 95%. All enemies will also have their own respective banner, which also includes bosses.
+This mod allows all enemies implemented to scale up according to world checkpoints of defeated bosses. After **Plantera** is defeated, they will all receive an increase in health, defense and damage along with other minor stats unique to them. Additionally, after **Moon Lord** is defeated, they will receive another increase in stats. All implemented enemies will also have a 100% knock back resistance.
+
+<img src='https://i.imgur.com/eMljrLn.png' align=right/>
+
+All enemies will have their own respective banner, which also includes bosses.
 
 Below is a list of implemented enemies:
 
@@ -16,13 +20,11 @@ Below is a list of implemented enemies:
 
 # Bacterion Bullet
 
-Most enemies fire a **Bacterion Bullet** which inflicts serious damage when a player or NPC is hit. This will be the main attack of all enemies to attack the players in a world. I has a notorious amount of 100 base damage (200 on **Expert Mode**).
+Most enemies fire **Bacterion Bullets** which inflicts serious damage when a player or NPC is hit. This will be the main attack of all enemies to attack the players in a world. It has a notorious amount of 70 base damage (140 on **Expert Mode**).
 
 There are some exceptions like the [[Moai]] enemies who fire **Moai Bubbles** instead as their main attack. [[Big Core Custom]] also uses **Core Lasers** as their main attack instead.
 
 Even with these exceptions, these enemies will still fire Bacterion Bullets when [[retaliating|Enemies#Retaliation Mechanics]].
-
-The base damage of a Bacterion Bullet is 70 (140 in **Expert Mode**).
 
 # Retaliation Mechanics
 
