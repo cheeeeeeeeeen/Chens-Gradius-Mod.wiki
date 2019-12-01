@@ -1,4 +1,4 @@
-<img src='https://i.imgur.com/18dygUp.gif' height='300'/>
+<img src='https://i.imgur.com/18dygUp.gif' height='300' align='right'/>
 
 Big Core Custom is a boss that attacks mainly with 4 Core Lasers from its own main cannons. The Core Laser has a base damage of 100 (200 in **Expert Mode**). This boss will align itself with its chosen target regardless of distance and move up and down while firing Core Lasers eastward or westward depending on where it is facing. The boss will only despawn if all players are dead.
 
