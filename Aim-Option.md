@@ -22,19 +22,19 @@ The Aim Options are separated into a total of 4 accessories. One may combine the
   <tr>
     <td align='center'><img align="center" src="https://i.imgur.com/RkxpJag.png" width="22"/> Option type Aim<br>(First)</td>
     <td>
-      <img align="center" src="https://gamepedia.cursecdn.com/terraria_gamepedia/a/ae/Lens.png" width="22"/>
+      <img align="center" src="https://i.imgur.com/RzopokB.png" width="22"/>
       <a href='https://terraria.gamepedia.com/Lens'>30 Lenses</a><br>
-      <img align="center" src="https://gamepedia.cursecdn.com/terraria_gamepedia/c/c4/Black_Lens.png" width="22"/>
+      <img align="center" src="https://i.imgur.com/Oz53Jt6.png" width="22"/>
       <a href='https://terraria.gamepedia.com/Black_Lens'>3 Black Lenses</a><br>
       <img align="center" src="https://i.imgur.com/RkxpJag.png" width="22"/>
       <a href='https://github.com/cheeeeeeeeeen/Chens-Gradius-Mod/wiki/Options-or-Multiples#base-accessories'>1 Option (First)</a><br>
-      <img align="center" src="https://gamepedia.cursecdn.com/terraria_gamepedia/3/3f/Gel.png" width="22"/>
+      <img align="center" src="https://i.imgur.com/foNb4PG.png" width="22"/>
       <a href='https://terraria.gamepedia.com/Gel'>50 Gel</a><br>
-      <img align="center" src="https://gamepedia.cursecdn.com/terraria_gamepedia/2/2c/Bone.png" width="22"/>
+      <img align="center" src="https://i.imgur.com/X2aC4iH.png" width="22"/>
       <a href='https://terraria.gamepedia.com/Bone'>75 Bones</a><br>
       <img align="center" src="https://gamepedia.cursecdn.com/terraria_gamepedia/d/d2/Platinum_Bar.png" width="22"/>
       <a href='https://terraria.gamepedia.com/Platinum_Bar'>10 Platinum/Gold Bars</a><br>
-      <img align="center" src="https://gamepedia.cursecdn.com/terraria_gamepedia/7/77/Wire.png" width="22"/>
+      <img align="center" src="https://i.imgur.com/PzbnNv5.png" width="22"/>
       <a href='https://terraria.gamepedia.com/Wire'>150 Wires</a>
     </td>
     <td align='center' rowspan='4'>
@@ -47,7 +47,7 @@ The Aim Options are separated into a total of 4 accessories. One may combine the
     <td>
       <img align="center" src="https://gamepedia.cursecdn.com/terraria_gamepedia/2/24/Suspicious_Looking_Eye.png" width="22"/>
       <a href='https://terraria.gamepedia.com/Suspicious_Looking_Eye'>5 Suspicious Looking Eyes</a><br>
-      <img align="center" src="https://gamepedia.cursecdn.com/terraria_gamepedia/5/54/Mechanical_Lens.png" width="22"/>
+      <img align="center" src="https://i.imgur.com/ltX8znq.png" width="22"/>
       <a href='https://terraria.gamepedia.com/Mechanical_Lens'>1 Mechanical Lens</a><br>
       <img align="center" src="https://i.imgur.com/2WfYZWV.png" width="22"/>
       <a href='https://github.com/cheeeeeeeeeen/Chens-Gradius-Mod/wiki/Options-or-Multiples#base-accessories'>1 Option (Second)</a><br>
@@ -59,7 +59,7 @@ The Aim Options are separated into a total of 4 accessories. One may combine the
       <a href='https://terraria.gamepedia.com/Palladium_Bar'>10 Palladium/Cobalt Bars</a><br>
       <img align="center" src="https://gamepedia.cursecdn.com/terraria_gamepedia/f/f1/Copper_Bar.png" width="22"/>
       <a href='https://terraria.gamepedia.com/Copper_Bar'>40 Copper/Tin Bars</a><br>
-      <img align="center" src="https://gamepedia.cursecdn.com/terraria_gamepedia/7/77/Wire.png" width="22"/>
+      <img align="center" src="https://i.imgur.com/PzbnNv5.png" width="22"/>
       <a href='https://terraria.gamepedia.com/Wire'>200 Wires</a>
     </td>
   </tr>
@@ -78,7 +78,7 @@ The Aim Options are separated into a total of 4 accessories. One may combine the
       <a href='https://terraria.gamepedia.com/Hallowed_Bar'>12 Hallowed Bars</a><br>
       <img align="center" src="https://gamepedia.cursecdn.com/terraria_gamepedia/9/94/Silver_Bar.png" width="22"/>
       <a href='https://terraria.gamepedia.com/Silver_Bar'>50 Silver/Tungsten Bars</a><br>
-      <img align="center" src="https://gamepedia.cursecdn.com/terraria_gamepedia/7/77/Wire.png" width="22"/>
+      <img align="center" src="https://i.imgur.com/PzbnNv5.png" width="22"/>
       <a href='https://terraria.gamepedia.com/Wire'>250 Wires</a>
     </td>
   </tr>
@@ -91,13 +91,13 @@ The Aim Options are separated into a total of 4 accessories. One may combine the
       <a href='https://terraria.gamepedia.com/Binoculars'>1 Binoculars</a><br>
       <img align="center" src="https://i.imgur.com/TjyFIkN.png" width="22"/>
       <a href='https://github.com/cheeeeeeeeeen/Chens-Gradius-Mod/wiki/Options-or-Multiples#base-accessories'>1 Option (Fourth)</a><br>
-      <img align="center" src="https://gamepedia.cursecdn.com/terraria_gamepedia/3/36/Ectoplasm.png" width="22"/>
+      <img align="center" src="https://i.imgur.com/PYhVLxH.png" width="22"/>
       <a href='https://terraria.gamepedia.com/Ectoplasm'>15 Ectoplasm</a><br>
       <img align="center" src="https://gamepedia.cursecdn.com/terraria_gamepedia/9/94/Solar_Tablet_Fragment.png" width="22"/>
       <a href='https://terraria.gamepedia.com/Solar_Tablet_Fragment'>15 Solar Tablet Fragments</a><br>
       <img align="center" src="https://gamepedia.cursecdn.com/terraria_gamepedia/0/03/Chlorophyte_Bar.png" width="22"/>
       <a href='https://terraria.gamepedia.com/Chlorophyte_Bar'>20 Chlorophyte Bars</a><br>
-      <img align="center" src="https://gamepedia.cursecdn.com/terraria_gamepedia/7/77/Wire.png" width="22"/>
+      <img align="center" src="https://i.imgur.com/PzbnNv5.png" width="22"/>
       <a href='https://terraria.gamepedia.com/Wire'>300 Wires</a>
     </td>
   </tr>
@@ -122,7 +122,7 @@ The Aim Options are separated into a total of 4 accessories. One may combine the
       <a href='https://github.com/cheeeeeeeeeen/Chens-Gradius-Mod/wiki/Aim-Option#base-accessories'>Option type Aim (First)<a><br>
       <img align="center" src="https://i.imgur.com/2WfYZWV.png" width="22"/>
       <a href='https://github.com/cheeeeeeeeeen/Chens-Gradius-Mod/wiki/Aim-Option#base-accessories'>Option type Aim (Second)</a><br>
-      <img align="center" src="https://gamepedia.cursecdn.com/terraria_gamepedia/5/5b/Chlorophyte_Ore.png" width="22"/>
+      <img align="center" src="https://i.imgur.com/FrnPzPI.png" width="22"/>
       <a href='https://terraria.gamepedia.com/Chlorophyte_Ore'>5 Chlorophyte Ores</a>
     <td rowspan='2' align='center'>
       <img align="center" src="https://gamepedia.cursecdn.com/terraria_gamepedia/1/17/Tinkerer%27s_Workshop.png" width="22"/>
@@ -136,7 +136,7 @@ The Aim Options are separated into a total of 4 accessories. One may combine the
       <a href='https://github.com/cheeeeeeeeeen/Chens-Gradius-Mod/wiki/Aim-Option#base-accessories'>Option type Aim (Third)<a><br>
       <img align="center" src="https://i.imgur.com/TjyFIkN.png" width="22"/>
       <a href='https://github.com/cheeeeeeeeeen/Chens-Gradius-Mod/wiki/Aim-Option#base-accessories'>Option type Aim (Fourth)</a><br>
-      <img align="center" src="https://gamepedia.cursecdn.com/terraria_gamepedia/c/cb/Beetle_Husk.png" width="22"/>
+      <img align="center" src="https://i.imgur.com/uUEf4oP.png" width="22"/>
       <a href='https://terraria.gamepedia.com/Beetle_Husk'>5 Beetle Husk</a>
     </td>
   </tr>
