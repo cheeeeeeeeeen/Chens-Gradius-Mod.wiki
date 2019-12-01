@@ -1,4 +1,4 @@
-<img src='https://i.imgur.com/x6et8Zl.gif' align='right' height='280'/>
+<img src='https://i.imgur.com/x6et8Zl.gif' align='right' height='240'/>
 
 Ducker is a bipedal walker unit designed to act as a mobile anti-air unit.
 
