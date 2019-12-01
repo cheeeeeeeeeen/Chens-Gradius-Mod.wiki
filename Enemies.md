@@ -24,7 +24,7 @@ Most enemies fire **Bacterion Bullets** which inflicts serious damage when a pla
 
 There are some exceptions like the [[Moai]] enemies who fire **Moai Bubbles** instead as their main attack. [[Big Core Custom]] also uses **Core Lasers** as their main attack instead.
 
-Even with these exceptions, these enemies will still fire Bacterion Bullets when [[retaliating|Enemies#Retaliation Mechanics]].
+Even with these exceptions, these enemies will still fire Bacterion Bullets when [[retaliating|Enemies#Retaliation Mechanics]]. these bullets also benefit from scaling with world progression.
 
 # Retaliation Mechanics
 
