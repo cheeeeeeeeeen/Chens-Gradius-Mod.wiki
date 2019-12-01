@@ -36,9 +36,6 @@ The Freeze Options are separated into a total of 4 accessories. One may combine 
       <a href='https://terraria.gamepedia.com/Wire'>150 Wires</a>
     </td>
     <td align='center' rowspan='4'>
-      <img align="center" src="https://gamepedia.cursecdn.com/terraria_gamepedia/1/17/Tinkerer%27s_Workshop.png" width="22"/>
-      <a href='https://terraria.gamepedia.com/Tinkerer%27s_Workshop'>Tinkerer's Workshop</a><br>
-      &<br>
       <img align="center" src="https://gamepedia.cursecdn.com/terraria_gamepedia/c/cf/Ice_Machine.png" width="22"/>
       <a href='https://terraria.gamepedia.com/Ice_Machine'>Ice Machine</a>
     </td>
