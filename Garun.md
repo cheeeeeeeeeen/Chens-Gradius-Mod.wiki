@@ -1,3 +1,5 @@
+<img src='https://i.imgur.com/IJpK9AK.gif' height='230' align='right'/>
+
 Garun is a fast enemy that moves in a sine wave pattern.
 
 Upon spawning, they choose a target. They will never change their targets after this. They travel eastwards or westwards depending on where their target is located.
