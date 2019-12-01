@@ -57,7 +57,7 @@ This function will add **your mod's custom damage type** so that the Options may
 - *When to use:* Use this function if you want to allow the Options to duplicate your projectiles with custom damage type.
 - *Invoke #1:*&nbsp;&nbsp;&nbsp;`mod.Call("AddCustomDamage", "CalamityMod", "CalamityGlobalProjectile", "rogue");`
   - Use this if your projectile's custom damage type is in GlobalProjectile.
-- *Invoke #2:*&nbsp;&nbsp;&nbsp;mod.Call("AddCustomDamage", "ChensGradiusMod", "laser");
+- *Invoke #2:*&nbsp;&nbsp;&nbsp;`mod.Call("AddCustomDamage", "ChensGradiusMod", "laser");`
   - Use this if your projectile's custom damage type is in ModProjectile.
 - *Where to put:* In your Mod's `Load()` override.
 - *Returns:* `True` (Custom Damage added for support) or `False` (Custom Damage is already supported)
