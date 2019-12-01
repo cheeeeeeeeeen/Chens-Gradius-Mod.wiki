@@ -43,8 +43,4 @@ Sagna is a weird spinning locomotive weapon, able to send itself flying from the
 
 # Origin
 
-This enemy also has a lot of variations depending on matching terrain, theme of stage and technology. Even though they are different from one another, all of them have the same functionality and behavior. They all target the player in a stationary position and repeteadly fire bullets whenever they can.
-
-The mod also implemented the same behavior, except there is a detection range.
-
 For reference: [Jumper](https://gradius.fandom.com/wiki/Jumper)
