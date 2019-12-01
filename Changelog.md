@@ -1,3 +1,13 @@
+0.10.1
+  - Fix bugs where in Recurve Option can be mixed and matched rarely
+  - Optimize Search Options seek to pursue mode to majke it easier to lock on
+  - Reworked recipes of Aim Options and Freeze Options
+  - Remove Tinkerer's Workshop as crafting station when upgrading Options to a type
+  - Allow all enemies to scale when Plantera is defeated
+  - Allow all enemies to scale when Moon Lord is defeated
+  - Enemy projectiles will scale accordingly as well
+  - Add more Option rules for Calamity weapons
+
 0.10.0
   - Implement Recurve Options
   - Add new Cross Mod Content API for adding a custom damage type that is found on ModProjectile
