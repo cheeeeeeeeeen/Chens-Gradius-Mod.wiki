@@ -56,7 +56,7 @@ The **Bydo Embryo** is the catalyst in allowing the Standard Force to be control
       <a href='https://terraria.gamepedia.com/Bunny'>1 Bunny</a>
     </td>
     <td align='center'>
-      <img align="center" src="https://gamepedia.cursecdn.com/terraria_gamepedia/f/f8/Demon_Altar.png" width="22"/>
+      <img align="center" src="https://gamepedia.cursecdn.com/terraria_gamepedia/f/f8/Demon_Altar.png" width="30"/>
       <a href='https://terraria.gamepedia.com/Altars'>Demon/Crimson Altar</a>
     </td>
   </tr>
