@@ -38,15 +38,15 @@ The **Needle Bydo** is a modified Bydo Embryo, being bluish in color. It is an i
     <td>
       <img align="center" src="https://i.imgur.com/jiWsl8U.png" width="22"/>
       <a href='https://github.com/cheeeeeeeeeen/Chens-Gradius-Mod/wiki/Standard-Force#Crafting'>1 Bydo Embryo</a><br>
-      <img align="center" src="https://gamepedia.cursecdn.com/terraria_gamepedia/7/77/Wire.png" width="22"/>
+      <img align="center" src="https://i.imgur.com/PzbnNv5.png" width="22"/>
       <a href='https://terraria.gamepedia.com/Wire'>200 Wires</a><br>
-      <img align="center" src="https://gamepedia.cursecdn.com/terraria_gamepedia/d/de/Spike.png" width="22"/>
+      <img align="center" src="https://i.imgur.com/C75939U.png" width="22"/>
       <a href='https://terraria.gamepedia.com/Spike'>30 Spikes</a><br>
-      <img align="center" src="https://gamepedia.cursecdn.com/terraria_gamepedia/d/d9/Spiky_Ball.png" width="22"/>
+      <img align="center" src="https://i.imgur.com/prHGcaQ.png" width="22"/>
       <a href='https://terraria.gamepedia.com/Spiky_Ball'>200 Spiky Balls</a><br>
-      <img align="center" src="https://gamepedia.cursecdn.com/terraria_gamepedia/6/64/Ebonstone_Block.png" width="22"/>
+      <img align="center" src="https://i.imgur.com/iVYhOtJ.png" width="22"/>
       <a href='https://terraria.gamepedia.com/Ebonstone_Block'>40 Ebonstone/Crimstone Blocks</a><br>
-      <img align="center" src="https://gamepedia.cursecdn.com/terraria_gamepedia/0/0d/Shadow_Scale.png" width="22"/>
+      <img align="center" src="https://i.imgur.com/it42RFH.png" width="22"/>
       <a href='https://terraria.gamepedia.com/Shadow_Scale'>10 Shadow Scales/Tissue Samples</a><br>
     </td>
     <td align='center'>
