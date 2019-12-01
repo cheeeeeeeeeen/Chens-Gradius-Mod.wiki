@@ -22,7 +22,7 @@ There are some exceptions like the [[Moai]] enemies who fire **Moai Bubbles** in
 
 Even with these exceptions, these enemies will still fire Bacterion Bullets when [[retaliating|Enemies#Retaliation Mechanics]].
 
-The base damage of a Bacterion Bullet is 100 (200 in **Expert Mode**).
+The base damage of a Bacterion Bullet is 70 (140 in **Expert Mode**).
 
 # Retaliation Mechanics
 
