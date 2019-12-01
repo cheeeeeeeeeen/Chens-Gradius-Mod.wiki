@@ -38,7 +38,7 @@ The host can control the rotational direction of the Option Seed by toggling the
       <a href='https://terraria.gamepedia.com/Pressure_Plates'>1 Pressure Plate</a>
     </td>
     <td align='center'>
-      <img align="center" src="https://gamepedia.cursecdn.com/terraria_gamepedia/9/91/Work_Bench.png" width="24"/>
+      <img align="center" src="https://gamepedia.cursecdn.com/terraria_gamepedia/9/91/Work_Bench.png" width="26"/>
       <a href='https://terraria.gamepedia.com/Work_Benches'>Any Work Bench</a>
     </td>
   </tr>
