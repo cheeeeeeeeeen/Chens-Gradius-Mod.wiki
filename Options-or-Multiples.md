@@ -38,7 +38,7 @@ Taking this into consideration, the player might want to choose one of the [[Opt
 </thead>
 <tbody>
   <tr>
-    <td align='center' rowspan='2'><img align="center" src="https://i.imgur.com/RkxpJag.png" width="22"/> Option (First)</td>
+    <td align='center' rowspan='2'><img align="center" src="https://i.imgur.com/RkxpJag.png" width="25"/> Option (First)</td>
     <td>
       <img align="center" src="https://i.imgur.com/F0eU8Ew.png" width="22"/>
       <a href='https://github.com/cheeeeeeeeeen/Chens-Gradius-Mod/wiki/Option-Seed'>1 Option Seed</a><br>
@@ -54,7 +54,7 @@ Taking this into consideration, the player might want to choose one of the [[Opt
       <a href='https://terraria.gamepedia.com/Topaz'>5 Topaz</a>
     </td>
     <td align='center' rowspan='4'>
-      <img align="center" src="https://gamepedia.cursecdn.com/terraria_gamepedia/c/c3/Iron_Anvil.png" width="22"/>
+      <img align="center" src="https://gamepedia.cursecdn.com/terraria_gamepedia/c/c3/Iron_Anvil.png" width="28"/>
       <a href='https://terraria.gamepedia.com/Anvil'>Any Anvil</a>
     </td>
   </tr>
@@ -73,7 +73,7 @@ Taking this into consideration, the player might want to choose one of the [[Opt
     </td>
   </tr>
   <tr>
-    <td align='center' rowspan='2'> <img align="center" src="https://i.imgur.com/2WfYZWV.png" width="22"/> Option (Second)</td>
+    <td align='center' rowspan='2'> <img align="center" src="https://i.imgur.com/2WfYZWV.png" width="25"/> Option (Second)</td>
     <td>
       <img align="center" src="https://i.imgur.com/F0eU8Ew.png" width="22"/>
       <a href='https://github.com/cheeeeeeeeeen/Chens-Gradius-Mod/wiki/Option-Seed'>1 Option Seed</a><br>
@@ -109,7 +109,7 @@ Taking this into consideration, the player might want to choose one of the [[Opt
     </td>
   </tr>
   <tr>
-    <td align='center' rowspan='2'> <img align="center" src="https://i.imgur.com/6Avilcc.png" width="22"/> Option (Third)</td>
+    <td align='center' rowspan='2'> <img align="center" src="https://i.imgur.com/6Avilcc.png" width="25"/> Option (Third)</td>
     <td>
       <img align="center" src="https://i.imgur.com/F0eU8Ew.png" width="22"/>
       <a href='https://github.com/cheeeeeeeeeen/Chens-Gradius-Mod/wiki/Option-Seed'>1 Option Seed</a><br>
@@ -125,7 +125,7 @@ Taking this into consideration, the player might want to choose one of the [[Opt
       <a href='https://terraria.gamepedia.com/Emerald'>12 Emerald</a>
     </td>
     <td align='center' rowspan='4'>
-      <img align="center" src="https://gamepedia.cursecdn.com/terraria_gamepedia/3/3d/Mythril_Anvil.png" width="22"/>
+      <img align="center" src="https://gamepedia.cursecdn.com/terraria_gamepedia/3/3d/Mythril_Anvil.png" width="28"/>
       <a href='https://terraria.gamepedia.com/Anvil'>Any Hardmode Anvil</a>
     </td>
   <tr>
@@ -143,7 +143,7 @@ Taking this into consideration, the player might want to choose one of the [[Opt
     </td>
   </tr>
   <tr>
-    <td align='center' rowspan='2'> <img align="center" src="https://i.imgur.com/TjyFIkN.png" width="22"/> Option (Fourth)</td>
+    <td align='center' rowspan='2'> <img align="center" src="https://i.imgur.com/TjyFIkN.png" width="25"/> Option (Fourth)</td>
     <td>
       <img align="center" src="https://i.imgur.com/F0eU8Ew.png" width="22"/>
       <a href='https://github.com/cheeeeeeeeeen/Chens-Gradius-Mod/wiki/Option-Seed'>1 Option Seed</a><br>
@@ -189,7 +189,7 @@ Taking this into consideration, the player might want to choose one of the [[Opt
 </thead>
 <tbody>
   <tr>
-    <td align='center'> <img align="center" src="https://i.imgur.com/ZXm4GGx.png?1" width="22"/> Options<br>(1st & 2nd)</td>
+    <td align='center'> <img align="center" src="https://i.imgur.com/ZXm4GGx.png?1" width="26"/> Options<br>(1st & 2nd)</td>
     <td>
       <img align="center" src="https://i.imgur.com/RkxpJag.png" width="22"/>
       <a href='https://github.com/cheeeeeeeeeen/Chens-Gradius-Mod/wiki/Options-or-Multiples#base-accessories'>Option (First)<a><br>
@@ -198,12 +198,12 @@ Taking this into consideration, the player might want to choose one of the [[Opt
       <img align="center" src="https://i.imgur.com/FrnPzPI.png" width="22"/>
       <a href='https://terraria.gamepedia.com/Chlorophyte_Ore'>5 Chlorophyte Ores</a>
     <td rowspan='2' align='center'>
-      <img align="center" src="https://gamepedia.cursecdn.com/terraria_gamepedia/1/17/Tinkerer%27s_Workshop.png" width="22"/>
+      <img align="center" src="https://gamepedia.cursecdn.com/terraria_gamepedia/1/17/Tinkerer%27s_Workshop.png" width="24"/>
       <a href='https://terraria.gamepedia.com/Tinkerer%27s_Workshop'>Tinkerer's Workshop</a>
     </td>
   </tr>
   <tr>
-    <td align='center'> <img align="center" src="https://i.imgur.com/SWaCOik.png?1" width="22"/> Options<br>(3rd & 4th)</td>
+    <td align='center'> <img align="center" src="https://i.imgur.com/SWaCOik.png?1" width="26"/> Options<br>(3rd & 4th)</td>
     <td>
       <img align="center" src="https://i.imgur.com/6Avilcc.png" width="22"/>
       <a href='https://github.com/cheeeeeeeeeen/Chens-Gradius-Mod/wiki/Options-or-Multiples#base-accessories'>Option (Third)<a><br>
