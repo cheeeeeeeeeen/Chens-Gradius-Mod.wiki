@@ -20,7 +20,7 @@ The Freeze Options are separated into a total of 4 accessories. One may combine 
 </thead>
 <tbody>
   <tr>
-    <td align='center'><img align="center" src="https://i.imgur.com/NTIbOUC.png" width="22"/> Option type Freeze<br>(First)</td>
+    <td align='center'><img align="center" src="https://i.imgur.com/NTIbOUC.png" width="25"/> Option type Freeze<br>(First)</td>
     <td>
       <img align="center" src="https://i.imgur.com/rJFqfxy.png" width="22"/>
       <a href='https://terraria.gamepedia.com/Snow_Block'>150 Snow Blocks</a><br>
@@ -36,12 +36,12 @@ The Freeze Options are separated into a total of 4 accessories. One may combine 
       <a href='https://terraria.gamepedia.com/Wire'>150 Wires</a>
     </td>
     <td align='center' rowspan='4'>
-      <img align="center" src="https://gamepedia.cursecdn.com/terraria_gamepedia/c/cf/Ice_Machine.png" width="22"/>
+      <img align="center" src="https://gamepedia.cursecdn.com/terraria_gamepedia/c/cf/Ice_Machine.png" width="24"/>
       <a href='https://terraria.gamepedia.com/Ice_Machine'>Ice Machine</a>
     </td>
   </tr>
   <tr>
-    <td align='center'> <img align="center" src="https://i.imgur.com/lEBGlDl.png" width="22"/> Option type Freeze<br>(Second)</td>
+    <td align='center'> <img align="center" src="https://i.imgur.com/lEBGlDl.png" width="25"/> Option type Freeze<br>(Second)</td>
     <td>
       <img align="center" src="https://i.imgur.com/RbjDegf.png" width="22"/>
       <a href='https://terraria.gamepedia.com/Ice_Blocks'>300 Ice Blocks</a><br>
@@ -60,7 +60,7 @@ The Freeze Options are separated into a total of 4 accessories. One may combine 
     </td>
   </tr>
   <tr>
-    <td align='center'> <img align="center" src="https://i.imgur.com/LsZW4r1.png" width="22"/> Option type Freeze<br>(Third)</td>
+    <td align='center'> <img align="center" src="https://i.imgur.com/LsZW4r1.png" width="25"/> Option type Freeze<br>(Third)</td>
     <td>
       <img align="center" src="https://i.imgur.com/wyumVXv.png" width="22"/>
       <a href='https://terraria.gamepedia.com/Frost_Core'>5 Frost Cores</a><br>
@@ -77,7 +77,7 @@ The Freeze Options are separated into a total of 4 accessories. One may combine 
     </td>
   </tr>
   <tr>
-    <td align='center'> <img align="center" src="https://i.imgur.com/gzY8ab5.png" width="22"/> Option type Freeze<br>(Fourth)</td>
+    <td align='center'> <img align="center" src="https://i.imgur.com/gzY8ab5.png" width="25"/> Option type Freeze<br>(Fourth)</td>
     <td>
       <img align="center" src="https://i.imgur.com/c8Ik2dc.png" width="22"/>
       <a href='https://terraria.gamepedia.com/Frozen_Turtle_Shell'>1 Frozen Turtle Shell</a><br>
@@ -108,7 +108,7 @@ The Freeze Options are separated into a total of 4 accessories. One may combine 
 </thead>
 <tbody>
   <tr>
-    <td align='center'> <img align="center" src="https://i.imgur.com/6hbQgM9.png" width="22"/> Options type Freeze<br>(1st & 2nd)</td>
+    <td align='center'> <img align="center" src="https://i.imgur.com/6hbQgM9.png" width="26"/> Options type Freeze<br>(1st & 2nd)</td>
     <td>
       <img align="center" src="https://i.imgur.com/NTIbOUC.png" width="22"/>
       <a href='https://github.com/cheeeeeeeeeen/Chens-Gradius-Mod/wiki/Freeze-Option#base-accessories'>Option type Freeze (First)<a><br>
@@ -117,12 +117,12 @@ The Freeze Options are separated into a total of 4 accessories. One may combine 
       <img align="center" src="https://i.imgur.com/FrnPzPI.png" width="22"/>
       <a href='https://terraria.gamepedia.com/Chlorophyte_Ore'>5 Chlorophyte Ores</a>
     <td rowspan='2' align='center'>
-      <img align="center" src="https://gamepedia.cursecdn.com/terraria_gamepedia/1/17/Tinkerer%27s_Workshop.png" width="22"/>
+      <img align="center" src="https://gamepedia.cursecdn.com/terraria_gamepedia/1/17/Tinkerer%27s_Workshop.png" width="24"/>
       <a href='https://terraria.gamepedia.com/Tinkerer%27s_Workshop'>Tinkerer's Workshop</a>
     </td>
   </tr>
   <tr>
-    <td align='center'> <img align="center" src="https://i.imgur.com/82gUB2z.png" width="22"/> Options type Freeze<br>(3rd & 4th)</td>
+    <td align='center'> <img align="center" src="https://i.imgur.com/82gUB2z.png" width="26"/> Options type Freeze<br>(3rd & 4th)</td>
     <td>
       <img align="center" src="https://i.imgur.com/LsZW4r1.png" width="22"/>
       <a href='https://github.com/cheeeeeeeeeen/Chens-Gradius-Mod/wiki/Freeze-Option#base-accessories'>Option type Freeze (Third)<a><br>
