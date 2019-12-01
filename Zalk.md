@@ -1,4 +1,4 @@
-<img src='https://i.imgur.com/osPeBId.gif' height='270' align='right'/>
+<img src='https://i.imgur.com/osPeBId.gif' height='230' align='right'/>
 
 Zalks are enemies commonly seen in groups or as a squadron. In this mod, they spawn in groups of 5 (10 if the world is in **Expert Mode**).
 
