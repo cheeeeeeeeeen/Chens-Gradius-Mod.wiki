@@ -1,6 +1,6 @@
 <img src='https://i.imgur.com/BVrKXyh.gif' align='right'/>
 
-Grazia is a stationary long-ranged turret that are able to shoot Bacterion Bullets to the nearest target. They will always select the nearest target at all times and fire at them. Once their target is within vicinity, they will fire at will. They will not fire if there is no target within their detection range.
+Grazia are stationary long-ranged turrets that are able to shoot Bacterion Bullets to the nearest target. They will always select the nearest target at all times and fire at them. Once their target is within vicinity, they will fire at will. They will not fire if there is no target within their detection range.
 
 These long-ranged turrets can be stationed on ground or the ceiling.
 
