@@ -70,6 +70,15 @@ This function will add **your mod's custom damage type** so that the Options may
 This function is for checking whether a projectile is in the rule list or not.
 
 - *When to use:* This function is not really necessary, but it might help for debugging something.
-- *Invoke:*&nbsp;&nbsp;&nbsp;`mod.Call("ProjectileBanCheck", projectile.type);`
+- *Invoke:*&nbsp;&nbsp;&nbsp;`mod.Call("ProjectileBanCheck", item.type, projectile.type);`
 - *Where to put:* Anywhere
 - *Returns:* `True` if banned, `False` if not.
+
+# "AllowCheck"
+
+Same as BanCheck, but inversed returns.
+
+- *When to use:* This function is not really necessary, but it might help for debugging something.
+- *Invoke:*&nbsp;&nbsp;&nbsp;`mod.Call("AllowCheck", item.type, projectile.type);`
+- *Where to put:* Anywhere
+- *Returns:* `True` if not banned, ``False if banned. It is worth noting that this will still return `true` even if the **other filter checks** should fail.
