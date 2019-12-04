@@ -39,16 +39,22 @@ This function will add an Option Rule in the lists that will be checked for Opti
 
 - *When to use:* Use this function to add projectiles that are:
   - Misbehaving in function (e.g. the Projectile has a limit on how much can exist in the world)
-  - Produced by another projectile (e.g. Bees from the Beenade, and Bees from the Bee Arrow, not the arrow itself)
   - Duplicating a lot that can cause lag or crash (e.g. Vilethorn causes infinite duplication due to the nature of how it works)
-- *Invoke #1:*&nbsp;&nbsp;&nbsp;`mod.Call("AddOptionRule", ProjectileID.Bee);`
-  - Use this for adding a **vanilla** projectile in the rule list.
-  - Use this also for modded projectiles as long as the projectile integer type is known.
-- *Invoke #2:*&nbsp;&nbsp;&nbsp;`mod.Call("AddOptionRule", "Bluemagic", "PuriumArrowTrail");`
+- *Invoke #1:*&nbsp;&nbsp;&nbsp;`mod.Call("AddOptionRule", ItemID.BeesKnees, ProjectileID.BeeArrow);`
+  - Use this for adding a **vanilla** weapon and projectile pair in the rule list.
+  - Use this also for modded projectiles as long as the weapon and projectile integer type is known.
+  - `args[0]`: Method name in `string`
+  - `args[1]`: Weapon type in `int`
+  - `args[2]`: Projectile type in `int`
+- *Invoke #2:*&nbsp;&nbsp;&nbsp;`mod.Call("AddOptionRule", "ChensGradiusMod", "BeesKneesPlus", "BeeArrowPlus");`
   - Use this for adding a **mod** projectile in the rule list.
   - Make sure to use internal names and not the display names.
-- *Where to put:* In your Mod's `Load()` override, or anywhere if projectile addition is dynamic and projectile integer types are known.
-- *Returns:* `True` (Rule was added) or `False` (Rule already existing)
+  - `args[0]`: Method name in `string`
+  - `args[1]`: Your mod's Internal Name in `string`
+  - `args[2]`: Weapon Internal Name in `string`
+  - `args[3]`: Projectile Internal Name `string`
+- *Where to put:* In your Mod's `Load()` override, or anywhere if weapon/projectile addition is dynamic and projectile integer types are known.
+- *Returns:* `True` (Rule was added and will ban the weapon and projectile pair) or `False` (Rule already existing and already banned)
 
 # "AddCustomDamage"
 
@@ -57,12 +63,19 @@ This function will add **your mod's custom damage type** so that the Options may
 - *When to use:* Use this function if you want to allow the Options to duplicate your projectiles with custom damage type.
 - *Invoke #1:*&nbsp;&nbsp;&nbsp;`mod.Call("AddCustomDamage", "CalamityMod", "CalamityGlobalProjectile", "rogue");`
   - Use this if your projectile's custom damage type is in GlobalProjectile.
+  - `args[0]`: Method name in `string`
+  - `args[1]`: Your mod's Internal Name in `string`
+  - `args[2]`: Your global projectile's Internal Name in `string`
+  - `args[3]`: Your boolean variable name which determines the custom damage type in `string`
 - *Invoke #2:*&nbsp;&nbsp;&nbsp;`mod.Call("AddCustomDamage", "ChensGradiusMod", "laser");`
   - Use this if your projectile's custom damage type is in ModProjectile.
+  - `args[0]`: Method name in `string`
+  - `args[1]`: Your mod's Internal Name in `string`
+  - `args[2]`: Your boolean variable name which determines the custom damage type in `string`
 - *Where to put:* In your Mod's `Load()` override.
 - *Returns:* `True` (Custom Damage added for support) or `False` (Custom Damage is already supported)
 
-# "ProjectileBanCheck"
+# "BanCheck"
 
 This function is for checking whether a projectile is in the rule list or not.
 
