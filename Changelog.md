@@ -1,3 +1,13 @@
+1.0.0
+  - Rework Option Rules
+  - Option Rules are now optional
+  - Option Rules are not anymore a required fix
+  - Rework Option Filtering mechanics which lessens performance deterioration
+  - Rework Cross Mod Content API that is related to Option Rules
+  - API now includes weapons instead of being just projectiles
+  - See Documentation about API in the main post or wiki
+  - Duplication of projectiles spawned by another projectile will most likely be fixed now
+
 0.10.1
   - Fix bugs where in Recurve Option can be mixed and matched rarely
   - Optimize Search Options seek to pursue mode to majke it easier to lock on
