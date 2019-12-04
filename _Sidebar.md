@@ -49,5 +49,6 @@
   * [[Option Compatibility|Cross Mod Content and API#Option Compatibility]]
   * [["AddOptionRule"|Cross Mod Content and API#AddOptionRule]]
   * [["AddCustomDamage"|Cross Mod Content and API#AddCustomDamage]]
-  * [["ProjectileBanCheck"|Cross Mod Content and API#ProjectileBanCheck]]
+  * [["BanCheck"|Cross Mod Content and API#BanCheck]]
+  * [["AllowCheck"|Cross Mod Content and API#AllowCheck]]
 * [[Changelog]]
