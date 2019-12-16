@@ -2,6 +2,8 @@
 * [[Home]]
   * [[About|Home#about]]
   * [[Credits|Home#credits]]
+  * [[Contact Us|Home#Contact Us]]
+  * [[Support Us|Home#Support Us]]
 * [[Options or Multiples]]
   * [[Behavior|Options or Multiples#Behavior]]
   * [[Crafting|Options or Multiples#Crafting]]
