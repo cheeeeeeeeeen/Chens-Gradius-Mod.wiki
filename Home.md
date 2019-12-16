@@ -45,8 +45,11 @@ Check the [Chen's Gradius Mod Releases](https://github.com/cheeeeeeeeeen/Chens-G
 # Contact Us
 
 If you encounter any bugs or you have suggestions, you can reach us in several ways.
+
 Discord: [Discord Invite Link to #chens-gradius-mod](https://discord.gg/z7ZMtYv)
+
 E-mail: blancfaye7@gmail.com
+
 Issues: Gradius Mod Project Issue Board
 
 # Support Us
