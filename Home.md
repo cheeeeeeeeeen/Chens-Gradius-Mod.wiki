@@ -41,3 +41,16 @@ Check the [Chen's Gradius Mod Releases](https://github.com/cheeeeeeeeeen/Chens-G
   * This mod would not be possible without the API of tModLoader.
 * You
   * For taking interest in this mod.
+
+# Contact Us
+
+If you encounter any bugs or you have suggestions, you can reach us in several ways.
+Discord: [Discord Invite Link to #chens-gradius-mod](https://discord.gg/z7ZMtYv)
+E-mail: blancfaye7@gmail.com
+Issues: Gradius Mod Project Issue Board
+
+# Support Us
+
+You can support this mod by donating. I may also reward donators with special features, but that depends. We can discuss that.
+
+[Cheeeeeeeeeen Ko-Fi Page](https://ko-fi.com/cheeeeeeeeeen)
