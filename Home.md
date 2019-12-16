@@ -50,7 +50,7 @@ Discord: [Invite Link to #chens-gradius-mod](https://discord.gg/z7ZMtYv)
 
 E-mail: blancfaye7@gmail.com
 
-Issues: Gradius Mod Project Issue Board
+Issues: [Gradius Mod Project Issue Board](https://github.com/cheeeeeeeeeen/Chens-Gradius-Mod/issues)
 
 # Support Us
 
