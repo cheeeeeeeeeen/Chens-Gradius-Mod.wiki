@@ -22,7 +22,7 @@ The Recurve Options are separated into a total of 4 accessories. One may combine
 </thead>
 <tbody>
   <tr>
-    <td align='center'><img align="center" src="https://i.imgur.com/RkxpJag.png" width="25"/> Option type Recurve<br>(First)</td>
+    <td align='center'><img align="center" src="https://i.imgur.com/1W2K61H.png" width="23"/> Option type Recurve<br>(First)</td>
     <td>
       <img align="center" src="https://i.imgur.com/M8ho0gD.png" width="22"/>
       <a href='https://terraria.gamepedia.com/Bows'>1 Demon/Tendon Bow</a><br>
@@ -45,7 +45,7 @@ The Recurve Options are separated into a total of 4 accessories. One may combine
     </td>
   </tr>
   <tr>
-    <td align='center'> <img align="center" src="https://i.imgur.com/2WfYZWV.png" width="25"/> Option type Recurve<br>(Second)</td>
+    <td align='center'> <img align="center" src="https://i.imgur.com/l5lgnu4.png" width="23"/> Option type Recurve<br>(Second)</td>
     <td>
       <img align="center" src="https://i.imgur.com/UiWALcQ.png" width="22"/>
       <a href='https://terraria.gamepedia.com/Molten_Fury'>1 Molten Fury</a><br>
@@ -66,7 +66,7 @@ The Recurve Options are separated into a total of 4 accessories. One may combine
     </td>
   </tr>
   <tr>
-    <td align='center'> <img align="center" src="https://i.imgur.com/6Avilcc.png" width="25"/> Option type Recurve<br>(Third)</td>
+    <td align='center'> <img align="center" src="https://i.imgur.com/NW9ZUyy.png" width="23"/> Option type Recurve<br>(Third)</td>
     <td>
       <img align="center" src="https://i.imgur.com/E82JO39.png" width="22"/>
       <a href='https://terraria.gamepedia.com/Ice_Bow'>1 Ice Bow</a><br>
@@ -85,7 +85,7 @@ The Recurve Options are separated into a total of 4 accessories. One may combine
     </td>
   </tr>
   <tr>
-    <td align='center'> <img align="center" src="https://i.imgur.com/TjyFIkN.png" width="25"/> Option type Recurve<br>(Fourth)</td>
+    <td align='center'> <img align="center" src="https://i.imgur.com/2MmM8oe.png" width="23"/> Option type Recurve<br>(Fourth)</td>
     <td>
       <img align="center" src="https://i.imgur.com/KPDZoS3.png" width="22"/>
       <a href='https://terraria.gamepedia.com/Pulse_Bow'>1 Pulse Bow</a><br>
@@ -120,9 +120,9 @@ The Recurve Options are separated into a total of 4 accessories. One may combine
   <tr>
     <td align='center'> <img align="center" src="https://i.imgur.com/7PHdx2g.png" width="26"/> Options type Recurve<br>(1st & 2nd)</td>
     <td>
-      <img align="center" src="https://i.imgur.com/RkxpJag.png" width="22"/>
+      <img align="center" src="https://i.imgur.com/1W2K61H.png" width="21"/>
       <a href='https://github.com/cheeeeeeeeeen/Chens-Gradius-Mod/wiki/Aim-Option#base-accessories'>Option type Recurve (First)<a><br>
-      <img align="center" src="https://i.imgur.com/2WfYZWV.png" width="22"/>
+      <img align="center" src="https://i.imgur.com/l5lgnu4.png" width="21"/>
       <a href='https://github.com/cheeeeeeeeeen/Chens-Gradius-Mod/wiki/Aim-Option#base-accessories'>Option type Recurve (Second)</a><br>
       <img align="center" src="https://i.imgur.com/FrnPzPI.png" width="22"/>
       <a href='https://terraria.gamepedia.com/Chlorophyte_Ore'>5 Chlorophyte Ores</a>
@@ -134,9 +134,9 @@ The Recurve Options are separated into a total of 4 accessories. One may combine
   <tr>
     <td align='center'> <img align="center" src="https://i.imgur.com/xTCTvfo.png" width="26"/> Options type Recurve<br>(3rd & 4th)</td>
     <td>
-      <img align="center" src="https://i.imgur.com/6Avilcc.png" width="22"/>
+      <img align="center" src="https://i.imgur.com/NW9ZUyy.png" width="21"/>
       <a href='https://github.com/cheeeeeeeeeen/Chens-Gradius-Mod/wiki/Aim-Option#base-accessories'>Option type Recurve (Third)<a><br>
-      <img align="center" src="https://i.imgur.com/TjyFIkN.png" width="22"/>
+      <img align="center" src="https://i.imgur.com/2MmM8oe.png" width="21"/>
       <a href='https://github.com/cheeeeeeeeeen/Chens-Gradius-Mod/wiki/Aim-Option#base-accessories'>Option type Recurve (Fourth)</a><br>
       <img align="center" src="https://i.imgur.com/uUEf4oP.png" width="22"/>
       <a href='https://terraria.gamepedia.com/Beetle_Husk'>5 Beetle Husk</a>
