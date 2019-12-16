@@ -22,7 +22,7 @@ The Search Options are separated into a total of 4 accessories. One may combine 
 </thead>
 <tbody>
   <tr>
-    <td align='center'><img align="center" src="https://i.imgur.com/RkxpJag.png" width="25"/> Option type Search<br>(First)</td>
+    <td align='center'><img align="center" src="https://i.imgur.com/Wj2Twoy.png" width="25"/> Option type Search<br>(First)</td>
     <td>
       <img align="center" src="https://gamepedia.cursecdn.com/terraria_gamepedia/4/4f/Hornet_Staff.png" width="22"/>
       <a href='https://terraria.gamepedia.com/Hornet_Staff'>1 Hornet Staff</a><br>
@@ -45,7 +45,7 @@ The Search Options are separated into a total of 4 accessories. One may combine 
     </td>
   </tr>
   <tr>
-    <td align='center'> <img align="center" src="https://i.imgur.com/2WfYZWV.png" width="25"/> Option type Search<br>(Second)</td>
+    <td align='center'> <img align="center" src="https://i.imgur.com/fGtXYRN.png" width="25"/> Option type Search<br>(Second)</td>
     <td>
       <img align="center" src="https://gamepedia.cursecdn.com/terraria_gamepedia/7/72/Imp_Staff.png" width="22"/>
       <a href='https://terraria.gamepedia.com/Imp_Staff'>1 Imp Staff</a><br>
@@ -68,7 +68,7 @@ The Search Options are separated into a total of 4 accessories. One may combine 
     </td>
   </tr>
   <tr>
-    <td align='center'> <img align="center" src="https://i.imgur.com/6Avilcc.png" width="25"/> Option type Search<br>(Third)</td>
+    <td align='center'> <img align="center" src="https://i.imgur.com/2LlbM6J.png" width="25"/> Option type Search<br>(Third)</td>
     <td>
       <img align="center" src="https://gamepedia.cursecdn.com/terraria_gamepedia/6/65/Spider_Staff.png" width="22"/>
       <a href='https://terraria.gamepedia.com/Spider_Staff'>1 Spider Staff</a><br>
@@ -87,7 +87,7 @@ The Search Options are separated into a total of 4 accessories. One may combine 
     </td>
   </tr>
   <tr>
-    <td align='center'> <img align="center" src="https://i.imgur.com/TjyFIkN.png" width="25"/> Option type Search<br>(Fourth)</td>
+    <td align='center'> <img align="center" src="https://i.imgur.com/EWkV7mz.png" width="25"/> Option type Search<br>(Fourth)</td>
     <td>
       <img align="center" src="https://gamepedia.cursecdn.com/terraria_gamepedia/b/b1/Pygmy_Staff.png" width="22"/>
       <a href='https://terraria.gamepedia.com/Pygmy_Staff'>1 Pygmy Staff</a><br>
@@ -122,9 +122,9 @@ The Search Options are separated into a total of 4 accessories. One may combine 
   <tr>
     <td align='center'> <img align="center" src="https://i.imgur.com/wNBMbQz.png" width="26"/> Options type Search<br>(1st & 2nd)</td>
     <td>
-      <img align="center" src="https://i.imgur.com/RkxpJag.png" width="22"/>
+      <img align="center" src="https://i.imgur.com/Wj2Twoy.png" width="22"/>
       <a href='https://github.com/cheeeeeeeeeen/Chens-Gradius-Mod/wiki/Search-Option#base-accessories'>Option type Search (First)<a><br>
-      <img align="center" src="https://i.imgur.com/2WfYZWV.png" width="22"/>
+      <img align="center" src="https://i.imgur.com/fGtXYRN.png" width="22"/>
       <a href='https://github.com/cheeeeeeeeeen/Chens-Gradius-Mod/wiki/Search-Option#base-accessories'>Option type Search (Second)</a><br>
       <img align="center" src="https://i.imgur.com/FrnPzPI.png" width="22"/>
       <a href='https://terraria.gamepedia.com/Chlorophyte_Ore'>5 Chlorophyte Ores</a>
@@ -136,9 +136,9 @@ The Search Options are separated into a total of 4 accessories. One may combine 
   <tr>
     <td align='center'> <img align="center" src="https://i.imgur.com/ev1Wqcf.png" width="26"/> Options type Search<br>(3rd & 4th)</td>
     <td>
-      <img align="center" src="https://i.imgur.com/6Avilcc.png" width="22"/>
+      <img align="center" src="https://i.imgur.com/2LlbM6J.png" width="22"/>
       <a href='https://github.com/cheeeeeeeeeen/Chens-Gradius-Mod/wiki/Search-Option#base-accessories'>Option type Search (Third)<a><br>
-      <img align="center" src="https://i.imgur.com/TjyFIkN.png" width="22"/>
+      <img align="center" src="https://i.imgur.com/EWkV7mz.png" width="22"/>
       <a href='https://github.com/cheeeeeeeeeen/Chens-Gradius-Mod/wiki/Search-Option#base-accessories'>Option type Search (Fourth)</a><br>
       <img align="center" src="https://i.imgur.com/uUEf4oP.png" width="22"/>
       <a href='https://terraria.gamepedia.com/Beetle_Husk'>5 Beetle Husk</a>
