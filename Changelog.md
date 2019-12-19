@@ -1,3 +1,6 @@
+1.0.1
+  - Update all placeholder sprites into the official ones
+
 1.0.0
   - Rework Option Rules
   - Option Rules are now optional
