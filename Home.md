@@ -1,12 +1,10 @@
 ![Gradius Mod Banner](https://i.imgur.com/FKqzjlB.png)
 
-Welcome to the **Wiki of Chen's Gradius Mod**. From here, you will find useful information about the mod **(1.0.1)**. Chen's Gradius Mod is a Terraria mod built through the **tModLoader API**, so this mod requires people who want to play this mod to have **[tModLoader v0.11.5](https://github.com/tModLoader/tModLoader/releases)** installed.
+Welcome to the **Wiki of Chen's Gradius Mod**. From here, you will find useful information about the mod **(1.0.3)**. Chen's Gradius Mod is a Terraria mod built through the **tModLoader API**, so this mod requires people who want to play this mod to have **[tModLoader v0.11.6.2](https://github.com/tModLoader/tModLoader/releases)** installed.
 
 # About
 
 This mod is mostly about adding content found in some shoot-em-up games such as R-Type and obviously Gradius. Such content may include recurring enemies, unique weapon load-outs (such as the Force from R-Type and Options/Multiples from Gradius) and even music.
-
-The mod is constantly being updated, so stay tuned about the progress.
 
 # Download
 Check the [Chen's Gradius Mod Releases](https://github.com/cheeeeeeeeeen/Chens-Gradius-Mod/releases) page. Only download the release that is labeled `Latest Release` as this is a stable build of the mod. Releases labeled as `Pre-release` are test versions, and game-breaking bugs are expected to happen.
