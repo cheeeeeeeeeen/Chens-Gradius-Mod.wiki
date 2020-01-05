@@ -1,3 +1,11 @@
+1.0.3
+  - Update the mod for use with tModLoader 0.11.6.2
+  - Fix a bug where in the Options in Multiplayer are not properly behaving
+  - Improve Aim Option's aiming calculation to take into account the offset position
+
+1.0.2
+  - Fix Aim Options not spawning when the appropriate accessory is equipped
+
 1.0.1
   - Update all placeholder sprites into the official ones
 
