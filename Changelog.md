@@ -1,3 +1,12 @@
+1.0.5
+  - Modified enemy spawn chances
+  - Rush no longer spawns randomly like regular enemies
+  - Rush will now only spawn through Dagoom hatches
+  - All Gradius enemies will no longer spawn if the player is in an NPC town or inside a home
+
+1.0.4
+  - Fix Options bugs in multiplayer where the equip limitations are shared to all players
+
 1.0.3
   - Update the mod for use with tModLoader 0.11.6.2
   - Fix a bug where in the Options in Multiplayer are not properly behaving
