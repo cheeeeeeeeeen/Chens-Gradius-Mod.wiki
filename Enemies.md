@@ -18,6 +18,8 @@ Below is a list of implemented enemies:
 * [[Sagna]]
 * [[Zalk]]
 
+The enemies won't spawn if the player is near a town or inside a home.
+
 # Bacterion Bullet
 
 Most enemies fire **Bacterion Bullets** which inflicts serious damage when a player or NPC is hit. This will be the main attack of all enemies to attack the players in a world. It has a notorious amount of 70 base damage (140 on **Expert Mode**).
