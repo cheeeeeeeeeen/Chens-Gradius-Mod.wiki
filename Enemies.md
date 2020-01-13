@@ -18,7 +18,7 @@ Below is a list of implemented enemies:
 * [[Sagna]]
 * [[Zalk]]
 
-The enemies won't spawn if the player is near a town or inside a home.
+The enemies won't spawn if the player is near a NPC town or inside a home.
 
 # Bacterion Bullet
 
