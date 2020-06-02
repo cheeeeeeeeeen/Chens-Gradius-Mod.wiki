@@ -24,8 +24,12 @@ Check the [Chen's Gradius Mod Releases](https://github.com/cheeeeeeeeeen/Chens-G
 * Loli
   * Wiki Editor: Actively writing the Wiki of this mod.
   * Active Tester: Always tests new features, assists in finding bugs and expanding Option rules.
+  * Mod Supporter through donations.
   * Contact
     * Discord: `Loli#7071`
+* Nate McCloud
+  * Contributor: Improving the mod, and contributing to it.
+  * Active Tester: Always tests and assists in development and finding bugs.
 * Harry, manaboi, GoodPro712
   * Some sprite help such as recoloring, etc.
 * Konami
