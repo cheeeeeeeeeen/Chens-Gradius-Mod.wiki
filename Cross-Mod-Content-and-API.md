@@ -58,13 +58,13 @@ Please be warned that this may cause severe and exponential duplication accordin
 - *When to use:* Use this function to add projectiles that are:
   - Not being duplicated (e.g. the Projectile does not pass the filters)
   - Can only be duplicated when holding certain equipment (e.g. Fallen Star projectiles can only be duplicated when a player is holding a Star Cannon, and Fallen Star projectiles naturally do not pass the filters)
-- *Invoke #1:*&nbsp;&nbsp;&nbsp;`mod.Call("AllowOptionRule", ItemID.BeesKnees, ProjectileID.BeeArrow);`
+- *Invoke #1:*&nbsp;&nbsp;&nbsp;`mod.Call("AllowOptionRule", ItemID.OnyxBlaster, ProjectileID.BlackBolt);`
   - Use this for adding a **vanilla** weapon and projectile pair in the rule list.
   - Use this also for modded projectiles as long as the weapon and projectile integer type is known.
   - `args[0]`: Method name in `string`
   - `args[1]`: Weapon type in `int`
   - `args[2]`: Projectile type in `int`
-- *Invoke #2:*&nbsp;&nbsp;&nbsp;`mod.Call("AllowOptionRule", "ChensGradiusMod", "BeesKneesForce", "BeeArrowForce");`
+- *Invoke #2:*&nbsp;&nbsp;&nbsp;`mod.Call("AllowOptionRule", "ChensGradiusMod", "OnyxBlasterForce", "BlackBoltForce");`
   - Use this for adding a **mod** projectile in the rule list.
   - Make sure to use internal names and not the display names.
   - `args[0]`: Method name in `string`
