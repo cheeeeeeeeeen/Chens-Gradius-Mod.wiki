@@ -1,8 +1,8 @@
 The Options do copy even modded projectiles from other mods, which is great. This comes with a cost, however. Due to a mod creator's unique way of coding projectile AI, the options may not behave properly if their AI and behavior are advanced, and may duplicate generated projectiles created by another friendly projectile, or even projectiles owned by the enemy.
 
-This is why there are many filters
+This is why there are many filters if the projectile should be duplicated. As a default behavior, this mod requires both vanilla and modded projectiles to go through the filter if they can be duplicated or not. However, there is a way to bypass the filters. Read more to find out how.
 
-As a modder, one might want to have the Options work well with their own mod's projectile. Below are ways on how to achieve this.
+As a mod creator, one might want to have the Options work well with their own mod's projectile. Below are ways on how to achieve this.
 
 # Option Compatibility
 
@@ -21,22 +21,25 @@ If you one wants their mod's projectiles to be compatible with the Options, then
 - Make sure the projectile is **not a trap**. (`projectile.trap = false;`)
 - Make sure the projectile is **owned by the same player who generated the projectile**.
 
-If a modder's projectiles have an advanced AI or feature and they are duplicating a lot of projectiles which causes lag with the Options, then this mod offers an API for other mod creators through Mod.Call. Read on to find out more about this mod's API.
+This mod offers an API for other mod creators through Mod.Call. Mod Creators can bypass the filters to outright allow a projectile to be duplicated no matter the circumstance. They can also ban the projectiles from being duplicated by the Options. Read on to find out more about this mod's API.
 
-# "AddOptionRule"
+# "BanOptionRule"
 
-This function will add an Option Rule in the lists that will be checked for Options Projectile Duplication ability. Adding a rule in the list *will ban that projectile from being duplicated*.
+If a mod creator's projectiles have an advanced AI or feature, and then suddenly, they are duplicating a lot of projectiles which causes lag with the Options (e.g. an Option duplicates 5 more!), then this function will be helpful.
+
+This function will add an Ban Option Rule in the list that will be checked for Options Projectile Duplication ability. Adding a rule in the list *will ban that projectile from being duplicated*.
 
 - *When to use:* Use this function to add projectiles that are:
   - Misbehaving in function (e.g. the Projectile has a limit on how much can exist in the world)
   - Duplicating a lot that can cause lag or crash (e.g. Vilethorn causes infinite duplication due to the nature of how it works)
-- *Invoke #1:*&nbsp;&nbsp;&nbsp;`mod.Call("AddOptionRule", ItemID.BeesKnees, ProjectileID.BeeArrow);`
+  - Already overpowered. For balancing purposes.
+- *Invoke #1:*&nbsp;&nbsp;&nbsp;`mod.Call("BanOptionRule", ItemID.BeesKnees, ProjectileID.BeeArrow);`
   - Use this for adding a **vanilla** weapon and projectile pair in the rule list.
   - Use this also for modded projectiles as long as the weapon and projectile integer type is known.
   - `args[0]`: Method name in `string`
   - `args[1]`: Weapon type in `int`
   - `args[2]`: Projectile type in `int`
-- *Invoke #2:*&nbsp;&nbsp;&nbsp;`mod.Call("AddOptionRule", "ChensGradiusMod", "BeesKneesPlus", "BeeArrowPlus");`
+- *Invoke #2:*&nbsp;&nbsp;&nbsp;`mod.Call("BanOptionRule", "ChensGradiusMod", "BeesKneesPlus", "BeeArrowPlus");`
   - Use this for adding a **mod** projectile in the rule list.
   - Make sure to use internal names and not the display names.
   - `args[0]`: Method name in `string`
@@ -45,6 +48,31 @@ This function will add an Option Rule in the lists that will be checked for Opti
   - `args[3]`: Projectile Internal Name `string`
 - *Where to put:* In your Mod's `Load()` override, or anywhere if weapon/projectile addition is dynamic and projectile integer types are known.
 - *Returns:* `True` (Rule was added and will ban the weapon and projectile pair) or `False` (Rule already existing and already banned)
+
+# "AllowOptionRule"
+
+This function will add an Allow Option Rule in the list that will bypass any filters provided by the mod. Adding a rule in the list *will allow that projectile to be duplicated and ignore the other conditions, even if the said rule exists in the Ban Option Rule list*.
+
+Please be warned that this may cause severe and exponential duplication according to how the projectile was coded.
+
+- *When to use:* Use this function to add projectiles that are:
+  - Not being duplicated (e.g. the Projectile does not pass the filters)
+  - Can only be duplicated when holding certain equipment (e.g. Fallen Star projectiles can only be duplicated when a player is holding a Star Cannon, and Fallen Star projectiles naturally do not pass the filters)
+- *Invoke #1:*&nbsp;&nbsp;&nbsp;`mod.Call("AllowOptionRule", ItemID.BeesKnees, ProjectileID.BeeArrow);`
+  - Use this for adding a **vanilla** weapon and projectile pair in the rule list.
+  - Use this also for modded projectiles as long as the weapon and projectile integer type is known.
+  - `args[0]`: Method name in `string`
+  - `args[1]`: Weapon type in `int`
+  - `args[2]`: Projectile type in `int`
+- *Invoke #2:*&nbsp;&nbsp;&nbsp;`mod.Call("AllowOptionRule", "ChensGradiusMod", "BeesKneesForce", "BeeArrowForce");`
+  - Use this for adding a **mod** projectile in the rule list.
+  - Make sure to use internal names and not the display names.
+  - `args[0]`: Method name in `string`
+  - `args[1]`: Your mod's Internal Name in `string`
+  - `args[2]`: Weapon Internal Name in `string`
+  - `args[3]`: Projectile Internal Name `string`
+- *Where to put:* In your Mod's `Load()` override, or anywhere if weapon/projectile addition is dynamic and projectile integer types are known.
+- *Returns:* `True` (Rule was added and will allow the weapon and projectile pair to bypass the filters) or `False` (Rule already existing)
 
 # "AddCustomDamage"
 
@@ -67,7 +95,7 @@ This function will add **your mod's custom damage type** so that the Options may
 
 # "BanCheck"
 
-This function is for checking whether a projectile is in the rule list or not.
+This function is for checking whether a projectile is in the Ban Option Rule list or not.
 
 - *When to use:* This function is not really necessary, but it might help for debugging something.
 - *Invoke:*&nbsp;&nbsp;&nbsp;`mod.Call("ProjectileBanCheck", item.type, projectile.type);`
@@ -76,9 +104,9 @@ This function is for checking whether a projectile is in the rule list or not.
 
 # "AllowCheck"
 
-Same as BanCheck, but inversed returns.
+This function is for checking whether a projectile is in the Allow Option Rule list or not.
 
 - *When to use:* This function is not really necessary, but it might help for debugging something.
 - *Invoke:*&nbsp;&nbsp;&nbsp;`mod.Call("AllowCheck", item.type, projectile.type);`
 - *Where to put:* Anywhere
-- *Returns:* `True` if not banned, ``False if banned. It is worth noting that this will still return `true` even if the **other filter checks** should fail.
+- *Returns:* `True` if allowed to bypass filters, `False` if not.
