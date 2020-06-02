@@ -1,6 +1,6 @@
 The Options do copy even modded projectiles from other mods, which is great. This comes with a cost, however. Due to a mod creator's unique way of coding projectile AI, the options may not behave properly if their AI and behavior are advanced, and may duplicate generated projectiles created by another friendly projectile, or even projectiles owned by the enemy.
 
-This is why there is what we call an **Option Rule List**. The **Option Rule List** exists to explicitly stop a projectile from misbehaving, and thus will not be duplicated by the Options.
+This is why there are many filters
 
 As a modder, one might want to have the Options work well with their own mod's projectile. Below are ways on how to achieve this.
 
@@ -48,7 +48,7 @@ This function will add an Option Rule in the lists that will be checked for Opti
 
 # "AddCustomDamage"
 
-This function will add **your mod's custom damage type** so that the Options may copy those projectiles as well!
+This function will add **your mod's custom damage type** so that the Options may copy those projectiles as well! Please do note that the Custom Damage still falls in the filters listed above in Options Compatibility section.
 
 - *When to use:* Use this function if you want to allow the Options to duplicate your projectiles with custom damage type.
 - *Invoke #1:*&nbsp;&nbsp;&nbsp;`mod.Call("AddCustomDamage", "CalamityMod", "CalamityGlobalProjectile", "rogue");`
