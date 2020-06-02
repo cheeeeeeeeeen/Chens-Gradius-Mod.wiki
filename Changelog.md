@@ -1,3 +1,9 @@
+1.1.0
+  - Modified the API and added functions.
+  - "AddOptionRule" is now "BanOptionRule", which bans the projectile paired with the weapon that shot it from being duplicated once added to the rule list.
+  - Added "AllowOptionRule", which allows a projectile paired with the weapon that shot it to be duplicated regardless of the usual filters.
+  - Fix a bug where the enemies from this mods doesn't spawn properly.
+
 1.0.5
   - Modified enemy spawn chances
   - Rush no longer spawns randomly like regular enemies
