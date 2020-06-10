@@ -1,3 +1,10 @@
+1.1.5
+  - Implement Spread Options
+  - Implement Mod Configs in the mod
+  - Heavily modify the API and add more functionalities
+  - Add default vanilla rules in the mod while following the new API structure
+  - Fix a bug where a banned projectile can be duplicated when switching to a new weapon
+
 1.1.0
   - Modified the API and added functions.
   - "AddOptionRule" is now "BanOptionRule", which bans the projectile paired with the weapon that shot it from being duplicated once added to the rule list.
