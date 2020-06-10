@@ -105,7 +105,7 @@ If one adds a Blowgun and a Seed as an *allowed weapon-projectile pair rule*, th
     - `args[1]`: `"Allow"` or `"Ban"`
     - `args[2]`: Weapon item type in `int`
     - `args[3]`: Projectile type in `int`
-  - *Invoke #2:*&nbsp;&nbsp;&nbsp;`mod.Call("AddWeaponProjectilePairRule", mode, "ChensGradiusMod", "MyAwesomeWeapon", "MyGoodMissile");`
+  - *Invoke #2:*&nbsp;&nbsp;&nbsp;`mod.Call("AddWeaponProjectilePairRule", mode, "ChensGradiusMod", "Weap", "Proj");`
     - Use this for adding a **modded** projectile in the rule list.
     - Make sure to use internal names and not the display names.
     - `args[0]`: `"AddWeaponProjectilePairRule"`
