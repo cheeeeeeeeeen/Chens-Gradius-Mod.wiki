@@ -47,6 +47,7 @@
   * [[Zalk]]
   * [[Bacterion Bullet|Enemies#Bacterion Bullet]]
   * [[Retaliation Mechanics|Enemies#Retaliation Mechanics]]
+* [[Configuration]]
 * [[Cross Mod Content and API]]
   * [[Option Compatibility|Cross Mod Content and API#Option Compatibility]]
   * [API through `Mod.Call`](https://github.com/cheeeeeeeeeen/Chens-Gradius-Mod/wiki/Cross-Mod-Content-and-API#api-through-modcall)
