@@ -50,7 +50,6 @@
 * [[Cross Mod Content and API]]
   * [[Option Compatibility|Cross Mod Content and API#Option Compatibility]]
   * [API through `Mod.Call`](https://github.com/cheeeeeeeeeen/Chens-Gradius-Mod/wiki/Cross-Mod-Content-and-API#api-through-modcall)
-    * [[Details|Cross Mod Content and API#Details]]
     * [[Weapon|Cross Mod Content and API#Weapon Rule]]
     * [[Projectile|Cross Mod Content and API#Projectile Rule]]
     * [[Weapon-Projectile|Cross Mod Content and API#Weapon-Projectile Pair Rule]]
