@@ -52,9 +52,8 @@
   * [API through `Mod.Call`](https://github.com/cheeeeeeeeeen/Chens-Gradius-Mod/wiki/Cross-Mod-Content-and-API#api-through-modcall)
     * [[Option Rules List|Cross Mod Content and API#Option Rules List]]
     * [[Option Rule Types|Cross Mod Content and API#Option Rule Types]]
-    * [[Option Rules List|Cross Mod Content and API#Option Rules List]]
-      * [[Weapon Rule|Cross Mod Content and API#Weapon Rule]]
-      * [[Projectile Rule|Cross Mod Content and API#Projectile Rule]]
-      * [[Weapon-Projectile Pair Rule|Cross Mod Content and API#Weapon-Projectile Pair Rule]]
-      * [[Custom Damage Rule|Cross Mod Content and API#Custom Damage Rule]]
+      * [[Weapon|Cross Mod Content and API#Weapon Rule]]
+      * [[Projectile|Cross Mod Content and API#Projectile Rule]]
+      * [[Weapon-Projectile Pair|Cross Mod Content and API#Weapon-Projectile Pair Rule]]
+      * [[Custom Damage|Cross Mod Content and API#Custom Damage Rule]]
 * [[Changelog]]
