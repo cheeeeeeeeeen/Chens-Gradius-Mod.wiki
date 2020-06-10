@@ -1,9 +1,9 @@
 1.1.5
-  - Implement Spread Options
-  - Implement Mod Configs in the mod
-  - Heavily modify the API and add more functionalities
-  - Add default vanilla rules in the mod while following the new API structure
-  - Fix a bug where a banned projectile can be duplicated when switching to a new weapon
+  - Implement Spread Options.
+  - Implement Mod Configs in the mod. Refer to the wiki for complete details.
+  - Heavily modify the API and add more functionalities. Refer to the wiki for complete details.
+  - Add default vanilla rules in the mod while following the new API structure.
+  - Fix a bug where a banned projectile can be duplicated when switching to a new weapon.
 
 1.1.0
   - Modified the API and added functions.
