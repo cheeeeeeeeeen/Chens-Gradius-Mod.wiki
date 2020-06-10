@@ -30,7 +30,7 @@ This mod offers an API for other mod creators through Mod.Call. Mod Creators can
 
 For information about how to use `Mod.Call`, refer to the [tModLoader guide](https://github.com/tModLoader/tModLoader/wiki/Expert-Cross-Mod-Content).
 
-## Option Rules List
+## Details
 
 Before one can interact with this mod's API, it is mandatory that they understand what an **Option Rule List** is. What is an Option Rule List?
 
@@ -40,13 +40,9 @@ An Option Rule contained in the list may have two modes: `Allow` and `Ban`.
 - `Allow` is a mode that will bypass the standard filters and allow the options duplicate projectiles. *A projectile will still be allowed to be duplicated even though there is a `Ban` rule present*.
 - `Ban` is a mode that will never undergo filters and the Options will automatically ignore projectiles in this rule.
 
-## Option Rule Types
+There exists Option Rule Types which is the bone of this mod's API. They are the actual rules present in the mod. These are used by Option Rules to determine what kind of rule it should apply for Option Duplication of projectiles.
 
-Option Rule Types are the actual rules present in the mod. These are used by Option Rules to determine what kind of rule it should apply for Option Duplication of projectiles.
-
-Currently, there are three types of Option Rules.
-
-### Weapon Rule
+## Weapon Rule
 
 The Weapon rule type decides whether if the weapon is able to generate duplicated projectiles from the Options. This rule will apply when a player uses the weapon in the rule list.
 
@@ -68,7 +64,7 @@ For example, if one adds Wooden Bow as a *banned weapon rule*, then the Options 
 - *Where to put:* In a Mod's `Load()` override, or anywhere if weapon/projectile addition is dynamic and projectile integer types are known.
 - *Returns:* `True` (Rule was added) or `False` (Rule already existing)
 
-### Projectile Rule
+## Projectile Rule
 
 The Projectile rule type decides whether if the projectile can be duplicated by the Options. This rule will apply when a player uses a weapon that generates the projectile that is in the rule list.
 
@@ -90,7 +86,7 @@ For example, if one adds a Wooden Arrow as a *banned projectile rule*, then the 
 - *Where to put:* In a Mod's `Load()` override, or anywhere if weapon/projectile addition is dynamic and projectile integer types are known.
 - *Returns:* `True` (Rule was added) or `False` (Rule already existing)
 
-### Weapon-Projectile Pair Rule
+## Weapon-Projectile Pair Rule
 
 The Weapon-Projectile Pair rule type decides is a combination of Weapon Rule type and Projectile Rule type. This rule type decides whether if a specific projectile that is fired by a specific weapon can be duplicated by the Options.
 
