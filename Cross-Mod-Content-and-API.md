@@ -30,8 +30,6 @@ This mod offers an API for other mod creators through Mod.Call. Mod Creators can
 
 For information about how to use `Mod.Call`, refer to the [tModLoader guide](https://github.com/tModLoader/tModLoader/wiki/Expert-Cross-Mod-Content).
 
-## Details
-
 Before one can interact with this mod's API, it is mandatory that they understand what an **Option Rule List** is. What is an Option Rule List?
 
 An Option Rule List is **a set of records where it stores weapon ID and projectile ID to determine bypasses for them, allowing them to ignore the standard filters as displayed in [Option Compatibility](#Option-Compatibility) section**. However, items marked with **(*)** will always be checked as a filter for all rules. Strictly speaking, the Option Rules are for **determining if a projectile can be duplicated by the Options without being anchored by the defined regular filters**.
