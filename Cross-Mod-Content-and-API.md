@@ -11,7 +11,7 @@ It is highly unlikely that we will be able to support all existing mods. The mor
 If you one wants their mod's projectiles to be compatible with the Options, then they should take these items below in mind when implementing their projectile:
 
 - Make sure the projectile is **active**. (`projectile.active = true;`)
-- Make sure that your projectile is **not a Yo-yo**.
+- Make sure the projectile is **not a Yo-yo**.
 - Make sure the projectile is **not hostile**. (`projectile.hostile = false;`)
 - Make sure the projectile is **friendly**. (`projectile.friendly = true;`)
 - Make sure the projectile is **not an NPC projectile**. (`projectile.npcProj = false;`)
@@ -20,34 +20,75 @@ If you one wants their mod's projectiles to be compatible with the Options, then
 - Make sure the projectile is **not a minion**. (`projectile.minion = false;`)
 - Make sure the projectile is **not a trap**. (`projectile.trap = false;`)
 - Make sure the projectile is **owned by the same player who generated the projectile**.
+- Either one of these apply. If at least one of these are true, then the filters will pass:
+  - Make sure the weapon is **set to shoot that projectile**. (`item.shoot = projectile.type`, where `item` is a weapon)
+  - Make sure that the ammo being used, *if it does use ammo*, is **set to shoot that projectile**. (`item.shoot = projectile.type`, where `item` is an ammo)
 
-This mod offers an API for other mod creators through Mod.Call. Mod Creators can bypass the filters to outright allow a projectile to be duplicated no matter the circumstance. They can also ban the projectiles from being duplicated by the Options. Read on to find out more about this mod's API.
+# API through `Mod.Call`
 
-# "BanOptionRule"
+This mod offers an API for other mod creators through Mod.Call. Mod Creators can bypass the filters to outright allow a projectile to be duplicated no matter the circumstance. Mod Creators can also ban the projectiles from being duplicated by the Options even if they pass the filters. Read on to find out more about this mod's API.
 
-If a mod creator's projectiles have an advanced AI or feature, and then suddenly, they are duplicating a lot of projectiles which causes lag with the Options (e.g. an Option duplicates 5 more!), then this function will be helpful.
+For information about how to use `Mod.Call`, refer to the [tModLoader guide](https://github.com/tModLoader/tModLoader/wiki/Expert-Cross-Mod-Content).
 
-This function will add an Ban Option Rule in the list that will be checked for Options Projectile Duplication ability. Adding a rule in the list *will ban that projectile from being duplicated*.
+## Option Rules List
 
-- *When to use:* Use this function to add projectiles that are:
-  - Misbehaving in function (e.g. the Projectile has a limit on how much can exist in the world)
-  - Duplicating a lot that can cause lag or crash (e.g. Vilethorn causes infinite duplication due to the nature of how it works)
-  - Already overpowered. For balancing purposes.
-- *Invoke #1:*&nbsp;&nbsp;&nbsp;`mod.Call("BanOptionRule", ItemID.BeesKnees, ProjectileID.BeeArrow);`
-  - Use this for adding a **vanilla** weapon and projectile pair in the rule list.
-  - Use this also for modded projectiles as long as the weapon and projectile integer type is known.
-  - `args[0]`: Method name in `string`
-  - `args[1]`: Weapon type in `int`
-  - `args[2]`: Projectile type in `int`
-- *Invoke #2:*&nbsp;&nbsp;&nbsp;`mod.Call("BanOptionRule", "ChensGradiusMod", "BeesKneesPlus", "BeeArrowPlus");`
-  - Use this for adding a **mod** projectile in the rule list.
-  - Make sure to use internal names and not the display names.
-  - `args[0]`: Method name in `string`
-  - `args[1]`: Your mod's Internal Name in `string`
-  - `args[2]`: Weapon Internal Name in `string`
-  - `args[3]`: Projectile Internal Name `string`
-- *Where to put:* In your Mod's `Load()` override, or anywhere if weapon/projectile addition is dynamic and projectile integer types are known.
-- *Returns:* `True` (Rule was added and will ban the weapon and projectile pair) or `False` (Rule already existing and already banned)
+Before one can interact with this mod's API, it is mandatory that they understand what an **Option Rule List** is. What is an Option Rule List?
+
+An Option Rule List is **a set of records where it stores weapon ID and projectile ID to determine bypasses for them, allowing them to ignore the standard filters as displayed in [Option Compatibility](#Option-Compatibility) section**. Strictly speaking, the Option Rules are for **determining if a projectile can be duplicated by the Options without being anchored by the defined regular filters**.
+
+An Option Rule contained in the list may have two modes: `Allow` and `Ban`.
+- `Allow` is a mode that will bypass the standard filters and allow the options duplicate projectiles. *A projectile will still be allowed to be duplicated even though there is a `Ban` rule present*.
+- `Ban` is a mode that will never undergo filters and the Options will automatically ignore projectiles in this rule.
+
+## Option Rule Types
+
+Option Rule Types are the actual rules present in the mod. These are used by Option Rules to determine what kind of rule it should apply for Option Duplication of projectiles.
+
+Currently, there are three types of Option Rules.
+
+### Weapon Rule
+
+The Weapon rule type decides whether if the weapon is able to generate duplicated projectiles from the Options. This rule will apply when a player uses the weapon in the rule list.
+
+For example, if one adds Wooden Bow as a *banned weapon rule*, then the Options will never duplicate projectiles that is fired from the Wooden Bow. However, if one adds Celebration as an *allowed weapon rule*, then the Options will duplicate all the projectiles Celebration produces.
+
+- *How to add a weapon rule:*
+  - *Invoke #1:*&nbsp;&nbsp;&nbsp;`mod.Call("AddWeaponRule", mode, ItemID.IronBow);`
+    - Use this for adding a **vanilla** weapon.
+    - `args[0]`: `"AddWeaponRule"`
+    - `args[1]`: `"Allow"` or `"Ban"`
+    - `args[2]`: Weapon item type in `int`
+  - *Invoke #2:*&nbsp;&nbsp;&nbsp;`mod.Call("AddWeaponRule", mode, "ChensGradiusMod", "MyCustomWeapon");`
+    - Use this for adding a **modded** weapon in the rule list.
+    - Make sure to use internal names and not the display names.
+    - `args[0]`: `"AddWeaponRule"`
+    - `args[1]`: `"Allow"` or `"Ban"`
+    - `args[2]`: Your mod's Internal Name in `string`
+    - `args[3]`: Weapon Internal Name in `string`
+- *Where to put:* In a Mod's `Load()` override, or anywhere if weapon/projectile addition is dynamic and projectile integer types are known.
+- *Returns:* `True` (Rule was added) or `False` (Rule already existing)
+
+### Projectile Rule
+
+The Weapon rule type decides whether if the weapon is able to generate duplicated projectiles from the Options. This rule will apply when a player uses the weapon in the rule list.
+
+For example, if one adds Wooden Bow as a *banned weapon rule*, then the Options will never duplicate projectiles that is fired from the Wooden Bow. However, if one adds Celebration as an *allowed weapon rule*, then the Options will duplicate all the projectiles Celebration produces.
+
+- *How to add a weapon rule:*
+  - *Invoke #1:*&nbsp;&nbsp;&nbsp;`mod.Call("AddWeaponRule", mode, ItemID.IronBow);`
+    - Use this for adding a **vanilla** weapon.
+    - `args[0]`: `"AddWeaponRule"`
+    - `args[1]`: `"Allow"` or `"Ban"`
+    - `args[2]`: Weapon item type in `int`
+  - *Invoke #2:*&nbsp;&nbsp;&nbsp;`mod.Call("AddWeaponRule", mode, "ChensGradiusMod", "MyCustomWeapon");`
+    - Use this for adding a **modded** weapon in the rule list.
+    - Make sure to use internal names and not the display names.
+    - `args[0]`: `"AddWeaponRule"`
+    - `args[1]`: `"Allow"` or `"Ban"`
+    - `args[2]`: Your mod's Internal Name in `string`
+    - `args[3]`: Weapon Internal Name in `string`
+- *Where to put:* In a Mod's `Load()` override, or anywhere if weapon/projectile addition is dynamic and projectile integer types are known.
+- *Returns:* `True` (Rule was added) or `False` (Rule already existing)
 
 # "AllowOptionRule"
 
