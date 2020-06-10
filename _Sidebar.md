@@ -53,6 +53,6 @@
     * [[Details|Cross Mod Content and API#Details]]
     * [[Weapon|Cross Mod Content and API#Weapon Rule]]
     * [[Projectile|Cross Mod Content and API#Projectile Rule]]
-    * [[Weapon-Projectile Pair|Cross Mod Content and API#Weapon-Projectile Pair Rule]]
+    * [[Weapon-Projectile|Cross Mod Content and API#Weapon-Projectile Pair Rule]]
     * [[Custom Damage|Cross Mod Content and API#Custom Damage Rule]]
 * [[Changelog]]
