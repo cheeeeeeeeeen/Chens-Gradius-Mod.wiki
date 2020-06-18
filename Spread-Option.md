@@ -2,7 +2,7 @@
 
 The Spread Option inherits all characteristics of the standard Option. It is a direct upgrade from the Regular Option. They are white in color and have a special ability.
 
---
+There are a few caveats when using the special ability of the Spread Options. For balance purposes, only every 4th projectile produced will be duplicated. The projectiles produced when performing the special ability will also only have a short life span.
 
 # Crafting
 
