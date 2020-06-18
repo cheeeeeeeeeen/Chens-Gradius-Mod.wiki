@@ -20,7 +20,7 @@ If you one wants their mod's projectiles to be compatible with the Options, then
 - Make sure the projectile is **not a minion**. (`projectile.minion = false;`)
 - Make sure the projectile is **not a trap**. (`projectile.trap = false;`)
 - (*) Make sure the projectile is **owned by the same player who generated the projectile**.
-- Either one of these apply. If at least one of these are true, then the filters will pass:
+- Either one of these apply. If at least one of these are true, then the filters will pass (while still taking account the above items):
   - Make sure the weapon is **set to shoot that projectile**. (`item.shoot = projectile.type`, where `item` is a weapon)
   - Make sure that the ammo being used, *if it does use ammo*, is **set to shoot that projectile**. (`item.shoot = projectile.type`, where `item` is an ammo)
 
