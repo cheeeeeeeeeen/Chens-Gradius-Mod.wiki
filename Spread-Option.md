@@ -137,4 +137,4 @@ The Spread Options are separated into a total of 4 accessories. One may combine 
 
 # Origin
 
---
+During development of the Spread Option, this Option type was originally called the 8-Way Option. The concept of the 8-Way Option came from a game called Nemesis Online, a fan-made game by Kotai. The game contained an 8-Way Beam upgrade, which allows the player to be able to shoot beams from all cardinal directions.
