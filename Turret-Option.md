@@ -120,9 +120,9 @@ The Turret Options are separated into a total of 4 accessories. One may combine 
   <tr>
     <td align='center'> <img align="center" src="https://i.imgur.com/B7x1ejt.png" width="26"/> Options type Spread<br>(1st & 2nd)</td>
     <td>
-      <img align="center" src="https://i.imgur.com/zx6DKPx.png" width="22"/>
+      <img align="center" src="https://i.imgur.com/RkxpJag.png" width="22"/>
       <a href='https://github.com/cheeeeeeeeeen/Chens-Gradius-Mod/wiki/Spread-Option#base-accessories'>Option type Turret (First)<a><br>
-      <img align="center" src="https://i.imgur.com/HMM3mkY.png" width="22"/>
+      <img align="center" src="https://i.imgur.com/2WfYZWV.png" width="22"/>
       <a href='https://github.com/cheeeeeeeeeen/Chens-Gradius-Mod/wiki/Spread-Option#base-accessories'>Option type Turret (Second)</a><br>
       <img align="center" src="https://i.imgur.com/FrnPzPI.png" width="22"/>
       <a href='https://terraria.gamepedia.com/Chlorophyte_Ore'>5 Chlorophyte Ores</a>
@@ -134,9 +134,9 @@ The Turret Options are separated into a total of 4 accessories. One may combine 
   <tr>
     <td align='center'> <img align="center" src="https://i.imgur.com/MYdh2eP.png" width="26"/> Options type Turret<br>(3rd & 4th)</td>
     <td>
-      <img align="center" src="https://i.imgur.com/QkieoOv.png" width="22"/>
+      <img align="center" src="https://i.imgur.com/6Avilcc.png" width="22"/>
       <a href='https://github.com/cheeeeeeeeeen/Chens-Gradius-Mod/wiki/Turret-Option#base-accessories'>Option type Turret (Third)<a><br>
-      <img align="center" src="https://i.imgur.com/9rt4WE5.png" width="22"/>
+      <img align="center" src="https://i.imgur.com/TjyFIkN.png" width="22"/>
       <a href='https://github.com/cheeeeeeeeeen/Chens-Gradius-Mod/wiki/Spread-Option#base-accessories'>Option type Turret (Fourth)</a><br>
       <img align="center" src="https://i.imgur.com/uUEf4oP.png" width="22"/>
       <a href='https://terraria.gamepedia.com/Beetle_Husk'>5 Beetle Husk</a>
