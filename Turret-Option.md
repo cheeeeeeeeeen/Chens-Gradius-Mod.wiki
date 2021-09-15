@@ -1,4 +1,4 @@
-<img src='https://i.imgur.com/JAEu4c1.gif' align='right' title='Spread Option' height=280/>
+<img src='https://i.imgur.com/0GVkcNq.gif' align='right' title='Spread Option'/>
 
 The Turret Option inherits all characteristics of the standard Option. It is a direct upgrade from the Regular Option. They are dark in color and have a special ability.
 
@@ -6,7 +6,7 @@ The special ability of Turret Options is staying in place. Once the Option Actio
 
 # Crafting
 
-The Spread Options are separated into a total of 4 accessories. One may combine them to a total of just 2 as they progress through the game so they take up fewer accessory slots.
+The Turret Options are separated into a total of 4 accessories. One may combine them to a total of just 2 as they progress through the game so they take up fewer accessory slots.
 
 ## Base Accessories
 
@@ -20,10 +20,12 @@ The Spread Options are separated into a total of 4 accessories. One may combine 
 </thead>
 <tbody>
   <tr>
-    <td align='center'><img align="center" src="https://i.imgur.com/zx6DKPx.png" width="25"/> Option type Spread<br>(First)</td>
+    <td align='center'><img align="center" src="https://i.imgur.com/RkxpJag.png" width="25"/> Option type Turret<br>(First)</td>
     <td>
-      <img align="center" src="https://gamepedia.cursecdn.com/terraria_gamepedia/9/96/Minishark.png" width="22"/>
-      <a href='https://terraria.gamepedia.com/Minishark'>1 Minishark</a><br>
+      <img align="center" src="https://static.wikia.nocookie.net/terraria_gamepedia/images/b/bc/Dart_Trap.png/revision/latest" width="22"/>
+      <a href='https://terraria.gamepedia.com/Dart_Trap'>7 Dart Traps</a><br>
+      <img align="center" src="https://static.wikia.nocookie.net/terraria_gamepedia/images/5/5a/Geyser.png/revision/latest" width="22"/>
+      <a href='https://terraria.gamepedia.com/Geyser'>3 Geysers</a><br>
       <img align="center" src="https://i.imgur.com/RkxpJag.png" width="22"/>
       <a href='https://github.com/cheeeeeeeeeen/Chens-Gradius-Mod/wiki/Options-or-Multiples#base-accessories'>1 Option (First)</a><br>
       <img align="center" src="https://i.imgur.com/foNb4PG.png" width="22"/>
@@ -36,8 +38,8 @@ The Spread Options are separated into a total of 4 accessories. One may combine 
       <a href='https://terraria.gamepedia.com/Wire'>150 Wires</a>
     </td>
     <td align='center' rowspan='4'>
-      <img align="center" src="https://gamepedia.cursecdn.com/terraria_gamepedia/4/4a/Sawmill.png" width="24"/>
-      <a href='https://terraria.gamepedia.com/Sawmill'>Sawmill</a>
+      <img align="center" src="https://static.wikia.nocookie.net/terraria_gamepedia/images/a/a8/Solidifier.png/revision/latest" width="24"/>
+      <a href='https://terraria.gamepedia.com/Solidifier'>Solidifer</a>
     </td>
   </tr>
   <tr>
