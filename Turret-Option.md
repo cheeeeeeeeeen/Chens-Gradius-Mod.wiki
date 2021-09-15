@@ -1,8 +1,8 @@
 <img src='https://i.imgur.com/JAEu4c1.gif' align='right' title='Spread Option' height=280/>
 
-The Spread Option inherits all characteristics of the standard Option. It is a direct upgrade from the Regular Option. They are white in color and have a special ability.
+The Turret Option inherits all characteristics of the standard Option. It is a direct upgrade from the Regular Option. They are dark in color and have a special ability.
 
-There are a few caveats when using the special ability of the Spread Options. For balance purposes, only every 4th projectile produced will be duplicated. The projectiles produced when performing the special ability will also only have a short life span.
+The special ability of Turret Options is staying in place. Once the Option Action Key is held, they will not move, but still fire at the same direction relative to the user's aim.
 
 # Crafting
 
