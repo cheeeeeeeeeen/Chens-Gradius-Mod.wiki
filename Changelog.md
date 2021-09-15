@@ -1,3 +1,13 @@
+1.2.0
+  - Implement Turret Options. Sprites are not yet updated.
+  - Add Starfield and Sensation music boxes.
+  - Integrate Hero's Mod for proper configuration management roles.
+  - Integrate Boss Checklist for proper entry in the checklist.
+
+1.1.6
+  - Implement the delayed fixes that was paused because of the lacking feature: Turret Options.
+  - Move Turret Options feature away for now.
+
 1.1.5
   - Implement Spread Options.
   - Implement Mod Configs in the mod. Refer to the wiki for complete details.
