@@ -43,10 +43,10 @@ The Turret Options are separated into a total of 4 accessories. One may combine 
     </td>
   </tr>
   <tr>
-    <td align='center'> <img align="center" src="https://i.imgur.com/HMM3mkY.png" width="25"/> Option type Spread<br>(Second)</td>
+    <td align='center'> <img align="center" src="https://i.imgur.com/2WfYZWV.png" width="25"/> Option type Turret<br>(Second)</td>
     <td>
-      <img align="center" src="https://gamepedia.cursecdn.com/terraria_gamepedia/6/61/Shotgun.png" width="22"/>
-      <a href='https://terraria.gamepedia.com/Shotgun'>1 Shotgun</a><br>
+      <img align="center" src="https://static.wikia.nocookie.net/terraria_gamepedia/images/d/dd/Snowball_Launcher.png/revision/latest" width="22"/>
+      <a href='https://terraria.gamepedia.com/Snowball_Launcher'>1 Snowball Launcher</a><br>
       <img align="center" src="https://i.imgur.com/2WfYZWV.png" width="22"/>
       <a href='https://github.com/cheeeeeeeeeen/Chens-Gradius-Mod/wiki/Options-or-Multiples#base-accessories'>1 Option (Second)</a><br>
       <img align="center" src="https://gamepedia.cursecdn.com/terraria_gamepedia/3/3d/Soul_of_Light.gif" width="22"/>
@@ -62,10 +62,12 @@ The Turret Options are separated into a total of 4 accessories. One may combine 
     </td>
   </tr>
   <tr>
-    <td align='center'> <img align="center" src="https://i.imgur.com/QkieoOv.png" width="25"/> Option type Spread<br>(Third)</td>
+    <td align='center'> <img align="center" src="https://i.imgur.com/6Avilcc.png" width="25"/> Option type Turret<br>(Third)</td>
     <td>
-      <img align="center" src="https://gamepedia.cursecdn.com/terraria_gamepedia/3/32/Gatligator.png" width="22"/>
-      <a href='https://terraria.gamepedia.com/Gatligator'>1 Gatligator</a><br>
+      <img align="center" src="https://static.wikia.nocookie.net/terraria_gamepedia/images/a/a6/Cannon.png" width="22"/>
+      <a href='https://terraria.gamepedia.com/Cannon'>1 Cannon</a><br>
+      <img align="center" src="https://static.wikia.nocookie.net/terraria_gamepedia/images/c/c2/Bunny_Cannon.png/revision/latest" width="22"/>
+      <a href='https://terraria.gamepedia.com/Bunny_Cannon'>1 Bunny Cannon</a><br>
       <img align="center" src="https://i.imgur.com/6Avilcc.png" width="22"/>
       <a href='https://github.com/cheeeeeeeeeen/Chens-Gradius-Mod/wiki/Options-or-Multiples#base-accessories'>1 Option (Third)</a><br>
       <img align="center" src="https://gamepedia.cursecdn.com/terraria_gamepedia/4/44/Soul_of_Might.gif" width="22"/>
@@ -79,10 +81,16 @@ The Turret Options are separated into a total of 4 accessories. One may combine 
     </td>
   </tr>
   <tr>
-    <td align='center'> <img align="center" src="https://i.imgur.com/9rt4WE5.png" width="25"/> Option type Spread<br>(Fourth)</td>
+    <td align='center'> <img align="center" src="https://i.imgur.com/TjyFIkN.png" width="25"/> Option type Turret<br>(Fourth)</td>
     <td>
-      <img align="center" src="https://gamepedia.cursecdn.com/terraria_gamepedia/d/d0/Tactical_Shotgun.png" width="22"/>
-      <a href='https://terraria.gamepedia.com/Tactical_Shotgun'>1 Tactical Shotgun</a><br>
+      <img align="center" src="https://static.wikia.nocookie.net/terraria_gamepedia/images/6/67/Super_Dart_Trap.png" width="22"/>
+      <a href='https://terraria.gamepedia.com/Super_Dart_Trap'>2 Super Dart Traps</a><br>
+      <img align="center" src="https://static.wikia.nocookie.net/terraria_gamepedia/images/7/72/Flame_Trap.png" width="22"/>
+      <a href='https://terraria.gamepedia.com/Flame_Trap'>2 Flame Traps</a><br>
+      <img align="center" src="https://static.wikia.nocookie.net/terraria_gamepedia/images/6/64/Spear_Trap.png" width="22"/>
+      <a href='https://terraria.gamepedia.com/Spear_Trap'>2 Spear Traps</a><br>
+      <img align="center" src="https://static.wikia.nocookie.net/terraria_gamepedia/images/9/98/Spiky_Ball_Trap.png" width="22"/>
+      <a href='https://terraria.gamepedia.com/Spiky_Ball_Trap'>2 Spiky Ball Traps</a><br>
       <img align="center" src="https://i.imgur.com/TjyFIkN.png" width="22"/>
       <a href='https://github.com/cheeeeeeeeeen/Chens-Gradius-Mod/wiki/Options-or-Multiples#base-accessories'>1 Option (Fourth)</a><br>
       <img align="center" src="https://i.imgur.com/PYhVLxH.png" width="22"/>
@@ -124,10 +132,10 @@ The Turret Options are separated into a total of 4 accessories. One may combine 
     </td>
   </tr>
   <tr>
-    <td align='center'> <img align="center" src="https://i.imgur.com/3ZfwPs9.png" width="26"/> Options type Spread<br>(3rd & 4th)</td>
+    <td align='center'> <img align="center" src="https://i.imgur.com/MYdh2eP.png" width="26"/> Options type Turret<br>(3rd & 4th)</td>
     <td>
       <img align="center" src="https://i.imgur.com/QkieoOv.png" width="22"/>
-      <a href='https://github.com/cheeeeeeeeeen/Chens-Gradius-Mod/wiki/Spread-Option#base-accessories'>Option type Spread (Third)<a><br>
+      <a href='https://github.com/cheeeeeeeeeen/Chens-Gradius-Mod/wiki/Turret-Option#base-accessories'>Option type Turret (Third)<a><br>
       <img align="center" src="https://i.imgur.com/9rt4WE5.png" width="22"/>
       <a href='https://github.com/cheeeeeeeeeen/Chens-Gradius-Mod/wiki/Spread-Option#base-accessories'>Option type Spread (Fourth)</a><br>
       <img align="center" src="https://i.imgur.com/uUEf4oP.png" width="22"/>
@@ -139,4 +147,4 @@ The Turret Options are separated into a total of 4 accessories. One may combine 
 
 # Origin
 
-During development of the Spread Option, this Option type was originally called the 8-Way Option. The concept of the 8-Way Option came from a game called Nemesis Online, a fan-made game by Kotai. The game contained an 8-Way Beam upgrade, which allows the player to be able to shoot beams from all cardinal directions.
+This Option type was made so that new Music Boxes made from Sensation and Starfield can be published without the worry of having the lack of content. Inspired from Freeze Options and combining the sentries in Terraria, this option type was born.
