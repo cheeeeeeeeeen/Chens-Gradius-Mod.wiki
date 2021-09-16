@@ -1,3 +1,8 @@
+1.2.1
+  - Implement a variety of config options which includes adjustments of Bacterion stats, Option damage and more.
+  - Implement Aircraft Carrier Music Box, and add it as a collection loot from Big Core Custom.
+  - Decreased Moai Bubble count of the Moai enemy by 1.
+
 1.2.0
   - Implement Turret Options. Sprites are not yet updated.
   - Add Starfield and Sensation music boxes.
