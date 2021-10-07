@@ -1,3 +1,13 @@
+1.2.4
+- Fix a bug in Mod.Call that renders one API useless.
+- Add Sniper and High Velocity Bullet as a default allow check.
+
+1.2.3
+- Fix Big Core's Laser sounds not being heard by clients on a dedicated server setup.
+
+1.2.2
+- Fix Big Core Custom spawning on dedicated servers as it does not work when clients use the spawner.
+
 1.2.1
   - Implement a variety of config options which includes adjustments of Bacterion stats, Option damage and more.
   - Implement Aircraft Carrier Music Box, and add it as a collection loot from Big Core Custom.
