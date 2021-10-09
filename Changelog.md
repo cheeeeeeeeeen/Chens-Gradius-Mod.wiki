@@ -1,3 +1,8 @@
+1.2.5
+  - Improve Enemy AI in multiplayer. It does cost more data though, in exchange.
+  - Implement Uncanny Core Remote Rod which summons a Mini Covered Core sentry.
+  - Refactor some of the heavy-implementation in computing directions and distances.
+
 1.2.4
 - Fix a bug in Mod.Call that renders one API useless.
 - Add Sniper and High Velocity Bullet as a default allow check.
