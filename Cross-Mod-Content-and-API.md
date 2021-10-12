@@ -48,12 +48,12 @@ For example, if one adds Wooden Bow as a *banned weapon rule*, then the Options 
 
 - *How to add a weapon rule:*
   - *Invoke #1:*&nbsp;&nbsp;&nbsp;`mod.Call("AddWeaponRule", mode, ItemID.IronBow);`
-    - Use this for adding a **vanilla** weapon.
+    - Use this for adding a **vanilla** weapon, or a **modded** weapon if the *ID is available*.
     - `args[0]`: `"AddWeaponRule"`
     - `args[1]`: `"Allow"` or `"Ban"`
     - `args[2]`: Weapon item type in `int`
   - *Invoke #2:*&nbsp;&nbsp;&nbsp;`mod.Call("AddWeaponRule", mode, "ChensGradiusMod", "MyCustomWeapon");`
-    - Use this for adding a **modded** weapon in the rule list.
+    - Use this for adding a **modded** weapon in the rule list if the *ID is not available*.
     - Make sure to use internal names and not the display names.
     - `args[0]`: `"AddWeaponRule"`
     - `args[1]`: `"Allow"` or `"Ban"`
@@ -70,12 +70,12 @@ For example, if one adds a Wooden Arrow as a *banned projectile rule*, then the 
 
 - *How to add a projectile rule:*
   - *Invoke #1:*&nbsp;&nbsp;&nbsp;`mod.Call("AddProjectileRule", mode, ProjectileID.FireArrow);`
-    - Use this for adding a **vanilla** projectile.
+    - Use this for adding a **vanilla** projectile, or a **modded** projectile if the *ID is available*.
     - `args[0]`: `"AddProjectileRule"`
     - `args[1]`: `"Allow"` or `"Ban"`
     - `args[2]`: Projectile type in `int`
   - *Invoke #2:*&nbsp;&nbsp;&nbsp;`mod.Call("AddProjectileRule", mode, "ChensGradiusMod", "MyCustomBullet");`
-    - Use this for adding a **modded** projectile in the rule list.
+    - Use this for adding a **modded** projectile in the rule list if the *ID is not available*.
     - Make sure to use internal names and not the display names.
     - `args[0]`: `"AddProjectileRule"`
     - `args[1]`: `"Allow"` or `"Ban"`
@@ -84,7 +84,7 @@ For example, if one adds a Wooden Arrow as a *banned projectile rule*, then the 
 - *Where to put:* In a Mod's `Load()` override, or anywhere if weapon/projectile addition is dynamic and projectile integer types are known.
 - *Returns:* `True` (Rule was added) or `False` (Rule already existing)
 
-## Weapon-Projectile Pair Rule
+## Weapon-Projectile Pair Rule (WIP)
 
 The Weapon-Projectile Pair rule type decides is a combination of Weapon Rule type and Projectile Rule type. This rule type decides whether if a specific projectile that is fired by a specific weapon can be duplicated by the Options.
 
