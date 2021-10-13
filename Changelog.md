@@ -1,3 +1,18 @@
+1.2.9
+  - Implement DES Advanced Cannon, a magic weapon inspired by Death MKII.
+  - Add the new weapon to Big Core Custom Loot Table.
+
+1.2.8
+  - Integrate properly with Boss Checklist so that Big Core Custom data is properly displayed.
+  - Actually add Zelos Influence into the loot table of Big Core Custom.
+
+1.2.7
+  - Implement a cooldown system for Zelos Influence to control its power as well as lag management.
+
+1.2.6
+  - Implement Zelos Influence, a yoyo that spawns friendly Zalks.
+  - Decreased Big Core Custom money rewards.
+
 1.2.5
   - Improve Enemy AI in multiplayer. It does cost more data though, in exchange.
   - Implement Uncanny Core Remote Rod which summons a Mini Covered Core sentry.
