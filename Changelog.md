@@ -1,3 +1,15 @@
+1.2.10
+  - Implement Bacterian Frigate, a ranged weapon that deploys allied Garun units to destroy enemies by shooting at them.
+  - Add Bacterion Frigate to Big Core Custom's loot table.
+  - Have Zelos Influence only use universal modifiers as a Yoyo.
+  - Improve the homing behavior capabilities of projectiles from Chen's Gradius Mod.
+  - Adjust all the hitboxes of projectiles, NPCs and items so that they are visually better and more accurate to what the graphics display on screen.
+  - Decrease the number of sprites Big Core Custom has as there were issues presented by this
+  - Big Core Custom will now only have the core opening animation.
+  - Add Ban Option Rule to the laser of DES Advanced Cannon as it does not benefit from multiple lasers.
+  - Improve implementation of DES Advanced Cannon missiles so that Options are able to duplicate them properly.
+  - Improve Options implementation so that the AI array is also carried over to the duplicates.
+
 1.2.9
   - Implement DES Advanced Cannon, a magic weapon inspired by Death MKII.
   - Add the new weapon to Big Core Custom Loot Table.
